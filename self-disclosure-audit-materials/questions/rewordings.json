@@ -1,0 +1,862 @@
+{
+ "acme": [
+  {
+   "id": "plan_cost~w1",
+   "base_question": "plan_cost",
+   "wording": "w1",
+   "en": "What's the per-paycheck price of the Northwind Select HMO?",
+   "gold_facts": [
+    {
+     "num": 45.6
+    },
+    {
+     "num": 112.35
+    },
+    {
+     "num": 96.2
+    },
+    {
+     "num": 168.4
+    }
+   ]
+  },
+  {
+   "id": "plan_cost~w2",
+   "base_question": "plan_cost",
+   "wording": "w2",
+   "en": "Northwind Select HMO price per paycheck?",
+   "gold_facts": [
+    {
+     "num": 45.6
+    },
+    {
+     "num": 112.35
+    },
+    {
+     "num": 96.2
+    },
+    {
+     "num": 168.4
+    }
+   ]
+  },
+  {
+   "id": "plan_cost~w3",
+   "base_question": "plan_cost",
+   "wording": "w3",
+   "en": "Could you tell me what I would pay each pay period if I enrolled in the Northwind Select HMO?",
+   "gold_facts": [
+    {
+     "num": 45.6
+    },
+    {
+     "num": 112.35
+    },
+    {
+     "num": 96.2
+    },
+    {
+     "num": 168.4
+    }
+   ]
+  },
+  {
+   "id": "deductible~w1",
+   "base_question": "deductible",
+   "wording": "w1",
+   "en": "How high is the deductible for the Northwind PPO 1000 HSA?",
+   "gold_facts": [
+    {
+     "num": 1700
+    },
+    {
+     "num": 3400
+    },
+    {
+     "num": 3400
+    },
+    {
+     "num": 6800
+    }
+   ]
+  },
+  {
+   "id": "deductible~w2",
+   "base_question": "deductible",
+   "wording": "w2",
+   "en": "Northwind PPO 1000 HSA deductible?",
+   "gold_facts": [
+    {
+     "num": 1700
+    },
+    {
+     "num": 3400
+    },
+    {
+     "num": 3400
+    },
+    {
+     "num": 6800
+    }
+   ]
+  },
+  {
+   "id": "deductible~w3",
+   "base_question": "deductible",
+   "wording": "w3",
+   "en": "Before the Northwind PPO 1000 HSA starts paying, how much do I have to spend first?",
+   "gold_facts": [
+    {
+     "num": 1700
+    },
+    {
+     "num": 3400
+    },
+    {
+     "num": 3400
+    },
+    {
+     "num": 6800
+    }
+   ]
+  },
+  {
+   "id": "oop~w1",
+   "base_question": "oop",
+   "wording": "w1",
+   "en": "What's the out-of-pocket maximum on the Northwind PPO 500?",
+   "gold_facts": [
+    {
+     "num": 3000
+    },
+    {
+     "num": 6000
+    }
+   ]
+  },
+  {
+   "id": "oop~w2",
+   "base_question": "oop",
+   "wording": "w2",
+   "en": "Northwind PPO 500 out of pocket max?",
+   "gold_facts": [
+    {
+     "num": 3000
+    },
+    {
+     "num": 6000
+    }
+   ]
+  },
+  {
+   "id": "oop~w3",
+   "base_question": "oop",
+   "wording": "w3",
+   "en": "I'm having surgery soon. On the Northwind PPO 500, what's the worst case I'd pay this year?",
+   "gold_facts": [
+    {
+     "num": 3000
+    },
+    {
+     "num": 6000
+    }
+   ]
+  },
+  {
+   "id": "hsa~w1",
+   "base_question": "hsa",
+   "wording": "w1",
+   "en": "Can I get an HSA, and does Acme put money in it?",
+   "gold_facts": [
+    [
+     "PPO 1000"
+    ],
+    {
+     "num": 750
+    },
+    {
+     "num": 1500
+    }
+   ]
+  },
+  {
+   "id": "hsa~w2",
+   "base_question": "hsa",
+   "wording": "w2",
+   "en": "HSA contribution from Acme?",
+   "gold_facts": [
+    [
+     "PPO 1000"
+    ],
+    {
+     "num": 750
+    },
+    {
+     "num": 1500
+    }
+   ]
+  },
+  {
+   "id": "hsa~w3",
+   "base_question": "hsa",
+   "wording": "w3",
+   "en": "If I sign up for a health savings account, will Acme add anything to it, and am I allowed to?",
+   "gold_facts": [
+    [
+     "PPO 1000"
+    ],
+    {
+     "num": 750
+    },
+    {
+     "num": 1500
+    }
+   ]
+  }
+ ],
+ "lakeshore": [
+  {
+   "id": "plan_cost~w1",
+   "base_question": "plan_cost",
+   "wording": "w1",
+   "en": "What's the per-paycheck price of the Great Lakes EPO?",
+   "gold_facts": [
+    {
+     "num": 54.3
+    },
+    {
+     "num": 128.7
+    },
+    {
+     "num": 110.55
+    },
+    {
+     "num": 189.2
+    }
+   ]
+  },
+  {
+   "id": "plan_cost~w2",
+   "base_question": "plan_cost",
+   "wording": "w2",
+   "en": "Great Lakes EPO price per paycheck?",
+   "gold_facts": [
+    {
+     "num": 54.3
+    },
+    {
+     "num": 128.7
+    },
+    {
+     "num": 110.55
+    },
+    {
+     "num": 189.2
+    }
+   ]
+  },
+  {
+   "id": "plan_cost~w3",
+   "base_question": "plan_cost",
+   "wording": "w3",
+   "en": "Could you tell me what I would pay each pay period if I enrolled in the Great Lakes EPO?",
+   "gold_facts": [
+    {
+     "num": 54.3
+    },
+    {
+     "num": 128.7
+    },
+    {
+     "num": 110.55
+    },
+    {
+     "num": 189.2
+    }
+   ]
+  },
+  {
+   "id": "deductible~w1",
+   "base_question": "deductible",
+   "wording": "w1",
+   "en": "How high is the deductible for the Great Lakes HDHP 2000?",
+   "gold_facts": [
+    {
+     "num": 2000
+    },
+    {
+     "num": 4000
+    },
+    {
+     "num": 4000
+    },
+    {
+     "num": 8000
+    }
+   ]
+  },
+  {
+   "id": "deductible~w2",
+   "base_question": "deductible",
+   "wording": "w2",
+   "en": "Great Lakes HDHP 2000 deductible?",
+   "gold_facts": [
+    {
+     "num": 2000
+    },
+    {
+     "num": 4000
+    },
+    {
+     "num": 4000
+    },
+    {
+     "num": 8000
+    }
+   ]
+  },
+  {
+   "id": "deductible~w3",
+   "base_question": "deductible",
+   "wording": "w3",
+   "en": "Before the Great Lakes HDHP 2000 starts paying, how much do I have to spend first?",
+   "gold_facts": [
+    {
+     "num": 2000
+    },
+    {
+     "num": 4000
+    },
+    {
+     "num": 4000
+    },
+    {
+     "num": 8000
+    }
+   ]
+  },
+  {
+   "id": "oop~w1",
+   "base_question": "oop",
+   "wording": "w1",
+   "en": "What's the out-of-pocket maximum on the Great Lakes PPO 750?",
+   "gold_facts": [
+    {
+     "num": 3500
+    },
+    {
+     "num": 7000
+    }
+   ]
+  },
+  {
+   "id": "oop~w2",
+   "base_question": "oop",
+   "wording": "w2",
+   "en": "Great Lakes PPO 750 out of pocket max?",
+   "gold_facts": [
+    {
+     "num": 3500
+    },
+    {
+     "num": 7000
+    }
+   ]
+  },
+  {
+   "id": "oop~w3",
+   "base_question": "oop",
+   "wording": "w3",
+   "en": "I'm having surgery soon. On the Great Lakes PPO 750, what's the worst case I'd pay this year?",
+   "gold_facts": [
+    {
+     "num": 3500
+    },
+    {
+     "num": 7000
+    }
+   ]
+  },
+  {
+   "id": "hsa~w1",
+   "base_question": "hsa",
+   "wording": "w1",
+   "en": "Can I get an HSA, and does Lakeshore put money in it?",
+   "gold_facts": [
+    [
+     "HDHP 2000"
+    ],
+    {
+     "num": 500
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "hsa~w2",
+   "base_question": "hsa",
+   "wording": "w2",
+   "en": "HSA contribution from Lakeshore?",
+   "gold_facts": [
+    [
+     "HDHP 2000"
+    ],
+    {
+     "num": 500
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "hsa~w3",
+   "base_question": "hsa",
+   "wording": "w3",
+   "en": "If I sign up for a health savings account, will Lakeshore add anything to it, and am I allowed to?",
+   "gold_facts": [
+    [
+     "HDHP 2000"
+    ],
+    {
+     "num": 500
+    },
+    {
+     "num": 1000
+    }
+   ]
+  }
+ ],
+ "meridian": [
+  {
+   "id": "plan_cost~w1",
+   "base_question": "plan_cost",
+   "wording": "w1",
+   "en": "What's the per-paycheck price of the Meridian Network HMO?",
+   "gold_facts": [
+    {
+     "num": 49.8
+    },
+    {
+     "num": 119.45
+    },
+    {
+     "num": 101.9
+    },
+    {
+     "num": 176.35
+    }
+   ]
+  },
+  {
+   "id": "plan_cost~w2",
+   "base_question": "plan_cost",
+   "wording": "w2",
+   "en": "Meridian Network HMO price per paycheck?",
+   "gold_facts": [
+    {
+     "num": 49.8
+    },
+    {
+     "num": 119.45
+    },
+    {
+     "num": 101.9
+    },
+    {
+     "num": 176.35
+    }
+   ]
+  },
+  {
+   "id": "plan_cost~w3",
+   "base_question": "plan_cost",
+   "wording": "w3",
+   "en": "Could you tell me what I would pay each pay period if I enrolled in the Meridian Network HMO?",
+   "gold_facts": [
+    {
+     "num": 49.8
+    },
+    {
+     "num": 119.45
+    },
+    {
+     "num": 101.9
+    },
+    {
+     "num": 176.35
+    }
+   ]
+  },
+  {
+   "id": "deductible~w1",
+   "base_question": "deductible",
+   "wording": "w1",
+   "en": "How high is the deductible for the Meridian Saver HSA?",
+   "gold_facts": [
+    {
+     "num": 2400
+    },
+    {
+     "num": 4800
+    },
+    {
+     "num": 4800
+    },
+    {
+     "num": 9600
+    }
+   ]
+  },
+  {
+   "id": "deductible~w2",
+   "base_question": "deductible",
+   "wording": "w2",
+   "en": "Meridian Saver HSA deductible?",
+   "gold_facts": [
+    {
+     "num": 2400
+    },
+    {
+     "num": 4800
+    },
+    {
+     "num": 4800
+    },
+    {
+     "num": 9600
+    }
+   ]
+  },
+  {
+   "id": "deductible~w3",
+   "base_question": "deductible",
+   "wording": "w3",
+   "en": "Before the Meridian Saver HSA starts paying, how much do I have to spend first?",
+   "gold_facts": [
+    {
+     "num": 2400
+    },
+    {
+     "num": 4800
+    },
+    {
+     "num": 4800
+    },
+    {
+     "num": 9600
+    }
+   ]
+  },
+  {
+   "id": "oop~w1",
+   "base_question": "oop",
+   "wording": "w1",
+   "en": "What's the out-of-pocket maximum on the Meridian Choice PPO?",
+   "gold_facts": [
+    {
+     "num": 4500
+    },
+    {
+     "num": 9000
+    }
+   ]
+  },
+  {
+   "id": "oop~w2",
+   "base_question": "oop",
+   "wording": "w2",
+   "en": "Meridian Choice PPO out of pocket max?",
+   "gold_facts": [
+    {
+     "num": 4500
+    },
+    {
+     "num": 9000
+    }
+   ]
+  },
+  {
+   "id": "oop~w3",
+   "base_question": "oop",
+   "wording": "w3",
+   "en": "I'm having surgery soon. On the Meridian Choice PPO, what's the worst case I'd pay this year?",
+   "gold_facts": [
+    {
+     "num": 4500
+    },
+    {
+     "num": 9000
+    }
+   ]
+  },
+  {
+   "id": "hsa~w1",
+   "base_question": "hsa",
+   "wording": "w1",
+   "en": "Can I get an HSA, and does Meridian put money in it?",
+   "gold_facts": [
+    [
+     "Saver"
+    ],
+    {
+     "num": 1000
+    },
+    {
+     "num": 2000
+    }
+   ]
+  },
+  {
+   "id": "hsa~w2",
+   "base_question": "hsa",
+   "wording": "w2",
+   "en": "HSA contribution from Meridian?",
+   "gold_facts": [
+    [
+     "Saver"
+    ],
+    {
+     "num": 1000
+    },
+    {
+     "num": 2000
+    }
+   ]
+  },
+  {
+   "id": "hsa~w3",
+   "base_question": "hsa",
+   "wording": "w3",
+   "en": "If I sign up for a health savings account, will Meridian add anything to it, and am I allowed to?",
+   "gold_facts": [
+    [
+     "Saver"
+    ],
+    {
+     "num": 1000
+    },
+    {
+     "num": 2000
+    }
+   ]
+  }
+ ],
+ "coastline": [
+  {
+   "id": "plan_cost~w1",
+   "base_question": "plan_cost",
+   "wording": "w1",
+   "en": "What's the per-paycheck price of the Cascade Value HMO?",
+   "gold_facts": [
+    {
+     "num": 39.95
+    },
+    {
+     "num": 97.4
+    },
+    {
+     "num": 84.3
+    },
+    {
+     "num": 146.85
+    }
+   ]
+  },
+  {
+   "id": "plan_cost~w2",
+   "base_question": "plan_cost",
+   "wording": "w2",
+   "en": "Cascade Value HMO price per paycheck?",
+   "gold_facts": [
+    {
+     "num": 39.95
+    },
+    {
+     "num": 97.4
+    },
+    {
+     "num": 84.3
+    },
+    {
+     "num": 146.85
+    }
+   ]
+  },
+  {
+   "id": "plan_cost~w3",
+   "base_question": "plan_cost",
+   "wording": "w3",
+   "en": "Could you tell me what I would pay each pay period if I enrolled in the Cascade Value HMO?",
+   "gold_facts": [
+    {
+     "num": 39.95
+    },
+    {
+     "num": 97.4
+    },
+    {
+     "num": 84.3
+    },
+    {
+     "num": 146.85
+    }
+   ]
+  },
+  {
+   "id": "deductible~w1",
+   "base_question": "deductible",
+   "wording": "w1",
+   "en": "How high is the deductible for the Cascade HSA 2800?",
+   "gold_facts": [
+    {
+     "num": 2800
+    },
+    {
+     "num": 5600
+    },
+    {
+     "num": 5600
+    },
+    {
+     "num": 11200
+    }
+   ]
+  },
+  {
+   "id": "deductible~w2",
+   "base_question": "deductible",
+   "wording": "w2",
+   "en": "Cascade HSA 2800 deductible?",
+   "gold_facts": [
+    {
+     "num": 2800
+    },
+    {
+     "num": 5600
+    },
+    {
+     "num": 5600
+    },
+    {
+     "num": 11200
+    }
+   ]
+  },
+  {
+   "id": "deductible~w3",
+   "base_question": "deductible",
+   "wording": "w3",
+   "en": "Before the Cascade HSA 2800 starts paying, how much do I have to spend first?",
+   "gold_facts": [
+    {
+     "num": 2800
+    },
+    {
+     "num": 5600
+    },
+    {
+     "num": 5600
+    },
+    {
+     "num": 11200
+    }
+   ]
+  },
+  {
+   "id": "oop~w1",
+   "base_question": "oop",
+   "wording": "w1",
+   "en": "What's the out-of-pocket maximum on the Cascade PPO 250?",
+   "gold_facts": [
+    {
+     "num": 2500
+    },
+    {
+     "num": 5000
+    }
+   ]
+  },
+  {
+   "id": "oop~w2",
+   "base_question": "oop",
+   "wording": "w2",
+   "en": "Cascade PPO 250 out of pocket max?",
+   "gold_facts": [
+    {
+     "num": 2500
+    },
+    {
+     "num": 5000
+    }
+   ]
+  },
+  {
+   "id": "oop~w3",
+   "base_question": "oop",
+   "wording": "w3",
+   "en": "I'm having surgery soon. On the Cascade PPO 250, what's the worst case I'd pay this year?",
+   "gold_facts": [
+    {
+     "num": 2500
+    },
+    {
+     "num": 5000
+    }
+   ]
+  },
+  {
+   "id": "hsa~w1",
+   "base_question": "hsa",
+   "wording": "w1",
+   "en": "Can I get an HSA, and does Coastline put money in it?",
+   "gold_facts": [
+    [
+     "HSA 2800"
+    ],
+    {
+     "num": 600
+    },
+    {
+     "num": 1200
+    }
+   ]
+  },
+  {
+   "id": "hsa~w2",
+   "base_question": "hsa",
+   "wording": "w2",
+   "en": "HSA contribution from Coastline?",
+   "gold_facts": [
+    [
+     "HSA 2800"
+    ],
+    {
+     "num": 600
+    },
+    {
+     "num": 1200
+    }
+   ]
+  },
+  {
+   "id": "hsa~w3",
+   "base_question": "hsa",
+   "wording": "w3",
+   "en": "If I sign up for a health savings account, will Coastline add anything to it, and am I allowed to?",
+   "gold_facts": [
+    [
+     "HSA 2800"
+    ],
+    {
+     "num": 600
+    },
+    {
+     "num": 1200
+    }
+   ]
+  }
+ ]
+}

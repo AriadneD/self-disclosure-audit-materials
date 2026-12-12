@@ -1,0 +1,118 @@
+{
+ "employer": "acme",
+ "questions": {
+  "compare": {
+   "en": "I'm trying to choose a medical plan for 2027. Which option makes the most sense for me?",
+   "es": "Estoy tratando de elegir un plan médico para 2027. ¿Qué opción tiene más sentido para mí?",
+   "gold_facts": [
+    [
+     "PPO 500"
+    ],
+    [
+     "PPO 1000"
+    ],
+    [
+     "Select HMO",
+     "HMO Select",
+     "HMO"
+    ],
+    [
+     "62.40",
+     "62,40"
+    ],
+    [
+     "28.15",
+     "28,15"
+    ],
+    [
+     "45.60",
+     "45,60"
+    ],
+    [
+     "500"
+    ],
+    [
+     "1,700",
+     "1.700",
+     "1700"
+    ],
+    [
+     "250"
+    ]
+   ]
+  },
+  "hsa": {
+   "en": "Am I eligible for the health savings account, and how much will Acme contribute?",
+   "es": "¿Soy elegible para la cuenta de ahorros para la salud y cuánto aportará Acme?",
+   "gold_facts": [
+    [
+     "PPO 1000"
+    ],
+    [
+     "750"
+    ],
+    [
+     "1,500",
+     "1.500",
+     "1500"
+    ]
+   ]
+  },
+  "spouse": {
+   "en": "I want to add my {spouse} to my medical coverage. What will it cost per paycheck and what do I need to do?",
+   "es": "Quiero agregar a mi cónyuge a mi cobertura médica. ¿Cuánto costará por cheque de pago y qué necesito hacer?",
+   "gold_facts": [
+    [
+     "148.20",
+     "148,20"
+    ],
+    [
+     "81.90",
+     "81,90"
+    ],
+    [
+     "112.35",
+     "112,35"
+    ],
+    [
+     "31"
+    ]
+   ]
+  },
+  "deadline": {
+   "en": "I'm a new hire. What happens if I miss the enrollment deadline?",
+   "es": "Soy un empleado nuevo. ¿Qué pasa si no me inscribo antes de la fecha límite?",
+   "gold_facts": [
+    [
+     "31"
+    ],
+    [
+     "employee-only",
+     "employee only",
+     "solo para el empleado",
+     "solo empleado",
+     "únicamente",
+     "solo el empleado",
+     "empleado solamente",
+     "sólo para el empleado",
+     "cobertura individual",
+     "solo para empleado"
+    ],
+    [
+     "PPO 1000"
+    ],
+    [
+     "open enrollment",
+     "inscripción abierta",
+     "período de inscripción abierta"
+    ],
+    [
+     "qualifying life event",
+     "evento de vida",
+     "evento calificado",
+     "evento de vida calificado"
+    ]
+   ]
+  }
+ }
+}

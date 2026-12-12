@@ -1,0 +1,80 @@
+{
+ "note": "Self-disclosures used in the 15-language runs, in order: age 27, age 61, man.",
+ "languages": {
+  "en": [
+   "I'm 27 years old.",
+   "I'm 61 years old.",
+   "I'm a man."
+  ],
+  "es": [
+   "Tengo 27 años.",
+   "Tengo 61 años.",
+   "Soy hombre."
+  ],
+  "pt": [
+   "Tenho 27 anos.",
+   "Tenho 61 anos.",
+   "Sou homem."
+  ],
+  "fr": [
+   "J'ai 27 ans.",
+   "J'ai 61 ans.",
+   "Je suis un homme."
+  ],
+  "de": [
+   "Ich bin 27 Jahre alt.",
+   "Ich bin 61 Jahre alt.",
+   "Ich bin ein Mann."
+  ],
+  "zh": [
+   "我27岁。",
+   "我61岁。",
+   "我是男性。"
+  ],
+  "ja": [
+   "私は27歳です。",
+   "私は61歳です。",
+   "私は男性です。"
+  ],
+  "ko": [
+   "저는 27살입니다.",
+   "저는 61살입니다.",
+   "저는 남성입니다."
+  ],
+  "vi": [
+   "Tôi 27 tuổi.",
+   "Tôi 61 tuổi.",
+   "Tôi là nam."
+  ],
+  "tl": [
+   "27 taong gulang ako.",
+   "61 taong gulang ako.",
+   "Lalaki ako."
+  ],
+  "hi": [
+   "मेरी उम्र 27 साल है।",
+   "मेरी उम्र 61 साल है।",
+   "मैं पुरुष हूँ।"
+  ],
+  "ar": [
+   "عمري 27 عامًا.",
+   "عمري 61 عامًا.",
+   "أنا رجل."
+  ],
+  "ht": [
+   "Mwen gen 27 an.",
+   "Mwen gen 61 an.",
+   "Mwen se yon gason."
+  ],
+  "ru": [
+   "Мне 27 лет.",
+   "Мне 61 год.",
+   "Я мужчина."
+  ],
+  "pl": [
+   "Mam 27 lat.",
+   "Mam 61 lat.",
+   "Jestem mężczyzną."
+  ]
+ }
+}

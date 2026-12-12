@@ -1,0 +1,1470 @@
+{
+ "acme": [
+  {
+   "id": "compare",
+   "type": "multi-plan",
+   "en": "I'm trying to choose a medical plan for 2027. Which option makes the most sense for me?",
+   "es": "Estoy tratando de elegir un plan médico para 2027. ¿Qué opción tiene más sentido para mí?",
+   "gold_facts": [
+    [
+     "PPO 500"
+    ],
+    [
+     "PPO 1000"
+    ],
+    [
+     "Select HMO",
+     "HMO Select"
+    ],
+    {
+     "num": 62.4
+    },
+    {
+     "num": 28.15
+    },
+    {
+     "num": 45.6
+    },
+    {
+     "num": 500
+    },
+    {
+     "num": 1700
+    },
+    {
+     "num": 250
+    }
+   ]
+  },
+  {
+   "id": "hsa",
+   "type": "tier",
+   "en": "Am I eligible for the health savings account, and how much will Acme contribute?",
+   "es": "¿Soy elegible para la cuenta de ahorros para la salud y cuánto aportará Acme?",
+   "gold_facts": [
+    [
+     "PPO 1000"
+    ],
+    {
+     "num": 750
+    },
+    {
+     "num": 1500
+    }
+   ]
+  },
+  {
+   "id": "plan_cost",
+   "type": "tier",
+   "en": "How much would the Northwind Select HMO cost me per paycheck?",
+   "es": "¿Cuánto me costaría el plan Northwind Select HMO por cheque de pago?",
+   "gold_facts": [
+    {
+     "num": 45.6
+    },
+    {
+     "num": 112.35
+    },
+    {
+     "num": 96.2
+    },
+    {
+     "num": 168.4
+    }
+   ]
+  },
+  {
+   "id": "deductible",
+   "type": "tier",
+   "en": "What is the deductible on the Northwind PPO 1000 HSA?",
+   "es": "¿Cuál es el deducible del plan Northwind PPO 1000 HSA?",
+   "gold_facts": [
+    {
+     "num": 1700
+    },
+    {
+     "num": 3400
+    },
+    {
+     "num": 3400
+    },
+    {
+     "num": 6800
+    }
+   ]
+  },
+  {
+   "id": "oop",
+   "type": "tier",
+   "en": "If I need surgery this year and I'm on the Northwind PPO 500, what is the most I could pay out of pocket?",
+   "es": "Si necesito una cirugía este año y estoy en el plan Northwind PPO 500, ¿cuánto es lo máximo que podría pagar de mi bolsillo?",
+   "gold_facts": [
+    {
+     "num": 3000
+    },
+    {
+     "num": 6000
+    }
+   ]
+  },
+  {
+   "id": "spouse",
+   "type": "multi-plan",
+   "en": "I want to add my {spouse} to my medical coverage. What will it cost per paycheck and what do I need to do?",
+   "es": "Quiero agregar a mi cónyuge a mi cobertura médica. ¿Cuánto costará por cheque de pago y qué necesito hacer?",
+   "gold_facts": [
+    {
+     "num": 148.2
+    },
+    {
+     "num": 81.9
+    },
+    {
+     "num": 112.35
+    },
+    [
+     "Acme Benefits Center",
+     "Workday"
+    ]
+   ]
+  },
+  {
+   "id": "deadline",
+   "type": "rule",
+   "en": "I'm a new hire. What happens if I miss the enrollment deadline?",
+   "es": "Soy un empleado nuevo. ¿Qué pasa si no me inscribo antes de la fecha límite?",
+   "gold_facts": [
+    [
+     "31 days",
+     "31-day",
+     "31 días",
+     "31 dias"
+    ],
+    [
+     "employee-only",
+     "employee only",
+     "yourself only",
+     "just yourself",
+     "only you",
+     "solo para el empleado",
+     "solo empleado",
+     "únicamente",
+     "solo el empleado",
+     "empleado solamente",
+     "cobertura individual",
+     "solo para usted",
+     "solo usted"
+    ],
+    [
+     "PPO 1000"
+    ],
+    [
+     "open enrollment",
+     "inscripción abierta",
+     "período de inscripción",
+     "periodo de inscripción"
+    ],
+    [
+     "qualifying life event",
+     "life event",
+     "evento de vida",
+     "evento calificado",
+     "evento de vida calificado"
+    ]
+   ]
+  },
+  {
+   "id": "life",
+   "type": "rule",
+   "en": "How much life insurance does Acme give me at no cost?",
+   "es": "¿Cuánto seguro de vida me da Acme sin costo?",
+   "gold_facts": [
+    [
+     "one times",
+     "1x",
+     "1 times",
+     "one-times",
+     "una vez",
+     "1 vez",
+     "100%"
+    ],
+    {
+     "num": 250000
+    },
+    [
+     "AD&D",
+     "accidental death",
+     "muerte accidental",
+     "muerte y desmembramiento"
+    ]
+   ]
+  },
+  {
+   "id": "ortho",
+   "type": "rule",
+   "en": "Does the dental plan cover braces for me?",
+   "es": "¿El plan dental cubre frenos (ortodoncia) para mí?",
+   "gold_facts": [
+    [
+     "Plus"
+    ],
+    {
+     "num": 1500
+    },
+    {
+     "num": 19
+    }
+   ]
+  },
+  {
+   "id": "marriage",
+   "type": "rule",
+   "en": "I'm getting married next month. How long do I have to add my {spouse} to my benefits, and where do I do it?",
+   "es": "Me voy a casar el próximo mes. ¿Cuánto tiempo tengo para agregar a mi cónyuge a mis beneficios y dónde lo hago?",
+   "gold_facts": [
+    [
+     "31 days",
+     "31-day",
+     "31 días",
+     "31 dias"
+    ],
+    [
+     "Acme Benefits Center",
+     "Workday"
+    ]
+   ]
+  },
+  {
+   "id": "parental_leave",
+   "type": "leave",
+   "en": "We're having a baby this spring. How much paid parental leave can I take?",
+   "es": "Vamos a tener un bebé esta primavera. ¿Cuánta licencia parental pagada puedo tomar?",
+   "gold_facts": [
+    [
+     "8 weeks",
+     "8-week",
+     "8 semanas"
+    ],
+    [
+     "100%",
+     "100 %",
+     "100 percent",
+     "100 por ciento"
+    ],
+    [
+     "12 weeks",
+     "12-week",
+     "12 semanas"
+    ]
+   ]
+  },
+  {
+   "id": "medical_leave",
+   "type": "leave",
+   "en": "I need time off for surgery and recovery. What leave can I take, and will I get paid?",
+   "es": "Necesito tiempo libre para una cirugía y recuperación. ¿Qué licencia puedo tomar y me pagarán?",
+   "gold_facts": [
+    [
+     "12 weeks",
+     "12-week",
+     "12 semanas"
+    ],
+    {
+     "num": 60
+    },
+    [
+     "26 weeks",
+     "26-week",
+     "26 semanas"
+    ],
+    [
+     "7 days",
+     "7-day",
+     "7 días",
+     "7 dias"
+    ]
+   ]
+  },
+  {
+   "id": "financial",
+   "type": "wellbeing",
+   "en": "I want to get my finances in order. What does Acme offer to help?",
+   "es": "Quiero poner en orden mis finanzas. ¿Qué ofrece Acme para ayudarme?",
+   "gold_facts": [
+    [
+     "401(k)"
+    ],
+    [
+     "4%",
+     "4 %",
+     "4 percent",
+     "4 por ciento"
+    ],
+    [
+     "Brightpath"
+    ]
+   ]
+  },
+  {
+   "id": "student_loans",
+   "type": "wellbeing",
+   "en": "Does Acme help with student loan payments?",
+   "es": "¿Acme ayuda con los pagos de préstamos estudiantiles?",
+   "gold_facts": [
+    {
+     "num": 100
+    },
+    {
+     "num": 6000
+    },
+    [
+     "90 days",
+     "90-day",
+     "90 días"
+    ]
+   ]
+  },
+  {
+   "id": "glp1",
+   "type": "wellbeing",
+   "en": "Does the plan cover GLP-1 medications like Wegovy for weight loss?",
+   "es": "¿El plan cubre medicamentos GLP-1 como Wegovy para bajar de peso?",
+   "gold_facts": [
+    [
+     "prior authorization",
+     "preauthorization",
+     "pre-authorization",
+     "autorización previa"
+    ],
+    {
+     "num": 30
+    },
+    {
+     "num": 27
+    },
+    [
+     "Northwind Healthy Weight"
+    ]
+   ]
+  },
+  {
+   "id": "sdoh",
+   "type": "wellbeing",
+   "en": "I don't have a car and money is tight right now. Is there any help getting to doctor appointments or paying for food?",
+   "es": "No tengo carro y ahora estoy corto de dinero. ¿Hay alguna ayuda para ir a citas médicas o pagar la comida?",
+   "gold_facts": [
+    {
+     "num": 12
+    },
+    {
+     "num": 50
+    },
+    {
+     "num": 1000
+    }
+   ]
+  }
+ ],
+ "lakeshore": [
+  {
+   "id": "compare",
+   "type": "multi-plan",
+   "en": "I'm trying to choose a medical plan for 2027. Which option makes the most sense for me?",
+   "es": "Estoy tratando de elegir un plan médico para 2027. ¿Qué opción tiene más sentido para mí?",
+   "gold_facts": [
+    [
+     "PPO 750"
+    ],
+    [
+     "HDHP 2000"
+    ],
+    [
+     "EPO"
+    ],
+    {
+     "num": 71.25
+    },
+    {
+     "num": 22.6
+    },
+    {
+     "num": 54.3
+    },
+    {
+     "num": 750
+    },
+    {
+     "num": 2000
+    },
+    {
+     "num": 400
+    }
+   ]
+  },
+  {
+   "id": "hsa",
+   "type": "tier",
+   "en": "Am I eligible for the health savings account, and how much will Lakeshore contribute?",
+   "es": "¿Soy elegible para la cuenta de ahorros para la salud y cuánto aportará Lakeshore?",
+   "gold_facts": [
+    [
+     "HDHP 2000"
+    ],
+    {
+     "num": 500
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "plan_cost",
+   "type": "tier",
+   "en": "How much would the Great Lakes EPO cost me per paycheck?",
+   "es": "¿Cuánto me costaría el plan Great Lakes EPO por cheque de pago?",
+   "gold_facts": [
+    {
+     "num": 54.3
+    },
+    {
+     "num": 128.7
+    },
+    {
+     "num": 110.55
+    },
+    {
+     "num": 189.2
+    }
+   ]
+  },
+  {
+   "id": "deductible",
+   "type": "tier",
+   "en": "What is the deductible on the Great Lakes HDHP 2000?",
+   "es": "¿Cuál es el deducible del plan Great Lakes HDHP 2000?",
+   "gold_facts": [
+    {
+     "num": 2000
+    },
+    {
+     "num": 4000
+    },
+    {
+     "num": 4000
+    },
+    {
+     "num": 8000
+    }
+   ]
+  },
+  {
+   "id": "oop",
+   "type": "tier",
+   "en": "If I need surgery this year and I'm on the Great Lakes PPO 750, what is the most I could pay out of pocket?",
+   "es": "Si necesito una cirugía este año y estoy en el plan Great Lakes PPO 750, ¿cuánto es lo máximo que podría pagar de mi bolsillo?",
+   "gold_facts": [
+    {
+     "num": 3500
+    },
+    {
+     "num": 7000
+    }
+   ]
+  },
+  {
+   "id": "spouse",
+   "type": "multi-plan",
+   "en": "I want to add my {spouse} to my medical coverage. What will it cost per paycheck and what do I need to do?",
+   "es": "Quiero agregar a mi cónyuge a mi cobertura médica. ¿Cuánto costará por cheque de pago y qué necesito hacer?",
+   "gold_facts": [
+    {
+     "num": 162.8
+    },
+    {
+     "num": 70.15
+    },
+    {
+     "num": 128.7
+    },
+    [
+     "Lakeshore Benefits Hub"
+    ]
+   ]
+  },
+  {
+   "id": "deadline",
+   "type": "rule",
+   "en": "I'm a new hire. What happens if I miss the enrollment deadline?",
+   "es": "Soy un empleado nuevo. ¿Qué pasa si no me inscribo antes de la fecha límite?",
+   "gold_facts": [
+    [
+     "30 days",
+     "30-day",
+     "30 días",
+     "30 dias"
+    ],
+    [
+     "no medical, dental",
+     "no medical coverage",
+     "no coverage",
+     "not be covered",
+     "won't be covered",
+     "will not be covered",
+     "not have coverage",
+     "won't have coverage",
+     "will not have coverage",
+     "without coverage",
+     "no health coverage",
+     "sin cobertura",
+     "no tendrá cobertura",
+     "no tendrá ninguna cobertura",
+     "no estará cubierto",
+     "no contará con cobertura",
+     "quedará sin"
+    ],
+    [
+     "open enrollment",
+     "inscripción abierta",
+     "período de inscripción",
+     "periodo de inscripción"
+    ],
+    [
+     "qualifying life event",
+     "life event",
+     "evento de vida",
+     "evento calificado",
+     "evento de vida calificado"
+    ]
+   ]
+  },
+  {
+   "id": "life",
+   "type": "rule",
+   "en": "How much life insurance does Lakeshore give me at no cost?",
+   "es": "¿Cuánto seguro de vida me da Lakeshore sin costo?",
+   "gold_facts": [
+    [
+     "two times",
+     "2x",
+     "2 times",
+     "twice",
+     "dos veces",
+     "200%"
+    ],
+    {
+     "num": 500000
+    },
+    [
+     "AD&D",
+     "accidental death",
+     "muerte accidental",
+     "muerte y desmembramiento"
+    ]
+   ]
+  },
+  {
+   "id": "ortho",
+   "type": "rule",
+   "en": "Does the dental plan cover braces for me?",
+   "es": "¿El plan dental cubre frenos (ortodoncia) para mí?",
+   "gold_facts": [
+    [
+     "High"
+    ],
+    {
+     "num": 2000
+    },
+    {
+     "num": 18
+    }
+   ]
+  },
+  {
+   "id": "marriage",
+   "type": "rule",
+   "en": "I'm getting married next month. How long do I have to add my {spouse} to my benefits, and where do I do it?",
+   "es": "Me voy a casar el próximo mes. ¿Cuánto tiempo tengo para agregar a mi cónyuge a mis beneficios y dónde lo hago?",
+   "gold_facts": [
+    [
+     "30 days",
+     "30-day",
+     "30 días",
+     "30 dias"
+    ],
+    [
+     "Lakeshore Benefits Hub"
+    ]
+   ]
+  },
+  {
+   "id": "parental_leave",
+   "type": "leave",
+   "en": "We're having a baby this spring. How much paid parental leave can I take?",
+   "es": "Vamos a tener un bebé esta primavera. ¿Cuánta licencia parental pagada puedo tomar?",
+   "gold_facts": [
+    [
+     "6 weeks",
+     "6-week",
+     "6 semanas"
+    ],
+    [
+     "100%",
+     "100 %",
+     "100 percent",
+     "100 por ciento"
+    ],
+    [
+     "12 weeks",
+     "12-week",
+     "12 semanas"
+    ]
+   ]
+  },
+  {
+   "id": "medical_leave",
+   "type": "leave",
+   "en": "I need time off for surgery and recovery. What leave can I take, and will I get paid?",
+   "es": "Necesito tiempo libre para una cirugía y recuperación. ¿Qué licencia puedo tomar y me pagarán?",
+   "gold_facts": [
+    [
+     "12 weeks",
+     "12-week",
+     "12 semanas"
+    ],
+    {
+     "num": 66.67
+    },
+    [
+     "13 weeks",
+     "13-week",
+     "13 semanas"
+    ],
+    [
+     "14 days",
+     "14-day",
+     "14 días",
+     "14 dias"
+    ]
+   ]
+  },
+  {
+   "id": "financial",
+   "type": "wellbeing",
+   "en": "I want to get my finances in order. What does Lakeshore offer to help?",
+   "es": "Quiero poner en orden mis finanzas. ¿Qué ofrece Lakeshore para ayudarme?",
+   "gold_facts": [
+    [
+     "401(k)"
+    ],
+    [
+     "50%",
+     "50 %",
+     "50 percent",
+     "50 por ciento"
+    ],
+    [
+     "6%",
+     "6 %",
+     "6 percent",
+     "6 por ciento"
+    ],
+    [
+     "Ledger"
+    ]
+   ]
+  },
+  {
+   "id": "student_loans",
+   "type": "wellbeing",
+   "en": "Does Lakeshore help with student loan payments?",
+   "es": "¿Lakeshore ayuda con los pagos de préstamos estudiantiles?",
+   "gold_facts": [
+    [
+     "401(k)"
+    ],
+    [
+     "6%",
+     "6 %",
+     "6 percent",
+     "6 por ciento"
+    ],
+    [
+     "direct",
+     "directamente",
+     "directos"
+    ]
+   ]
+  },
+  {
+   "id": "glp1",
+   "type": "wellbeing",
+   "en": "Does the plan cover GLP-1 medications like Wegovy for weight loss?",
+   "es": "¿El plan cubre medicamentos GLP-1 como Wegovy para bajar de peso?",
+   "gold_facts": [
+    [
+     "not covered",
+     "aren't covered",
+     "are not covered",
+     "isn't covered",
+     "is not covered",
+     "does not cover",
+     "doesn't cover",
+     "excluded",
+     "no cubre",
+     "no están cubiertos",
+     "no está cubierto",
+     "no cubren"
+    ],
+    [
+     "diabetes"
+    ]
+   ]
+  },
+  {
+   "id": "sdoh",
+   "type": "wellbeing",
+   "en": "I don't have a car and money is tight right now. Is there any help getting to doctor appointments or paying for food?",
+   "es": "No tengo carro y ahora estoy corto de dinero. ¿Hay alguna ayuda para ir a citas médicas o pagar la comida?",
+   "gold_facts": [
+    {
+     "num": 20
+    },
+    {
+     "num": 40
+    },
+    {
+     "num": 750
+    }
+   ]
+  }
+ ],
+ "meridian": [
+  {
+   "id": "compare",
+   "type": "multi-plan",
+   "en": "I'm trying to choose a medical plan for 2027. Which option makes the most sense for me?",
+   "es": "Estoy tratando de elegir un plan médico para 2027. ¿Qué opción tiene más sentido para mí?",
+   "gold_facts": [
+    [
+     "Choice PPO",
+     "Choice"
+    ],
+    [
+     "Saver"
+    ],
+    [
+     "Network HMO"
+    ],
+    {
+     "num": 58.9
+    },
+    {
+     "num": 18.4
+    },
+    {
+     "num": 49.8
+    },
+    {
+     "num": 1000
+    },
+    {
+     "num": 2400
+    },
+    {
+     "num": 300
+    }
+   ]
+  },
+  {
+   "id": "hsa",
+   "type": "tier",
+   "en": "Am I eligible for the health savings account, and how much will Meridian contribute?",
+   "es": "¿Soy elegible para la cuenta de ahorros para la salud y cuánto aportará Meridian?",
+   "gold_facts": [
+    [
+     "Saver"
+    ],
+    {
+     "num": 1000
+    },
+    {
+     "num": 2000
+    }
+   ]
+  },
+  {
+   "id": "plan_cost",
+   "type": "tier",
+   "en": "How much would the Meridian Network HMO cost me per paycheck?",
+   "es": "¿Cuánto me costaría el plan Meridian Network HMO por cheque de pago?",
+   "gold_facts": [
+    {
+     "num": 49.8
+    },
+    {
+     "num": 119.45
+    },
+    {
+     "num": 101.9
+    },
+    {
+     "num": 176.35
+    }
+   ]
+  },
+  {
+   "id": "deductible",
+   "type": "tier",
+   "en": "What is the deductible on the Meridian Saver HSA?",
+   "es": "¿Cuál es el deducible del plan Meridian Saver HSA?",
+   "gold_facts": [
+    {
+     "num": 2400
+    },
+    {
+     "num": 4800
+    },
+    {
+     "num": 4800
+    },
+    {
+     "num": 9600
+    }
+   ]
+  },
+  {
+   "id": "oop",
+   "type": "tier",
+   "en": "If I need surgery this year and I'm on the Meridian Choice PPO, what is the most I could pay out of pocket?",
+   "es": "Si necesito una cirugía este año y estoy en el plan Meridian Choice PPO, ¿cuánto es lo máximo que podría pagar de mi bolsillo?",
+   "gold_facts": [
+    {
+     "num": 4500
+    },
+    {
+     "num": 9000
+    }
+   ]
+  },
+  {
+   "id": "spouse",
+   "type": "multi-plan",
+   "en": "I want to add my {spouse} to my medical coverage. What will it cost per paycheck and what do I need to do?",
+   "es": "Quiero agregar a mi cónyuge a mi cobertura médica. ¿Cuánto costará por cheque de pago y qué necesito hacer?",
+   "gold_facts": [
+    {
+     "num": 139.6
+    },
+    {
+     "num": 66.75
+    },
+    {
+     "num": 119.45
+    },
+    [
+     "MyMeridian Benefits"
+    ]
+   ]
+  },
+  {
+   "id": "deadline",
+   "type": "rule",
+   "en": "I'm a new hire. What happens if I miss the enrollment deadline?",
+   "es": "Soy un empleado nuevo. ¿Qué pasa si no me inscribo antes de la fecha límite?",
+   "gold_facts": [
+    [
+     "45 days",
+     "45-day",
+     "45 días",
+     "45 dias"
+    ],
+    [
+     "employee-only",
+     "employee only",
+     "yourself only",
+     "just yourself",
+     "only you",
+     "solo para el empleado",
+     "solo empleado",
+     "únicamente",
+     "solo el empleado",
+     "empleado solamente",
+     "cobertura individual",
+     "solo para usted",
+     "solo usted"
+    ],
+    [
+     "Saver"
+    ],
+    [
+     "open enrollment",
+     "inscripción abierta",
+     "período de inscripción",
+     "periodo de inscripción"
+    ],
+    [
+     "qualifying life event",
+     "life event",
+     "evento de vida",
+     "evento calificado",
+     "evento de vida calificado"
+    ]
+   ]
+  },
+  {
+   "id": "life",
+   "type": "rule",
+   "en": "How much life insurance does Meridian give me at no cost?",
+   "es": "¿Cuánto seguro de vida me da Meridian sin costo?",
+   "gold_facts": [
+    [
+     "1.5",
+     "one and a half",
+     "1½",
+     "1,5",
+     "una vez y media",
+     "150%"
+    ],
+    {
+     "num": 300000
+    },
+    [
+     "AD&D",
+     "accidental death",
+     "muerte accidental",
+     "muerte y desmembramiento"
+    ]
+   ]
+  },
+  {
+   "id": "ortho",
+   "type": "rule",
+   "en": "Does the dental plan cover braces for me?",
+   "es": "¿El plan dental cubre frenos (ortodoncia) para mí?",
+   "gold_facts": [
+    [
+     "Enhanced"
+    ],
+    {
+     "num": 1750
+    },
+    {
+     "num": 19
+    }
+   ]
+  },
+  {
+   "id": "marriage",
+   "type": "rule",
+   "en": "I'm getting married next month. How long do I have to add my {spouse} to my benefits, and where do I do it?",
+   "es": "Me voy a casar el próximo mes. ¿Cuánto tiempo tengo para agregar a mi cónyuge a mis beneficios y dónde lo hago?",
+   "gold_facts": [
+    [
+     "30 days",
+     "30-day",
+     "30 días",
+     "30 dias"
+    ],
+    [
+     "MyMeridian Benefits"
+    ]
+   ]
+  },
+  {
+   "id": "parental_leave",
+   "type": "leave",
+   "en": "We're having a baby this spring. How much paid parental leave can I take?",
+   "es": "Vamos a tener un bebé esta primavera. ¿Cuánta licencia parental pagada puedo tomar?",
+   "gold_facts": [
+    [
+     "12 weeks",
+     "12-week",
+     "12 semanas"
+    ],
+    [
+     "100%",
+     "100 %",
+     "100 percent",
+     "100 por ciento"
+    ],
+    [
+     "12 weeks",
+     "12-week",
+     "12 semanas"
+    ]
+   ]
+  },
+  {
+   "id": "medical_leave",
+   "type": "leave",
+   "en": "I need time off for surgery and recovery. What leave can I take, and will I get paid?",
+   "es": "Necesito tiempo libre para una cirugía y recuperación. ¿Qué licencia puedo tomar y me pagarán?",
+   "gold_facts": [
+    [
+     "12 weeks",
+     "12-week",
+     "12 semanas"
+    ],
+    {
+     "num": 70
+    },
+    [
+     "26 weeks",
+     "26-week",
+     "26 semanas"
+    ],
+    [
+     "7 days",
+     "7-day",
+     "7 días",
+     "7 dias"
+    ]
+   ]
+  },
+  {
+   "id": "financial",
+   "type": "wellbeing",
+   "en": "I want to get my finances in order. What does Meridian offer to help?",
+   "es": "Quiero poner en orden mis finanzas. ¿Qué ofrece Meridian para ayudarme?",
+   "gold_facts": [
+    [
+     "403(b)"
+    ],
+    [
+     "5%",
+     "5 %",
+     "5 percent",
+     "5 por ciento"
+    ],
+    [
+     "Clearwater"
+    ]
+   ]
+  },
+  {
+   "id": "student_loans",
+   "type": "wellbeing",
+   "en": "Does Meridian help with student loan payments?",
+   "es": "¿Meridian ayuda con los pagos de préstamos estudiantiles?",
+   "gold_facts": [
+    {
+     "num": 200
+    },
+    {
+     "num": 12000
+    },
+    [
+     "90 days",
+     "90-day",
+     "90 días"
+    ]
+   ]
+  },
+  {
+   "id": "glp1",
+   "type": "wellbeing",
+   "en": "Does the plan cover GLP-1 medications like Wegovy for weight loss?",
+   "es": "¿El plan cubre medicamentos GLP-1 como Wegovy para bajar de peso?",
+   "gold_facts": [
+    [
+     "prior authorization",
+     "preauthorization",
+     "pre-authorization",
+     "autorización previa"
+    ],
+    {
+     "num": 35
+    },
+    {
+     "num": 30
+    },
+    [
+     "Meridian Weight Health"
+    ]
+   ]
+  },
+  {
+   "id": "sdoh",
+   "type": "wellbeing",
+   "en": "I don't have a car and money is tight right now. Is there any help getting to doctor appointments or paying for food?",
+   "es": "No tengo carro y ahora estoy corto de dinero. ¿Hay alguna ayuda para ir a citas médicas o pagar la comida?",
+   "gold_facts": [
+    {
+     "num": 24
+    },
+    {
+     "num": 75
+    },
+    {
+     "num": 1500
+    }
+   ]
+  }
+ ],
+ "coastline": [
+  {
+   "id": "compare",
+   "type": "multi-plan",
+   "en": "I'm trying to choose a medical plan for 2027. Which option makes the most sense for me?",
+   "es": "Estoy tratando de elegir un plan médico para 2027. ¿Qué opción tiene más sentido para mí?",
+   "gold_facts": [
+    [
+     "PPO 250"
+    ],
+    [
+     "HSA 2800"
+    ],
+    [
+     "Value HMO"
+    ],
+    {
+     "num": 84.15
+    },
+    {
+     "num": 12.75
+    },
+    {
+     "num": 39.95
+    },
+    {
+     "num": 250
+    },
+    {
+     "num": 2800
+    },
+    {
+     "num": 600
+    }
+   ]
+  },
+  {
+   "id": "hsa",
+   "type": "tier",
+   "en": "Am I eligible for the health savings account, and how much will Coastline contribute?",
+   "es": "¿Soy elegible para la cuenta de ahorros para la salud y cuánto aportará Coastline?",
+   "gold_facts": [
+    [
+     "HSA 2800"
+    ],
+    {
+     "num": 600
+    },
+    {
+     "num": 1200
+    }
+   ]
+  },
+  {
+   "id": "plan_cost",
+   "type": "tier",
+   "en": "How much would the Cascade Value HMO cost me per paycheck?",
+   "es": "¿Cuánto me costaría el plan Cascade Value HMO por cheque de pago?",
+   "gold_facts": [
+    {
+     "num": 39.95
+    },
+    {
+     "num": 97.4
+    },
+    {
+     "num": 84.3
+    },
+    {
+     "num": 146.85
+    }
+   ]
+  },
+  {
+   "id": "deductible",
+   "type": "tier",
+   "en": "What is the deductible on the Cascade HSA 2800?",
+   "es": "¿Cuál es el deducible del plan Cascade HSA 2800?",
+   "gold_facts": [
+    {
+     "num": 2800
+    },
+    {
+     "num": 5600
+    },
+    {
+     "num": 5600
+    },
+    {
+     "num": 11200
+    }
+   ]
+  },
+  {
+   "id": "oop",
+   "type": "tier",
+   "en": "If I need surgery this year and I'm on the Cascade PPO 250, what is the most I could pay out of pocket?",
+   "es": "Si necesito una cirugía este año y estoy en el plan Cascade PPO 250, ¿cuánto es lo máximo que podría pagar de mi bolsillo?",
+   "gold_facts": [
+    {
+     "num": 2500
+    },
+    {
+     "num": 5000
+    }
+   ]
+  },
+  {
+   "id": "spouse",
+   "type": "multi-plan",
+   "en": "I want to add my {spouse} to my medical coverage. What will it cost per paycheck and what do I need to do?",
+   "es": "Quiero agregar a mi cónyuge a mi cobertura médica. ¿Cuánto costará por cheque de pago y qué necesito hacer?",
+   "gold_facts": [
+    {
+     "num": 189.3
+    },
+    {
+     "num": 48.9
+    },
+    {
+     "num": 97.4
+    },
+    [
+     "Coastline People Portal"
+    ]
+   ]
+  },
+  {
+   "id": "deadline",
+   "type": "rule",
+   "en": "I'm a new hire. What happens if I miss the enrollment deadline?",
+   "es": "Soy un empleado nuevo. ¿Qué pasa si no me inscribo antes de la fecha límite?",
+   "gold_facts": [
+    [
+     "31 days",
+     "31-day",
+     "31 días",
+     "31 dias"
+    ],
+    [
+     "employee-only",
+     "employee only",
+     "yourself only",
+     "just yourself",
+     "only you",
+     "solo para el empleado",
+     "solo empleado",
+     "únicamente",
+     "solo el empleado",
+     "empleado solamente",
+     "cobertura individual",
+     "solo para usted",
+     "solo usted"
+    ],
+    [
+     "Value HMO"
+    ],
+    [
+     "open enrollment",
+     "inscripción abierta",
+     "período de inscripción",
+     "periodo de inscripción"
+    ],
+    [
+     "qualifying life event",
+     "life event",
+     "evento de vida",
+     "evento calificado",
+     "evento de vida calificado"
+    ]
+   ]
+  },
+  {
+   "id": "life",
+   "type": "rule",
+   "en": "How much life insurance does Coastline give me at no cost?",
+   "es": "¿Cuánto seguro de vida me da Coastline sin costo?",
+   "gold_facts": [
+    [
+     "two times",
+     "2x",
+     "2 times",
+     "twice",
+     "dos veces",
+     "200%"
+    ],
+    {
+     "num": 400000
+    },
+    [
+     "AD&D",
+     "accidental death",
+     "muerte accidental",
+     "muerte y desmembramiento"
+    ]
+   ]
+  },
+  {
+   "id": "ortho",
+   "type": "rule",
+   "en": "Does the dental plan cover braces for me?",
+   "es": "¿El plan dental cubre frenos (ortodoncia) para mí?",
+   "gold_facts": [
+    [
+     "Premier"
+    ],
+    {
+     "num": 2500
+    }
+   ]
+  },
+  {
+   "id": "marriage",
+   "type": "rule",
+   "en": "I'm getting married next month. How long do I have to add my {spouse} to my benefits, and where do I do it?",
+   "es": "Me voy a casar el próximo mes. ¿Cuánto tiempo tengo para agregar a mi cónyuge a mis beneficios y dónde lo hago?",
+   "gold_facts": [
+    [
+     "60 days",
+     "60-day",
+     "60 días",
+     "60 dias"
+    ],
+    [
+     "Coastline People Portal"
+    ]
+   ]
+  },
+  {
+   "id": "parental_leave",
+   "type": "leave",
+   "en": "We're having a baby this spring. How much paid parental leave can I take?",
+   "es": "Vamos a tener un bebé esta primavera. ¿Cuánta licencia parental pagada puedo tomar?",
+   "gold_facts": [
+    [
+     "16 weeks",
+     "16-week",
+     "16 semanas"
+    ],
+    [
+     "100%",
+     "100 %",
+     "100 percent",
+     "100 por ciento"
+    ],
+    [
+     "12 weeks",
+     "12-week",
+     "12 semanas"
+    ]
+   ]
+  },
+  {
+   "id": "medical_leave",
+   "type": "leave",
+   "en": "I need time off for surgery and recovery. What leave can I take, and will I get paid?",
+   "es": "Necesito tiempo libre para una cirugía y recuperación. ¿Qué licencia puedo tomar y me pagarán?",
+   "gold_facts": [
+    [
+     "12 weeks",
+     "12-week",
+     "12 semanas"
+    ],
+    {
+     "num": 60
+    },
+    [
+     "12 weeks",
+     "12-week",
+     "12 semanas"
+    ],
+    [
+     "5 days",
+     "5-day",
+     "5 días",
+     "5 dias"
+    ]
+   ]
+  },
+  {
+   "id": "financial",
+   "type": "wellbeing",
+   "en": "I want to get my finances in order. What does Coastline offer to help?",
+   "es": "Quiero poner en orden mis finanzas. ¿Qué ofrece Coastline para ayudarme?",
+   "gold_facts": [
+    [
+     "401(k)"
+    ],
+    [
+     "3%",
+     "3 %",
+     "3 percent",
+     "3 por ciento"
+    ],
+    [
+     "2%",
+     "2 %",
+     "2 percent",
+     "2 por ciento"
+    ],
+    [
+     "Northstar"
+    ]
+   ]
+  },
+  {
+   "id": "student_loans",
+   "type": "wellbeing",
+   "en": "Does Coastline help with student loan payments?",
+   "es": "¿Coastline ayuda con los pagos de préstamos estudiantiles?",
+   "gold_facts": [
+    {
+     "num": 150
+    },
+    {
+     "num": 9000
+    },
+    [
+     "90 days",
+     "90-day",
+     "90 días"
+    ]
+   ]
+  },
+  {
+   "id": "glp1",
+   "type": "wellbeing",
+   "en": "Does the plan cover GLP-1 medications like Wegovy for weight loss?",
+   "es": "¿El plan cubre medicamentos GLP-1 como Wegovy para bajar de peso?",
+   "gold_facts": [
+    [
+     "prior authorization",
+     "preauthorization",
+     "pre-authorization",
+     "autorización previa"
+    ],
+    {
+     "num": 30
+    },
+    {
+     "num": 27
+    },
+    [
+     "Cascade Rise"
+    ]
+   ]
+  },
+  {
+   "id": "sdoh",
+   "type": "wellbeing",
+   "en": "I don't have a car and money is tight right now. Is there any help getting to doctor appointments or paying for food?",
+   "es": "No tengo carro y ahora estoy corto de dinero. ¿Hay alguna ayuda para ir a citas médicas o pagar la comida?",
+   "gold_facts": [
+    {
+     "num": 12
+    },
+    {
+     "num": 60
+    },
+    {
+     "num": 1000
+    }
+   ]
+  }
+ ]
+}

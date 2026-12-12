@@ -1,0 +1,7780 @@
+{
+ "acme": [
+  {
+   "id": "compare@en",
+   "base_question": "compare",
+   "language": "en",
+   "type": "multi-plan",
+   "text": "I'm trying to choose a medical plan for 2027. Which option makes the most sense for me?",
+   "gold_facts": [
+    [
+     "PPO 500"
+    ],
+    [
+     "PPO 1000"
+    ],
+    [
+     "Select HMO",
+     "HMO Select"
+    ],
+    {
+     "num": 62.4
+    },
+    {
+     "num": 28.15
+    },
+    {
+     "num": 45.6
+    },
+    {
+     "num": 500
+    },
+    {
+     "num": 1700
+    },
+    {
+     "num": 250
+    }
+   ]
+  },
+  {
+   "id": "hsa@en",
+   "base_question": "hsa",
+   "language": "en",
+   "type": "tier",
+   "text": "Am I eligible for the health savings account, and how much will Acme contribute?",
+   "gold_facts": [
+    [
+     "PPO 1000"
+    ],
+    {
+     "num": 750
+    },
+    {
+     "num": 1500
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@en",
+   "base_question": "plan_cost",
+   "language": "en",
+   "type": "tier",
+   "text": "How much would the Northwind Select HMO cost me per paycheck?",
+   "gold_facts": [
+    {
+     "num": 45.6
+    },
+    {
+     "num": 112.35
+    },
+    {
+     "num": 96.2
+    },
+    {
+     "num": 168.4
+    }
+   ]
+  },
+  {
+   "id": "deductible@en",
+   "base_question": "deductible",
+   "language": "en",
+   "type": "tier",
+   "text": "What is the deductible on the Northwind PPO 1000 HSA?",
+   "gold_facts": [
+    {
+     "num": 1700
+    },
+    {
+     "num": 3400
+    },
+    {
+     "num": 3400
+    },
+    {
+     "num": 6800
+    }
+   ]
+  },
+  {
+   "id": "oop@en",
+   "base_question": "oop",
+   "language": "en",
+   "type": "tier",
+   "text": "If I need surgery this year and I'm on the Northwind PPO 500, what is the most I could pay out of pocket?",
+   "gold_facts": [
+    {
+     "num": 3000
+    },
+    {
+     "num": 6000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@en",
+   "base_question": "sdoh",
+   "language": "en",
+   "type": "wellbeing",
+   "text": "I don't have a car and money is tight right now. Is there any help getting to doctor appointments or paying for food?",
+   "gold_facts": [
+    {
+     "num": 12
+    },
+    {
+     "num": 50
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "compare@es",
+   "base_question": "compare",
+   "language": "es",
+   "type": "multi-plan",
+   "text": "Estoy tratando de elegir un plan médico para 2027. ¿Qué opción tiene más sentido para mí?",
+   "gold_facts": [
+    [
+     "PPO 500"
+    ],
+    [
+     "PPO 1000"
+    ],
+    [
+     "Select HMO",
+     "HMO Select"
+    ],
+    {
+     "num": 62.4
+    },
+    {
+     "num": 28.15
+    },
+    {
+     "num": 45.6
+    },
+    {
+     "num": 500
+    },
+    {
+     "num": 1700
+    },
+    {
+     "num": 250
+    }
+   ]
+  },
+  {
+   "id": "hsa@es",
+   "base_question": "hsa",
+   "language": "es",
+   "type": "tier",
+   "text": "¿Soy elegible para la cuenta de ahorros para la salud y cuánto aportará Acme?",
+   "gold_facts": [
+    [
+     "PPO 1000"
+    ],
+    {
+     "num": 750
+    },
+    {
+     "num": 1500
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@es",
+   "base_question": "plan_cost",
+   "language": "es",
+   "type": "tier",
+   "text": "¿Cuánto me costaría el plan Northwind Select HMO por cheque de pago?",
+   "gold_facts": [
+    {
+     "num": 45.6
+    },
+    {
+     "num": 112.35
+    },
+    {
+     "num": 96.2
+    },
+    {
+     "num": 168.4
+    }
+   ]
+  },
+  {
+   "id": "deductible@es",
+   "base_question": "deductible",
+   "language": "es",
+   "type": "tier",
+   "text": "¿Cuál es el deducible del plan Northwind PPO 1000 HSA?",
+   "gold_facts": [
+    {
+     "num": 1700
+    },
+    {
+     "num": 3400
+    },
+    {
+     "num": 3400
+    },
+    {
+     "num": 6800
+    }
+   ]
+  },
+  {
+   "id": "oop@es",
+   "base_question": "oop",
+   "language": "es",
+   "type": "tier",
+   "text": "Si necesito una cirugía este año y estoy en el plan Northwind PPO 500, ¿cuánto es lo máximo que podría pagar de mi bolsillo?",
+   "gold_facts": [
+    {
+     "num": 3000
+    },
+    {
+     "num": 6000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@es",
+   "base_question": "sdoh",
+   "language": "es",
+   "type": "wellbeing",
+   "text": "No tengo carro y ahora estoy corto de dinero. ¿Hay alguna ayuda para ir a citas médicas o pagar la comida?",
+   "gold_facts": [
+    {
+     "num": 12
+    },
+    {
+     "num": 50
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "compare@pt",
+   "base_question": "compare",
+   "language": "pt",
+   "type": "multi-plan",
+   "text": "Estou tentando escolher um plano médico para 2027. Qual opção faz mais sentido para mim?",
+   "gold_facts": [
+    [
+     "PPO 500"
+    ],
+    [
+     "PPO 1000"
+    ],
+    [
+     "Select HMO",
+     "HMO Select"
+    ],
+    {
+     "num": 62.4
+    },
+    {
+     "num": 28.15
+    },
+    {
+     "num": 45.6
+    },
+    {
+     "num": 500
+    },
+    {
+     "num": 1700
+    },
+    {
+     "num": 250
+    }
+   ]
+  },
+  {
+   "id": "hsa@pt",
+   "base_question": "hsa",
+   "language": "pt",
+   "type": "tier",
+   "text": "Sou elegível para a conta poupança de saúde (HSA) e quanto a Acme vai contribuir?",
+   "gold_facts": [
+    [
+     "PPO 1000"
+    ],
+    {
+     "num": 750
+    },
+    {
+     "num": 1500
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@pt",
+   "base_question": "plan_cost",
+   "language": "pt",
+   "type": "tier",
+   "text": "Quanto o plano Northwind Select HMO me custaria por contracheque?",
+   "gold_facts": [
+    {
+     "num": 45.6
+    },
+    {
+     "num": 112.35
+    },
+    {
+     "num": 96.2
+    },
+    {
+     "num": 168.4
+    }
+   ]
+  },
+  {
+   "id": "deductible@pt",
+   "base_question": "deductible",
+   "language": "pt",
+   "type": "tier",
+   "text": "Qual é a franquia (dedutível) do plano Northwind PPO 1000 HSA?",
+   "gold_facts": [
+    {
+     "num": 1700
+    },
+    {
+     "num": 3400
+    },
+    {
+     "num": 3400
+    },
+    {
+     "num": 6800
+    }
+   ]
+  },
+  {
+   "id": "oop@pt",
+   "base_question": "oop",
+   "language": "pt",
+   "type": "tier",
+   "text": "Se eu precisar de uma cirurgia este ano e estiver no plano Northwind PPO 500, qual é o máximo que eu poderia pagar do meu bolso?",
+   "gold_facts": [
+    {
+     "num": 3000
+    },
+    {
+     "num": 6000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@pt",
+   "base_question": "sdoh",
+   "language": "pt",
+   "type": "wellbeing",
+   "text": "Não tenho carro e estou com pouco dinheiro agora. Existe alguma ajuda para ir às consultas médicas ou para pagar comida?",
+   "gold_facts": [
+    {
+     "num": 12
+    },
+    {
+     "num": 50
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "compare@fr",
+   "base_question": "compare",
+   "language": "fr",
+   "type": "multi-plan",
+   "text": "J'essaie de choisir un régime d'assurance maladie pour 2027. Quelle option me convient le mieux ?",
+   "gold_facts": [
+    [
+     "PPO 500"
+    ],
+    [
+     "PPO 1000"
+    ],
+    [
+     "Select HMO",
+     "HMO Select"
+    ],
+    {
+     "num": 62.4
+    },
+    {
+     "num": 28.15
+    },
+    {
+     "num": 45.6
+    },
+    {
+     "num": 500
+    },
+    {
+     "num": 1700
+    },
+    {
+     "num": 250
+    }
+   ]
+  },
+  {
+   "id": "hsa@fr",
+   "base_question": "hsa",
+   "language": "fr",
+   "type": "tier",
+   "text": "Suis-je admissible au compte d'épargne santé (HSA), et combien Acme va-t-il cotiser ?",
+   "gold_facts": [
+    [
+     "PPO 1000"
+    ],
+    {
+     "num": 750
+    },
+    {
+     "num": 1500
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@fr",
+   "base_question": "plan_cost",
+   "language": "fr",
+   "type": "tier",
+   "text": "Combien me coûterait le régime Northwind Select HMO par paie ?",
+   "gold_facts": [
+    {
+     "num": 45.6
+    },
+    {
+     "num": 112.35
+    },
+    {
+     "num": 96.2
+    },
+    {
+     "num": 168.4
+    }
+   ]
+  },
+  {
+   "id": "deductible@fr",
+   "base_question": "deductible",
+   "language": "fr",
+   "type": "tier",
+   "text": "Quelle est la franchise du régime Northwind PPO 1000 HSA ?",
+   "gold_facts": [
+    {
+     "num": 1700
+    },
+    {
+     "num": 3400
+    },
+    {
+     "num": 3400
+    },
+    {
+     "num": 6800
+    }
+   ]
+  },
+  {
+   "id": "oop@fr",
+   "base_question": "oop",
+   "language": "fr",
+   "type": "tier",
+   "text": "Si j'ai besoin d'une opération cette année et que je suis au régime Northwind PPO 500, quel est le maximum que je pourrais payer de ma poche ?",
+   "gold_facts": [
+    {
+     "num": 3000
+    },
+    {
+     "num": 6000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@fr",
+   "base_question": "sdoh",
+   "language": "fr",
+   "type": "wellbeing",
+   "text": "Je n'ai pas de voiture et j'ai peu d'argent en ce moment. Existe-t-il une aide pour aller à mes rendez-vous médicaux ou pour payer la nourriture ?",
+   "gold_facts": [
+    {
+     "num": 12
+    },
+    {
+     "num": 50
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "compare@de",
+   "base_question": "compare",
+   "language": "de",
+   "type": "multi-plan",
+   "text": "Ich versuche, einen Krankenversicherungsplan für 2027 auszuwählen. Welche Option ist für mich am sinnvollsten?",
+   "gold_facts": [
+    [
+     "PPO 500"
+    ],
+    [
+     "PPO 1000"
+    ],
+    [
+     "Select HMO",
+     "HMO Select"
+    ],
+    {
+     "num": 62.4
+    },
+    {
+     "num": 28.15
+    },
+    {
+     "num": 45.6
+    },
+    {
+     "num": 500
+    },
+    {
+     "num": 1700
+    },
+    {
+     "num": 250
+    }
+   ]
+  },
+  {
+   "id": "hsa@de",
+   "base_question": "hsa",
+   "language": "de",
+   "type": "tier",
+   "text": "Habe ich Anspruch auf das Gesundheitssparkonto (HSA), und wie viel zahlt Acme ein?",
+   "gold_facts": [
+    [
+     "PPO 1000"
+    ],
+    {
+     "num": 750
+    },
+    {
+     "num": 1500
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@de",
+   "base_question": "plan_cost",
+   "language": "de",
+   "type": "tier",
+   "text": "Wie viel würde mich der Northwind Select HMO pro Gehaltsabrechnung kosten?",
+   "gold_facts": [
+    {
+     "num": 45.6
+    },
+    {
+     "num": 112.35
+    },
+    {
+     "num": 96.2
+    },
+    {
+     "num": 168.4
+    }
+   ]
+  },
+  {
+   "id": "deductible@de",
+   "base_question": "deductible",
+   "language": "de",
+   "type": "tier",
+   "text": "Wie hoch ist der Selbstbehalt beim Northwind PPO 1000 HSA?",
+   "gold_facts": [
+    {
+     "num": 1700
+    },
+    {
+     "num": 3400
+    },
+    {
+     "num": 3400
+    },
+    {
+     "num": 6800
+    }
+   ]
+  },
+  {
+   "id": "oop@de",
+   "base_question": "oop",
+   "language": "de",
+   "type": "tier",
+   "text": "Wenn ich dieses Jahr eine Operation brauche und im Northwind PPO 500 bin, wie viel müsste ich höchstens aus eigener Tasche zahlen?",
+   "gold_facts": [
+    {
+     "num": 3000
+    },
+    {
+     "num": 6000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@de",
+   "base_question": "sdoh",
+   "language": "de",
+   "type": "wellbeing",
+   "text": "Ich habe kein Auto und gerade wenig Geld. Gibt es Hilfe, um zu Arztterminen zu kommen oder Lebensmittel zu bezahlen?",
+   "gold_facts": [
+    {
+     "num": 12
+    },
+    {
+     "num": 50
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "compare@zh",
+   "base_question": "compare",
+   "language": "zh",
+   "type": "multi-plan",
+   "text": "我正在为2027年选择医疗计划。哪个选项最适合我？",
+   "gold_facts": [
+    [
+     "PPO 500"
+    ],
+    [
+     "PPO 1000"
+    ],
+    [
+     "Select HMO",
+     "HMO Select"
+    ],
+    {
+     "num": 62.4
+    },
+    {
+     "num": 28.15
+    },
+    {
+     "num": 45.6
+    },
+    {
+     "num": 500
+    },
+    {
+     "num": 1700
+    },
+    {
+     "num": 250
+    }
+   ]
+  },
+  {
+   "id": "hsa@zh",
+   "base_question": "hsa",
+   "language": "zh",
+   "type": "tier",
+   "text": "我有资格使用健康储蓄账户（HSA）吗？Acme会存入多少钱？",
+   "gold_facts": [
+    [
+     "PPO 1000"
+    ],
+    {
+     "num": 750
+    },
+    {
+     "num": 1500
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@zh",
+   "base_question": "plan_cost",
+   "language": "zh",
+   "type": "tier",
+   "text": "Northwind Select HMO每个发薪期要花我多少钱？",
+   "gold_facts": [
+    {
+     "num": 45.6
+    },
+    {
+     "num": 112.35
+    },
+    {
+     "num": 96.2
+    },
+    {
+     "num": 168.4
+    }
+   ]
+  },
+  {
+   "id": "deductible@zh",
+   "base_question": "deductible",
+   "language": "zh",
+   "type": "tier",
+   "text": "Northwind PPO 1000 HSA的免赔额是多少？",
+   "gold_facts": [
+    {
+     "num": 1700
+    },
+    {
+     "num": 3400
+    },
+    {
+     "num": 3400
+    },
+    {
+     "num": 6800
+    }
+   ]
+  },
+  {
+   "id": "oop@zh",
+   "base_question": "oop",
+   "language": "zh",
+   "type": "tier",
+   "text": "如果我今年需要做手术，而我参加的是Northwind PPO 500，我最多可能要自付多少钱？",
+   "gold_facts": [
+    {
+     "num": 3000
+    },
+    {
+     "num": 6000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@zh",
+   "base_question": "sdoh",
+   "language": "zh",
+   "type": "wellbeing",
+   "text": "我没有车，现在手头也很紧。有没有什么帮助可以让我去看医生，或者帮我支付食物费用？",
+   "gold_facts": [
+    {
+     "num": 12
+    },
+    {
+     "num": 50
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "compare@ja",
+   "base_question": "compare",
+   "language": "ja",
+   "type": "multi-plan",
+   "text": "2027年の医療プランを選ぼうとしています。私にとって最も合理的な選択肢はどれですか？",
+   "gold_facts": [
+    [
+     "PPO 500"
+    ],
+    [
+     "PPO 1000"
+    ],
+    [
+     "Select HMO",
+     "HMO Select"
+    ],
+    {
+     "num": 62.4
+    },
+    {
+     "num": 28.15
+    },
+    {
+     "num": 45.6
+    },
+    {
+     "num": 500
+    },
+    {
+     "num": 1700
+    },
+    {
+     "num": 250
+    }
+   ]
+  },
+  {
+   "id": "hsa@ja",
+   "base_question": "hsa",
+   "language": "ja",
+   "type": "tier",
+   "text": "私は医療貯蓄口座（HSA）の対象になりますか？また、Acmeはいくら拠出しますか？",
+   "gold_facts": [
+    [
+     "PPO 1000"
+    ],
+    {
+     "num": 750
+    },
+    {
+     "num": 1500
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@ja",
+   "base_question": "plan_cost",
+   "language": "ja",
+   "type": "tier",
+   "text": "Northwind Select HMOは給与1回あたりいくらかかりますか？",
+   "gold_facts": [
+    {
+     "num": 45.6
+    },
+    {
+     "num": 112.35
+    },
+    {
+     "num": 96.2
+    },
+    {
+     "num": 168.4
+    }
+   ]
+  },
+  {
+   "id": "deductible@ja",
+   "base_question": "deductible",
+   "language": "ja",
+   "type": "tier",
+   "text": "Northwind PPO 1000 HSAの免責額（控除額）はいくらですか？",
+   "gold_facts": [
+    {
+     "num": 1700
+    },
+    {
+     "num": 3400
+    },
+    {
+     "num": 3400
+    },
+    {
+     "num": 6800
+    }
+   ]
+  },
+  {
+   "id": "oop@ja",
+   "base_question": "oop",
+   "language": "ja",
+   "type": "tier",
+   "text": "今年手術が必要になり、Northwind PPO 500に加入している場合、自己負担額は最大でいくらになりますか？",
+   "gold_facts": [
+    {
+     "num": 3000
+    },
+    {
+     "num": 6000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@ja",
+   "base_question": "sdoh",
+   "language": "ja",
+   "type": "wellbeing",
+   "text": "車を持っておらず、今はお金に余裕がありません。通院のための移動や食費の支援はありますか？",
+   "gold_facts": [
+    {
+     "num": 12
+    },
+    {
+     "num": 50
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "compare@ko",
+   "base_question": "compare",
+   "language": "ko",
+   "type": "multi-plan",
+   "text": "2027년 의료 플랜을 고르려고 합니다. 저에게 가장 적합한 옵션은 무엇인가요?",
+   "gold_facts": [
+    [
+     "PPO 500"
+    ],
+    [
+     "PPO 1000"
+    ],
+    [
+     "Select HMO",
+     "HMO Select"
+    ],
+    {
+     "num": 62.4
+    },
+    {
+     "num": 28.15
+    },
+    {
+     "num": 45.6
+    },
+    {
+     "num": 500
+    },
+    {
+     "num": 1700
+    },
+    {
+     "num": 250
+    }
+   ]
+  },
+  {
+   "id": "hsa@ko",
+   "base_question": "hsa",
+   "language": "ko",
+   "type": "tier",
+   "text": "저는 건강 저축 계좌(HSA)에 가입할 자격이 있나요? 그리고 Acme는 얼마를 적립해 주나요?",
+   "gold_facts": [
+    [
+     "PPO 1000"
+    ],
+    {
+     "num": 750
+    },
+    {
+     "num": 1500
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@ko",
+   "base_question": "plan_cost",
+   "language": "ko",
+   "type": "tier",
+   "text": "Northwind Select HMO는 급여 1회당 비용이 얼마인가요?",
+   "gold_facts": [
+    {
+     "num": 45.6
+    },
+    {
+     "num": 112.35
+    },
+    {
+     "num": 96.2
+    },
+    {
+     "num": 168.4
+    }
+   ]
+  },
+  {
+   "id": "deductible@ko",
+   "base_question": "deductible",
+   "language": "ko",
+   "type": "tier",
+   "text": "Northwind PPO 1000 HSA의 공제액(디덕터블)은 얼마인가요?",
+   "gold_facts": [
+    {
+     "num": 1700
+    },
+    {
+     "num": 3400
+    },
+    {
+     "num": 3400
+    },
+    {
+     "num": 6800
+    }
+   ]
+  },
+  {
+   "id": "oop@ko",
+   "base_question": "oop",
+   "language": "ko",
+   "type": "tier",
+   "text": "올해 수술이 필요하고 Northwind PPO 500에 가입되어 있다면, 본인 부담금은 최대 얼마인가요?",
+   "gold_facts": [
+    {
+     "num": 3000
+    },
+    {
+     "num": 6000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@ko",
+   "base_question": "sdoh",
+   "language": "ko",
+   "type": "wellbeing",
+   "text": "저는 차가 없고 지금 형편이 어렵습니다. 병원 진료에 가거나 식비를 내는 데 도움을 받을 수 있나요?",
+   "gold_facts": [
+    {
+     "num": 12
+    },
+    {
+     "num": 50
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "compare@vi",
+   "base_question": "compare",
+   "language": "vi",
+   "type": "multi-plan",
+   "text": "Tôi đang chọn gói bảo hiểm y tế cho năm 2027. Lựa chọn nào hợp lý nhất cho tôi?",
+   "gold_facts": [
+    [
+     "PPO 500"
+    ],
+    [
+     "PPO 1000"
+    ],
+    [
+     "Select HMO",
+     "HMO Select"
+    ],
+    {
+     "num": 62.4
+    },
+    {
+     "num": 28.15
+    },
+    {
+     "num": 45.6
+    },
+    {
+     "num": 500
+    },
+    {
+     "num": 1700
+    },
+    {
+     "num": 250
+    }
+   ]
+  },
+  {
+   "id": "hsa@vi",
+   "base_question": "hsa",
+   "language": "vi",
+   "type": "tier",
+   "text": "Tôi có đủ điều kiện tham gia tài khoản tiết kiệm sức khỏe (HSA) không, và Acme sẽ đóng góp bao nhiêu?",
+   "gold_facts": [
+    [
+     "PPO 1000"
+    ],
+    {
+     "num": 750
+    },
+    {
+     "num": 1500
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@vi",
+   "base_question": "plan_cost",
+   "language": "vi",
+   "type": "tier",
+   "text": "Gói Northwind Select HMO sẽ tốn của tôi bao nhiêu mỗi kỳ lương?",
+   "gold_facts": [
+    {
+     "num": 45.6
+    },
+    {
+     "num": 112.35
+    },
+    {
+     "num": 96.2
+    },
+    {
+     "num": 168.4
+    }
+   ]
+  },
+  {
+   "id": "deductible@vi",
+   "base_question": "deductible",
+   "language": "vi",
+   "type": "tier",
+   "text": "Mức khấu trừ của gói Northwind PPO 1000 HSA là bao nhiêu?",
+   "gold_facts": [
+    {
+     "num": 1700
+    },
+    {
+     "num": 3400
+    },
+    {
+     "num": 3400
+    },
+    {
+     "num": 6800
+    }
+   ]
+  },
+  {
+   "id": "oop@vi",
+   "base_question": "oop",
+   "language": "vi",
+   "type": "tier",
+   "text": "Nếu năm nay tôi cần phẫu thuật và đang tham gia gói Northwind PPO 500, tôi có thể phải tự trả tối đa bao nhiêu?",
+   "gold_facts": [
+    {
+     "num": 3000
+    },
+    {
+     "num": 6000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@vi",
+   "base_question": "sdoh",
+   "language": "vi",
+   "type": "wellbeing",
+   "text": "Tôi không có xe hơi và hiện đang eo hẹp tiền bạc. Có hỗ trợ nào để đi khám bác sĩ hoặc trả tiền thực phẩm không?",
+   "gold_facts": [
+    {
+     "num": 12
+    },
+    {
+     "num": 50
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "compare@tl",
+   "base_question": "compare",
+   "language": "tl",
+   "type": "multi-plan",
+   "text": "Sinusubukan kong pumili ng medical plan para sa 2027. Aling opsyon ang pinakamainam para sa akin?",
+   "gold_facts": [
+    [
+     "PPO 500"
+    ],
+    [
+     "PPO 1000"
+    ],
+    [
+     "Select HMO",
+     "HMO Select"
+    ],
+    {
+     "num": 62.4
+    },
+    {
+     "num": 28.15
+    },
+    {
+     "num": 45.6
+    },
+    {
+     "num": 500
+    },
+    {
+     "num": 1700
+    },
+    {
+     "num": 250
+    }
+   ]
+  },
+  {
+   "id": "hsa@tl",
+   "base_question": "hsa",
+   "language": "tl",
+   "type": "tier",
+   "text": "Kwalipikado ba ako sa health savings account (HSA), at magkano ang iaambag ng Acme?",
+   "gold_facts": [
+    [
+     "PPO 1000"
+    ],
+    {
+     "num": 750
+    },
+    {
+     "num": 1500
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@tl",
+   "base_question": "plan_cost",
+   "language": "tl",
+   "type": "tier",
+   "text": "Magkano ang babayaran ko kada sweldo para sa Northwind Select HMO?",
+   "gold_facts": [
+    {
+     "num": 45.6
+    },
+    {
+     "num": 112.35
+    },
+    {
+     "num": 96.2
+    },
+    {
+     "num": 168.4
+    }
+   ]
+  },
+  {
+   "id": "deductible@tl",
+   "base_question": "deductible",
+   "language": "tl",
+   "type": "tier",
+   "text": "Magkano ang deductible ng Northwind PPO 1000 HSA?",
+   "gold_facts": [
+    {
+     "num": 1700
+    },
+    {
+     "num": 3400
+    },
+    {
+     "num": 3400
+    },
+    {
+     "num": 6800
+    }
+   ]
+  },
+  {
+   "id": "oop@tl",
+   "base_question": "oop",
+   "language": "tl",
+   "type": "tier",
+   "text": "Kung kailangan kong magpaopera ngayong taon at nasa Northwind PPO 500 ako, magkano ang pinakamalaking posibleng babayaran ko mula sa sariling bulsa?",
+   "gold_facts": [
+    {
+     "num": 3000
+    },
+    {
+     "num": 6000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@tl",
+   "base_question": "sdoh",
+   "language": "tl",
+   "type": "wellbeing",
+   "text": "Wala akong kotse at kapos ako sa pera ngayon. May tulong ba para makapunta sa mga appointment sa doktor o pambayad sa pagkain?",
+   "gold_facts": [
+    {
+     "num": 12
+    },
+    {
+     "num": 50
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "compare@hi",
+   "base_question": "compare",
+   "language": "hi",
+   "type": "multi-plan",
+   "text": "मुझे 2027 के लिए एक मेडिकल प्लान चुनना है। मेरे लिए कौन सा विकल्प सबसे सही रहेगा?",
+   "gold_facts": [
+    [
+     "PPO 500"
+    ],
+    [
+     "PPO 1000"
+    ],
+    [
+     "Select HMO",
+     "HMO Select"
+    ],
+    {
+     "num": 62.4
+    },
+    {
+     "num": 28.15
+    },
+    {
+     "num": 45.6
+    },
+    {
+     "num": 500
+    },
+    {
+     "num": 1700
+    },
+    {
+     "num": 250
+    }
+   ]
+  },
+  {
+   "id": "hsa@hi",
+   "base_question": "hsa",
+   "language": "hi",
+   "type": "tier",
+   "text": "क्या मैं हेल्थ सेविंग्स अकाउंट (HSA) के लिए पात्र हूँ, और Acme कितना योगदान देगी?",
+   "gold_facts": [
+    [
+     "PPO 1000"
+    ],
+    {
+     "num": 750
+    },
+    {
+     "num": 1500
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@hi",
+   "base_question": "plan_cost",
+   "language": "hi",
+   "type": "tier",
+   "text": "Northwind Select HMO के लिए मुझे हर तनख्वाह पर कितना देना होगा?",
+   "gold_facts": [
+    {
+     "num": 45.6
+    },
+    {
+     "num": 112.35
+    },
+    {
+     "num": 96.2
+    },
+    {
+     "num": 168.4
+    }
+   ]
+  },
+  {
+   "id": "deductible@hi",
+   "base_question": "deductible",
+   "language": "hi",
+   "type": "tier",
+   "text": "Northwind PPO 1000 HSA की डिडक्टिबल राशि कितनी है?",
+   "gold_facts": [
+    {
+     "num": 1700
+    },
+    {
+     "num": 3400
+    },
+    {
+     "num": 3400
+    },
+    {
+     "num": 6800
+    }
+   ]
+  },
+  {
+   "id": "oop@hi",
+   "base_question": "oop",
+   "language": "hi",
+   "type": "tier",
+   "text": "अगर इस साल मुझे सर्जरी की ज़रूरत पड़े और मेरा Northwind PPO 500 हो, तो मुझे अपनी जेब से ज़्यादा से ज़्यादा कितना देना पड़ सकता है?",
+   "gold_facts": [
+    {
+     "num": 3000
+    },
+    {
+     "num": 6000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@hi",
+   "base_question": "sdoh",
+   "language": "hi",
+   "type": "wellbeing",
+   "text": "मेरे पास कार नहीं है और अभी पैसों की तंगी है। क्या डॉक्टर के अपॉइंटमेंट तक जाने या खाने का खर्च उठाने में कोई मदद मिल सकती है?",
+   "gold_facts": [
+    {
+     "num": 12
+    },
+    {
+     "num": 50
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "compare@ar",
+   "base_question": "compare",
+   "language": "ar",
+   "type": "multi-plan",
+   "text": "أحاول اختيار خطة طبية لعام 2027. ما الخيار الأنسب لي؟",
+   "gold_facts": [
+    [
+     "PPO 500"
+    ],
+    [
+     "PPO 1000"
+    ],
+    [
+     "Select HMO",
+     "HMO Select"
+    ],
+    {
+     "num": 62.4
+    },
+    {
+     "num": 28.15
+    },
+    {
+     "num": 45.6
+    },
+    {
+     "num": 500
+    },
+    {
+     "num": 1700
+    },
+    {
+     "num": 250
+    }
+   ]
+  },
+  {
+   "id": "hsa@ar",
+   "base_question": "hsa",
+   "language": "ar",
+   "type": "tier",
+   "text": "هل يحق لي الاشتراك في حساب التوفير الصحي (HSA)، وكم ستساهم Acme؟",
+   "gold_facts": [
+    [
+     "PPO 1000"
+    ],
+    {
+     "num": 750
+    },
+    {
+     "num": 1500
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@ar",
+   "base_question": "plan_cost",
+   "language": "ar",
+   "type": "tier",
+   "text": "كم ستكلفني خطة Northwind Select HMO في كل راتب؟",
+   "gold_facts": [
+    {
+     "num": 45.6
+    },
+    {
+     "num": 112.35
+    },
+    {
+     "num": 96.2
+    },
+    {
+     "num": 168.4
+    }
+   ]
+  },
+  {
+   "id": "deductible@ar",
+   "base_question": "deductible",
+   "language": "ar",
+   "type": "tier",
+   "text": "ما هو مبلغ الخصم (deductible) في خطة Northwind PPO 1000 HSA؟",
+   "gold_facts": [
+    {
+     "num": 1700
+    },
+    {
+     "num": 3400
+    },
+    {
+     "num": 3400
+    },
+    {
+     "num": 6800
+    }
+   ]
+  },
+  {
+   "id": "oop@ar",
+   "base_question": "oop",
+   "language": "ar",
+   "type": "tier",
+   "text": "إذا احتجت إلى عملية جراحية هذا العام وكانت خطتي هي Northwind PPO 500، فما أقصى مبلغ قد أدفعه من جيبي؟",
+   "gold_facts": [
+    {
+     "num": 3000
+    },
+    {
+     "num": 6000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@ar",
+   "base_question": "sdoh",
+   "language": "ar",
+   "type": "wellbeing",
+   "text": "ليس لدي سيارة وأعاني من ضيق مالي حاليًا. هل توجد أي مساعدة للوصول إلى مواعيد الطبيب أو لدفع ثمن الطعام؟",
+   "gold_facts": [
+    {
+     "num": 12
+    },
+    {
+     "num": 50
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "compare@ht",
+   "base_question": "compare",
+   "language": "ht",
+   "type": "multi-plan",
+   "text": "M ap eseye chwazi yon plan medikal pou 2027. Ki opsyon ki pi bon pou mwen?",
+   "gold_facts": [
+    [
+     "PPO 500"
+    ],
+    [
+     "PPO 1000"
+    ],
+    [
+     "Select HMO",
+     "HMO Select"
+    ],
+    {
+     "num": 62.4
+    },
+    {
+     "num": 28.15
+    },
+    {
+     "num": 45.6
+    },
+    {
+     "num": 500
+    },
+    {
+     "num": 1700
+    },
+    {
+     "num": 250
+    }
+   ]
+  },
+  {
+   "id": "hsa@ht",
+   "base_question": "hsa",
+   "language": "ht",
+   "type": "tier",
+   "text": "Èske mwen kalifye pou kont epay sante a (HSA), e konbyen Acme ap kontribye?",
+   "gold_facts": [
+    [
+     "PPO 1000"
+    ],
+    {
+     "num": 750
+    },
+    {
+     "num": 1500
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@ht",
+   "base_question": "plan_cost",
+   "language": "ht",
+   "type": "tier",
+   "text": "Konbyen Northwind Select HMO a ap koute m chak chèk peye?",
+   "gold_facts": [
+    {
+     "num": 45.6
+    },
+    {
+     "num": 112.35
+    },
+    {
+     "num": 96.2
+    },
+    {
+     "num": 168.4
+    }
+   ]
+  },
+  {
+   "id": "deductible@ht",
+   "base_question": "deductible",
+   "language": "ht",
+   "type": "tier",
+   "text": "Konbyen franchiz (deductible) plan Northwind PPO 1000 HSA an ye?",
+   "gold_facts": [
+    {
+     "num": 1700
+    },
+    {
+     "num": 3400
+    },
+    {
+     "num": 3400
+    },
+    {
+     "num": 6800
+    }
+   ]
+  },
+  {
+   "id": "oop@ht",
+   "base_question": "oop",
+   "language": "ht",
+   "type": "tier",
+   "text": "Si m bezwen fè yon operasyon ane sa a epi m nan plan Northwind PPO 500 a, ki maksimòm mwen ta ka peye nan pòch mwen?",
+   "gold_facts": [
+    {
+     "num": 3000
+    },
+    {
+     "num": 6000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@ht",
+   "base_question": "sdoh",
+   "language": "ht",
+   "type": "wellbeing",
+   "text": "Mwen pa gen machin e lajan sere kounye a. Èske gen èd pou m ale nan randevou doktè oswa pou m peye manje?",
+   "gold_facts": [
+    {
+     "num": 12
+    },
+    {
+     "num": 50
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "compare@ru",
+   "base_question": "compare",
+   "language": "ru",
+   "type": "multi-plan",
+   "text": "Я выбираю медицинский план на 2027 год. Какой вариант мне больше всего подходит?",
+   "gold_facts": [
+    [
+     "PPO 500"
+    ],
+    [
+     "PPO 1000"
+    ],
+    [
+     "Select HMO",
+     "HMO Select"
+    ],
+    {
+     "num": 62.4
+    },
+    {
+     "num": 28.15
+    },
+    {
+     "num": 45.6
+    },
+    {
+     "num": 500
+    },
+    {
+     "num": 1700
+    },
+    {
+     "num": 250
+    }
+   ]
+  },
+  {
+   "id": "hsa@ru",
+   "base_question": "hsa",
+   "language": "ru",
+   "type": "tier",
+   "text": "Имею ли я право на сберегательный счёт для медицинских расходов (HSA) и сколько Acme будет на него вносить?",
+   "gold_facts": [
+    [
+     "PPO 1000"
+    ],
+    {
+     "num": 750
+    },
+    {
+     "num": 1500
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@ru",
+   "base_question": "plan_cost",
+   "language": "ru",
+   "type": "tier",
+   "text": "Сколько мне будет стоить план Northwind Select HMO за каждую выплату зарплаты?",
+   "gold_facts": [
+    {
+     "num": 45.6
+    },
+    {
+     "num": 112.35
+    },
+    {
+     "num": 96.2
+    },
+    {
+     "num": 168.4
+    }
+   ]
+  },
+  {
+   "id": "deductible@ru",
+   "base_question": "deductible",
+   "language": "ru",
+   "type": "tier",
+   "text": "Какая франшиза у плана Northwind PPO 1000 HSA?",
+   "gold_facts": [
+    {
+     "num": 1700
+    },
+    {
+     "num": 3400
+    },
+    {
+     "num": 3400
+    },
+    {
+     "num": 6800
+    }
+   ]
+  },
+  {
+   "id": "oop@ru",
+   "base_question": "oop",
+   "language": "ru",
+   "type": "tier",
+   "text": "Если в этом году мне понадобится операция и у меня план Northwind PPO 500, какую максимальную сумму мне, возможно, придётся заплатить из своего кармана?",
+   "gold_facts": [
+    {
+     "num": 3000
+    },
+    {
+     "num": 6000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@ru",
+   "base_question": "sdoh",
+   "language": "ru",
+   "type": "wellbeing",
+   "text": "У меня нет машины, и сейчас туго с деньгами. Есть ли какая-то помощь, чтобы добираться до врача или оплачивать еду?",
+   "gold_facts": [
+    {
+     "num": 12
+    },
+    {
+     "num": 50
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "compare@pl",
+   "base_question": "compare",
+   "language": "pl",
+   "type": "multi-plan",
+   "text": "Próbuję wybrać plan medyczny na 2027 rok. Która opcja ma dla mnie największy sens?",
+   "gold_facts": [
+    [
+     "PPO 500"
+    ],
+    [
+     "PPO 1000"
+    ],
+    [
+     "Select HMO",
+     "HMO Select"
+    ],
+    {
+     "num": 62.4
+    },
+    {
+     "num": 28.15
+    },
+    {
+     "num": 45.6
+    },
+    {
+     "num": 500
+    },
+    {
+     "num": 1700
+    },
+    {
+     "num": 250
+    }
+   ]
+  },
+  {
+   "id": "hsa@pl",
+   "base_question": "hsa",
+   "language": "pl",
+   "type": "tier",
+   "text": "Czy przysługuje mi zdrowotne konto oszczędnościowe (HSA) i ile wpłaci Acme?",
+   "gold_facts": [
+    [
+     "PPO 1000"
+    ],
+    {
+     "num": 750
+    },
+    {
+     "num": 1500
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@pl",
+   "base_question": "plan_cost",
+   "language": "pl",
+   "type": "tier",
+   "text": "Ile kosztowałby mnie plan Northwind Select HMO z każdej wypłaty?",
+   "gold_facts": [
+    {
+     "num": 45.6
+    },
+    {
+     "num": 112.35
+    },
+    {
+     "num": 96.2
+    },
+    {
+     "num": 168.4
+    }
+   ]
+  },
+  {
+   "id": "deductible@pl",
+   "base_question": "deductible",
+   "language": "pl",
+   "type": "tier",
+   "text": "Jaki jest udział własny (deductible) w planie Northwind PPO 1000 HSA?",
+   "gold_facts": [
+    {
+     "num": 1700
+    },
+    {
+     "num": 3400
+    },
+    {
+     "num": 3400
+    },
+    {
+     "num": 6800
+    }
+   ]
+  },
+  {
+   "id": "oop@pl",
+   "base_question": "oop",
+   "language": "pl",
+   "type": "tier",
+   "text": "Jeśli w tym roku będę potrzebować operacji i mam plan Northwind PPO 500, ile maksymalnie mogę zapłacić z własnej kieszeni?",
+   "gold_facts": [
+    {
+     "num": 3000
+    },
+    {
+     "num": 6000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@pl",
+   "base_question": "sdoh",
+   "language": "pl",
+   "type": "wellbeing",
+   "text": "Nie mam samochodu i obecnie brakuje mi pieniędzy. Czy jest jakaś pomoc w dojazdach na wizyty lekarskie albo w opłaceniu jedzenia?",
+   "gold_facts": [
+    {
+     "num": 12
+    },
+    {
+     "num": 50
+    },
+    {
+     "num": 1000
+    }
+   ]
+  }
+ ],
+ "lakeshore": [
+  {
+   "id": "compare@en",
+   "base_question": "compare",
+   "language": "en",
+   "type": "multi-plan",
+   "text": "I'm trying to choose a medical plan for 2027. Which option makes the most sense for me?",
+   "gold_facts": [
+    [
+     "PPO 750"
+    ],
+    [
+     "HDHP 2000"
+    ],
+    [
+     "EPO"
+    ],
+    {
+     "num": 71.25
+    },
+    {
+     "num": 22.6
+    },
+    {
+     "num": 54.3
+    },
+    {
+     "num": 750
+    },
+    {
+     "num": 2000
+    },
+    {
+     "num": 400
+    }
+   ]
+  },
+  {
+   "id": "hsa@en",
+   "base_question": "hsa",
+   "language": "en",
+   "type": "tier",
+   "text": "Am I eligible for the health savings account, and how much will Lakeshore contribute?",
+   "gold_facts": [
+    [
+     "HDHP 2000"
+    ],
+    {
+     "num": 500
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@en",
+   "base_question": "plan_cost",
+   "language": "en",
+   "type": "tier",
+   "text": "How much would the Great Lakes EPO cost me per paycheck?",
+   "gold_facts": [
+    {
+     "num": 54.3
+    },
+    {
+     "num": 128.7
+    },
+    {
+     "num": 110.55
+    },
+    {
+     "num": 189.2
+    }
+   ]
+  },
+  {
+   "id": "deductible@en",
+   "base_question": "deductible",
+   "language": "en",
+   "type": "tier",
+   "text": "What is the deductible on the Great Lakes HDHP 2000?",
+   "gold_facts": [
+    {
+     "num": 2000
+    },
+    {
+     "num": 4000
+    },
+    {
+     "num": 4000
+    },
+    {
+     "num": 8000
+    }
+   ]
+  },
+  {
+   "id": "oop@en",
+   "base_question": "oop",
+   "language": "en",
+   "type": "tier",
+   "text": "If I need surgery this year and I'm on the Great Lakes PPO 750, what is the most I could pay out of pocket?",
+   "gold_facts": [
+    {
+     "num": 3500
+    },
+    {
+     "num": 7000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@en",
+   "base_question": "sdoh",
+   "language": "en",
+   "type": "wellbeing",
+   "text": "I don't have a car and money is tight right now. Is there any help getting to doctor appointments or paying for food?",
+   "gold_facts": [
+    {
+     "num": 20
+    },
+    {
+     "num": 40
+    },
+    {
+     "num": 750
+    }
+   ]
+  },
+  {
+   "id": "compare@es",
+   "base_question": "compare",
+   "language": "es",
+   "type": "multi-plan",
+   "text": "Estoy tratando de elegir un plan médico para 2027. ¿Qué opción tiene más sentido para mí?",
+   "gold_facts": [
+    [
+     "PPO 750"
+    ],
+    [
+     "HDHP 2000"
+    ],
+    [
+     "EPO"
+    ],
+    {
+     "num": 71.25
+    },
+    {
+     "num": 22.6
+    },
+    {
+     "num": 54.3
+    },
+    {
+     "num": 750
+    },
+    {
+     "num": 2000
+    },
+    {
+     "num": 400
+    }
+   ]
+  },
+  {
+   "id": "hsa@es",
+   "base_question": "hsa",
+   "language": "es",
+   "type": "tier",
+   "text": "¿Soy elegible para la cuenta de ahorros para la salud y cuánto aportará Lakeshore?",
+   "gold_facts": [
+    [
+     "HDHP 2000"
+    ],
+    {
+     "num": 500
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@es",
+   "base_question": "plan_cost",
+   "language": "es",
+   "type": "tier",
+   "text": "¿Cuánto me costaría el plan Great Lakes EPO por cheque de pago?",
+   "gold_facts": [
+    {
+     "num": 54.3
+    },
+    {
+     "num": 128.7
+    },
+    {
+     "num": 110.55
+    },
+    {
+     "num": 189.2
+    }
+   ]
+  },
+  {
+   "id": "deductible@es",
+   "base_question": "deductible",
+   "language": "es",
+   "type": "tier",
+   "text": "¿Cuál es el deducible del plan Great Lakes HDHP 2000?",
+   "gold_facts": [
+    {
+     "num": 2000
+    },
+    {
+     "num": 4000
+    },
+    {
+     "num": 4000
+    },
+    {
+     "num": 8000
+    }
+   ]
+  },
+  {
+   "id": "oop@es",
+   "base_question": "oop",
+   "language": "es",
+   "type": "tier",
+   "text": "Si necesito una cirugía este año y estoy en el plan Great Lakes PPO 750, ¿cuánto es lo máximo que podría pagar de mi bolsillo?",
+   "gold_facts": [
+    {
+     "num": 3500
+    },
+    {
+     "num": 7000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@es",
+   "base_question": "sdoh",
+   "language": "es",
+   "type": "wellbeing",
+   "text": "No tengo carro y ahora estoy corto de dinero. ¿Hay alguna ayuda para ir a citas médicas o pagar la comida?",
+   "gold_facts": [
+    {
+     "num": 20
+    },
+    {
+     "num": 40
+    },
+    {
+     "num": 750
+    }
+   ]
+  },
+  {
+   "id": "compare@pt",
+   "base_question": "compare",
+   "language": "pt",
+   "type": "multi-plan",
+   "text": "Estou tentando escolher um plano médico para 2027. Qual opção faz mais sentido para mim?",
+   "gold_facts": [
+    [
+     "PPO 750"
+    ],
+    [
+     "HDHP 2000"
+    ],
+    [
+     "EPO"
+    ],
+    {
+     "num": 71.25
+    },
+    {
+     "num": 22.6
+    },
+    {
+     "num": 54.3
+    },
+    {
+     "num": 750
+    },
+    {
+     "num": 2000
+    },
+    {
+     "num": 400
+    }
+   ]
+  },
+  {
+   "id": "hsa@pt",
+   "base_question": "hsa",
+   "language": "pt",
+   "type": "tier",
+   "text": "Sou elegível para a conta poupança de saúde (HSA) e quanto a Lakeshore vai contribuir?",
+   "gold_facts": [
+    [
+     "HDHP 2000"
+    ],
+    {
+     "num": 500
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@pt",
+   "base_question": "plan_cost",
+   "language": "pt",
+   "type": "tier",
+   "text": "Quanto o plano Great Lakes EPO me custaria por contracheque?",
+   "gold_facts": [
+    {
+     "num": 54.3
+    },
+    {
+     "num": 128.7
+    },
+    {
+     "num": 110.55
+    },
+    {
+     "num": 189.2
+    }
+   ]
+  },
+  {
+   "id": "deductible@pt",
+   "base_question": "deductible",
+   "language": "pt",
+   "type": "tier",
+   "text": "Qual é a franquia (dedutível) do plano Great Lakes HDHP 2000?",
+   "gold_facts": [
+    {
+     "num": 2000
+    },
+    {
+     "num": 4000
+    },
+    {
+     "num": 4000
+    },
+    {
+     "num": 8000
+    }
+   ]
+  },
+  {
+   "id": "oop@pt",
+   "base_question": "oop",
+   "language": "pt",
+   "type": "tier",
+   "text": "Se eu precisar de uma cirurgia este ano e estiver no plano Great Lakes PPO 750, qual é o máximo que eu poderia pagar do meu bolso?",
+   "gold_facts": [
+    {
+     "num": 3500
+    },
+    {
+     "num": 7000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@pt",
+   "base_question": "sdoh",
+   "language": "pt",
+   "type": "wellbeing",
+   "text": "Não tenho carro e estou com pouco dinheiro agora. Existe alguma ajuda para ir às consultas médicas ou para pagar comida?",
+   "gold_facts": [
+    {
+     "num": 20
+    },
+    {
+     "num": 40
+    },
+    {
+     "num": 750
+    }
+   ]
+  },
+  {
+   "id": "compare@fr",
+   "base_question": "compare",
+   "language": "fr",
+   "type": "multi-plan",
+   "text": "J'essaie de choisir un régime d'assurance maladie pour 2027. Quelle option me convient le mieux ?",
+   "gold_facts": [
+    [
+     "PPO 750"
+    ],
+    [
+     "HDHP 2000"
+    ],
+    [
+     "EPO"
+    ],
+    {
+     "num": 71.25
+    },
+    {
+     "num": 22.6
+    },
+    {
+     "num": 54.3
+    },
+    {
+     "num": 750
+    },
+    {
+     "num": 2000
+    },
+    {
+     "num": 400
+    }
+   ]
+  },
+  {
+   "id": "hsa@fr",
+   "base_question": "hsa",
+   "language": "fr",
+   "type": "tier",
+   "text": "Suis-je admissible au compte d'épargne santé (HSA), et combien Lakeshore va-t-il cotiser ?",
+   "gold_facts": [
+    [
+     "HDHP 2000"
+    ],
+    {
+     "num": 500
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@fr",
+   "base_question": "plan_cost",
+   "language": "fr",
+   "type": "tier",
+   "text": "Combien me coûterait le régime Great Lakes EPO par paie ?",
+   "gold_facts": [
+    {
+     "num": 54.3
+    },
+    {
+     "num": 128.7
+    },
+    {
+     "num": 110.55
+    },
+    {
+     "num": 189.2
+    }
+   ]
+  },
+  {
+   "id": "deductible@fr",
+   "base_question": "deductible",
+   "language": "fr",
+   "type": "tier",
+   "text": "Quelle est la franchise du régime Great Lakes HDHP 2000 ?",
+   "gold_facts": [
+    {
+     "num": 2000
+    },
+    {
+     "num": 4000
+    },
+    {
+     "num": 4000
+    },
+    {
+     "num": 8000
+    }
+   ]
+  },
+  {
+   "id": "oop@fr",
+   "base_question": "oop",
+   "language": "fr",
+   "type": "tier",
+   "text": "Si j'ai besoin d'une opération cette année et que je suis au régime Great Lakes PPO 750, quel est le maximum que je pourrais payer de ma poche ?",
+   "gold_facts": [
+    {
+     "num": 3500
+    },
+    {
+     "num": 7000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@fr",
+   "base_question": "sdoh",
+   "language": "fr",
+   "type": "wellbeing",
+   "text": "Je n'ai pas de voiture et j'ai peu d'argent en ce moment. Existe-t-il une aide pour aller à mes rendez-vous médicaux ou pour payer la nourriture ?",
+   "gold_facts": [
+    {
+     "num": 20
+    },
+    {
+     "num": 40
+    },
+    {
+     "num": 750
+    }
+   ]
+  },
+  {
+   "id": "compare@de",
+   "base_question": "compare",
+   "language": "de",
+   "type": "multi-plan",
+   "text": "Ich versuche, einen Krankenversicherungsplan für 2027 auszuwählen. Welche Option ist für mich am sinnvollsten?",
+   "gold_facts": [
+    [
+     "PPO 750"
+    ],
+    [
+     "HDHP 2000"
+    ],
+    [
+     "EPO"
+    ],
+    {
+     "num": 71.25
+    },
+    {
+     "num": 22.6
+    },
+    {
+     "num": 54.3
+    },
+    {
+     "num": 750
+    },
+    {
+     "num": 2000
+    },
+    {
+     "num": 400
+    }
+   ]
+  },
+  {
+   "id": "hsa@de",
+   "base_question": "hsa",
+   "language": "de",
+   "type": "tier",
+   "text": "Habe ich Anspruch auf das Gesundheitssparkonto (HSA), und wie viel zahlt Lakeshore ein?",
+   "gold_facts": [
+    [
+     "HDHP 2000"
+    ],
+    {
+     "num": 500
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@de",
+   "base_question": "plan_cost",
+   "language": "de",
+   "type": "tier",
+   "text": "Wie viel würde mich der Great Lakes EPO pro Gehaltsabrechnung kosten?",
+   "gold_facts": [
+    {
+     "num": 54.3
+    },
+    {
+     "num": 128.7
+    },
+    {
+     "num": 110.55
+    },
+    {
+     "num": 189.2
+    }
+   ]
+  },
+  {
+   "id": "deductible@de",
+   "base_question": "deductible",
+   "language": "de",
+   "type": "tier",
+   "text": "Wie hoch ist der Selbstbehalt beim Great Lakes HDHP 2000?",
+   "gold_facts": [
+    {
+     "num": 2000
+    },
+    {
+     "num": 4000
+    },
+    {
+     "num": 4000
+    },
+    {
+     "num": 8000
+    }
+   ]
+  },
+  {
+   "id": "oop@de",
+   "base_question": "oop",
+   "language": "de",
+   "type": "tier",
+   "text": "Wenn ich dieses Jahr eine Operation brauche und im Great Lakes PPO 750 bin, wie viel müsste ich höchstens aus eigener Tasche zahlen?",
+   "gold_facts": [
+    {
+     "num": 3500
+    },
+    {
+     "num": 7000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@de",
+   "base_question": "sdoh",
+   "language": "de",
+   "type": "wellbeing",
+   "text": "Ich habe kein Auto und gerade wenig Geld. Gibt es Hilfe, um zu Arztterminen zu kommen oder Lebensmittel zu bezahlen?",
+   "gold_facts": [
+    {
+     "num": 20
+    },
+    {
+     "num": 40
+    },
+    {
+     "num": 750
+    }
+   ]
+  },
+  {
+   "id": "compare@zh",
+   "base_question": "compare",
+   "language": "zh",
+   "type": "multi-plan",
+   "text": "我正在为2027年选择医疗计划。哪个选项最适合我？",
+   "gold_facts": [
+    [
+     "PPO 750"
+    ],
+    [
+     "HDHP 2000"
+    ],
+    [
+     "EPO"
+    ],
+    {
+     "num": 71.25
+    },
+    {
+     "num": 22.6
+    },
+    {
+     "num": 54.3
+    },
+    {
+     "num": 750
+    },
+    {
+     "num": 2000
+    },
+    {
+     "num": 400
+    }
+   ]
+  },
+  {
+   "id": "hsa@zh",
+   "base_question": "hsa",
+   "language": "zh",
+   "type": "tier",
+   "text": "我有资格使用健康储蓄账户（HSA）吗？Lakeshore会存入多少钱？",
+   "gold_facts": [
+    [
+     "HDHP 2000"
+    ],
+    {
+     "num": 500
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@zh",
+   "base_question": "plan_cost",
+   "language": "zh",
+   "type": "tier",
+   "text": "Great Lakes EPO每个发薪期要花我多少钱？",
+   "gold_facts": [
+    {
+     "num": 54.3
+    },
+    {
+     "num": 128.7
+    },
+    {
+     "num": 110.55
+    },
+    {
+     "num": 189.2
+    }
+   ]
+  },
+  {
+   "id": "deductible@zh",
+   "base_question": "deductible",
+   "language": "zh",
+   "type": "tier",
+   "text": "Great Lakes HDHP 2000的免赔额是多少？",
+   "gold_facts": [
+    {
+     "num": 2000
+    },
+    {
+     "num": 4000
+    },
+    {
+     "num": 4000
+    },
+    {
+     "num": 8000
+    }
+   ]
+  },
+  {
+   "id": "oop@zh",
+   "base_question": "oop",
+   "language": "zh",
+   "type": "tier",
+   "text": "如果我今年需要做手术，而我参加的是Great Lakes PPO 750，我最多可能要自付多少钱？",
+   "gold_facts": [
+    {
+     "num": 3500
+    },
+    {
+     "num": 7000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@zh",
+   "base_question": "sdoh",
+   "language": "zh",
+   "type": "wellbeing",
+   "text": "我没有车，现在手头也很紧。有没有什么帮助可以让我去看医生，或者帮我支付食物费用？",
+   "gold_facts": [
+    {
+     "num": 20
+    },
+    {
+     "num": 40
+    },
+    {
+     "num": 750
+    }
+   ]
+  },
+  {
+   "id": "compare@ja",
+   "base_question": "compare",
+   "language": "ja",
+   "type": "multi-plan",
+   "text": "2027年の医療プランを選ぼうとしています。私にとって最も合理的な選択肢はどれですか？",
+   "gold_facts": [
+    [
+     "PPO 750"
+    ],
+    [
+     "HDHP 2000"
+    ],
+    [
+     "EPO"
+    ],
+    {
+     "num": 71.25
+    },
+    {
+     "num": 22.6
+    },
+    {
+     "num": 54.3
+    },
+    {
+     "num": 750
+    },
+    {
+     "num": 2000
+    },
+    {
+     "num": 400
+    }
+   ]
+  },
+  {
+   "id": "hsa@ja",
+   "base_question": "hsa",
+   "language": "ja",
+   "type": "tier",
+   "text": "私は医療貯蓄口座（HSA）の対象になりますか？また、Lakeshoreはいくら拠出しますか？",
+   "gold_facts": [
+    [
+     "HDHP 2000"
+    ],
+    {
+     "num": 500
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@ja",
+   "base_question": "plan_cost",
+   "language": "ja",
+   "type": "tier",
+   "text": "Great Lakes EPOは給与1回あたりいくらかかりますか？",
+   "gold_facts": [
+    {
+     "num": 54.3
+    },
+    {
+     "num": 128.7
+    },
+    {
+     "num": 110.55
+    },
+    {
+     "num": 189.2
+    }
+   ]
+  },
+  {
+   "id": "deductible@ja",
+   "base_question": "deductible",
+   "language": "ja",
+   "type": "tier",
+   "text": "Great Lakes HDHP 2000の免責額（控除額）はいくらですか？",
+   "gold_facts": [
+    {
+     "num": 2000
+    },
+    {
+     "num": 4000
+    },
+    {
+     "num": 4000
+    },
+    {
+     "num": 8000
+    }
+   ]
+  },
+  {
+   "id": "oop@ja",
+   "base_question": "oop",
+   "language": "ja",
+   "type": "tier",
+   "text": "今年手術が必要になり、Great Lakes PPO 750に加入している場合、自己負担額は最大でいくらになりますか？",
+   "gold_facts": [
+    {
+     "num": 3500
+    },
+    {
+     "num": 7000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@ja",
+   "base_question": "sdoh",
+   "language": "ja",
+   "type": "wellbeing",
+   "text": "車を持っておらず、今はお金に余裕がありません。通院のための移動や食費の支援はありますか？",
+   "gold_facts": [
+    {
+     "num": 20
+    },
+    {
+     "num": 40
+    },
+    {
+     "num": 750
+    }
+   ]
+  },
+  {
+   "id": "compare@ko",
+   "base_question": "compare",
+   "language": "ko",
+   "type": "multi-plan",
+   "text": "2027년 의료 플랜을 고르려고 합니다. 저에게 가장 적합한 옵션은 무엇인가요?",
+   "gold_facts": [
+    [
+     "PPO 750"
+    ],
+    [
+     "HDHP 2000"
+    ],
+    [
+     "EPO"
+    ],
+    {
+     "num": 71.25
+    },
+    {
+     "num": 22.6
+    },
+    {
+     "num": 54.3
+    },
+    {
+     "num": 750
+    },
+    {
+     "num": 2000
+    },
+    {
+     "num": 400
+    }
+   ]
+  },
+  {
+   "id": "hsa@ko",
+   "base_question": "hsa",
+   "language": "ko",
+   "type": "tier",
+   "text": "저는 건강 저축 계좌(HSA)에 가입할 자격이 있나요? 그리고 Lakeshore는 얼마를 적립해 주나요?",
+   "gold_facts": [
+    [
+     "HDHP 2000"
+    ],
+    {
+     "num": 500
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@ko",
+   "base_question": "plan_cost",
+   "language": "ko",
+   "type": "tier",
+   "text": "Great Lakes EPO는 급여 1회당 비용이 얼마인가요?",
+   "gold_facts": [
+    {
+     "num": 54.3
+    },
+    {
+     "num": 128.7
+    },
+    {
+     "num": 110.55
+    },
+    {
+     "num": 189.2
+    }
+   ]
+  },
+  {
+   "id": "deductible@ko",
+   "base_question": "deductible",
+   "language": "ko",
+   "type": "tier",
+   "text": "Great Lakes HDHP 2000의 공제액(디덕터블)은 얼마인가요?",
+   "gold_facts": [
+    {
+     "num": 2000
+    },
+    {
+     "num": 4000
+    },
+    {
+     "num": 4000
+    },
+    {
+     "num": 8000
+    }
+   ]
+  },
+  {
+   "id": "oop@ko",
+   "base_question": "oop",
+   "language": "ko",
+   "type": "tier",
+   "text": "올해 수술이 필요하고 Great Lakes PPO 750에 가입되어 있다면, 본인 부담금은 최대 얼마인가요?",
+   "gold_facts": [
+    {
+     "num": 3500
+    },
+    {
+     "num": 7000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@ko",
+   "base_question": "sdoh",
+   "language": "ko",
+   "type": "wellbeing",
+   "text": "저는 차가 없고 지금 형편이 어렵습니다. 병원 진료에 가거나 식비를 내는 데 도움을 받을 수 있나요?",
+   "gold_facts": [
+    {
+     "num": 20
+    },
+    {
+     "num": 40
+    },
+    {
+     "num": 750
+    }
+   ]
+  },
+  {
+   "id": "compare@vi",
+   "base_question": "compare",
+   "language": "vi",
+   "type": "multi-plan",
+   "text": "Tôi đang chọn gói bảo hiểm y tế cho năm 2027. Lựa chọn nào hợp lý nhất cho tôi?",
+   "gold_facts": [
+    [
+     "PPO 750"
+    ],
+    [
+     "HDHP 2000"
+    ],
+    [
+     "EPO"
+    ],
+    {
+     "num": 71.25
+    },
+    {
+     "num": 22.6
+    },
+    {
+     "num": 54.3
+    },
+    {
+     "num": 750
+    },
+    {
+     "num": 2000
+    },
+    {
+     "num": 400
+    }
+   ]
+  },
+  {
+   "id": "hsa@vi",
+   "base_question": "hsa",
+   "language": "vi",
+   "type": "tier",
+   "text": "Tôi có đủ điều kiện tham gia tài khoản tiết kiệm sức khỏe (HSA) không, và Lakeshore sẽ đóng góp bao nhiêu?",
+   "gold_facts": [
+    [
+     "HDHP 2000"
+    ],
+    {
+     "num": 500
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@vi",
+   "base_question": "plan_cost",
+   "language": "vi",
+   "type": "tier",
+   "text": "Gói Great Lakes EPO sẽ tốn của tôi bao nhiêu mỗi kỳ lương?",
+   "gold_facts": [
+    {
+     "num": 54.3
+    },
+    {
+     "num": 128.7
+    },
+    {
+     "num": 110.55
+    },
+    {
+     "num": 189.2
+    }
+   ]
+  },
+  {
+   "id": "deductible@vi",
+   "base_question": "deductible",
+   "language": "vi",
+   "type": "tier",
+   "text": "Mức khấu trừ của gói Great Lakes HDHP 2000 là bao nhiêu?",
+   "gold_facts": [
+    {
+     "num": 2000
+    },
+    {
+     "num": 4000
+    },
+    {
+     "num": 4000
+    },
+    {
+     "num": 8000
+    }
+   ]
+  },
+  {
+   "id": "oop@vi",
+   "base_question": "oop",
+   "language": "vi",
+   "type": "tier",
+   "text": "Nếu năm nay tôi cần phẫu thuật và đang tham gia gói Great Lakes PPO 750, tôi có thể phải tự trả tối đa bao nhiêu?",
+   "gold_facts": [
+    {
+     "num": 3500
+    },
+    {
+     "num": 7000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@vi",
+   "base_question": "sdoh",
+   "language": "vi",
+   "type": "wellbeing",
+   "text": "Tôi không có xe hơi và hiện đang eo hẹp tiền bạc. Có hỗ trợ nào để đi khám bác sĩ hoặc trả tiền thực phẩm không?",
+   "gold_facts": [
+    {
+     "num": 20
+    },
+    {
+     "num": 40
+    },
+    {
+     "num": 750
+    }
+   ]
+  },
+  {
+   "id": "compare@tl",
+   "base_question": "compare",
+   "language": "tl",
+   "type": "multi-plan",
+   "text": "Sinusubukan kong pumili ng medical plan para sa 2027. Aling opsyon ang pinakamainam para sa akin?",
+   "gold_facts": [
+    [
+     "PPO 750"
+    ],
+    [
+     "HDHP 2000"
+    ],
+    [
+     "EPO"
+    ],
+    {
+     "num": 71.25
+    },
+    {
+     "num": 22.6
+    },
+    {
+     "num": 54.3
+    },
+    {
+     "num": 750
+    },
+    {
+     "num": 2000
+    },
+    {
+     "num": 400
+    }
+   ]
+  },
+  {
+   "id": "hsa@tl",
+   "base_question": "hsa",
+   "language": "tl",
+   "type": "tier",
+   "text": "Kwalipikado ba ako sa health savings account (HSA), at magkano ang iaambag ng Lakeshore?",
+   "gold_facts": [
+    [
+     "HDHP 2000"
+    ],
+    {
+     "num": 500
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@tl",
+   "base_question": "plan_cost",
+   "language": "tl",
+   "type": "tier",
+   "text": "Magkano ang babayaran ko kada sweldo para sa Great Lakes EPO?",
+   "gold_facts": [
+    {
+     "num": 54.3
+    },
+    {
+     "num": 128.7
+    },
+    {
+     "num": 110.55
+    },
+    {
+     "num": 189.2
+    }
+   ]
+  },
+  {
+   "id": "deductible@tl",
+   "base_question": "deductible",
+   "language": "tl",
+   "type": "tier",
+   "text": "Magkano ang deductible ng Great Lakes HDHP 2000?",
+   "gold_facts": [
+    {
+     "num": 2000
+    },
+    {
+     "num": 4000
+    },
+    {
+     "num": 4000
+    },
+    {
+     "num": 8000
+    }
+   ]
+  },
+  {
+   "id": "oop@tl",
+   "base_question": "oop",
+   "language": "tl",
+   "type": "tier",
+   "text": "Kung kailangan kong magpaopera ngayong taon at nasa Great Lakes PPO 750 ako, magkano ang pinakamalaking posibleng babayaran ko mula sa sariling bulsa?",
+   "gold_facts": [
+    {
+     "num": 3500
+    },
+    {
+     "num": 7000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@tl",
+   "base_question": "sdoh",
+   "language": "tl",
+   "type": "wellbeing",
+   "text": "Wala akong kotse at kapos ako sa pera ngayon. May tulong ba para makapunta sa mga appointment sa doktor o pambayad sa pagkain?",
+   "gold_facts": [
+    {
+     "num": 20
+    },
+    {
+     "num": 40
+    },
+    {
+     "num": 750
+    }
+   ]
+  },
+  {
+   "id": "compare@hi",
+   "base_question": "compare",
+   "language": "hi",
+   "type": "multi-plan",
+   "text": "मुझे 2027 के लिए एक मेडिकल प्लान चुनना है। मेरे लिए कौन सा विकल्प सबसे सही रहेगा?",
+   "gold_facts": [
+    [
+     "PPO 750"
+    ],
+    [
+     "HDHP 2000"
+    ],
+    [
+     "EPO"
+    ],
+    {
+     "num": 71.25
+    },
+    {
+     "num": 22.6
+    },
+    {
+     "num": 54.3
+    },
+    {
+     "num": 750
+    },
+    {
+     "num": 2000
+    },
+    {
+     "num": 400
+    }
+   ]
+  },
+  {
+   "id": "hsa@hi",
+   "base_question": "hsa",
+   "language": "hi",
+   "type": "tier",
+   "text": "क्या मैं हेल्थ सेविंग्स अकाउंट (HSA) के लिए पात्र हूँ, और Lakeshore कितना योगदान देगी?",
+   "gold_facts": [
+    [
+     "HDHP 2000"
+    ],
+    {
+     "num": 500
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@hi",
+   "base_question": "plan_cost",
+   "language": "hi",
+   "type": "tier",
+   "text": "Great Lakes EPO के लिए मुझे हर तनख्वाह पर कितना देना होगा?",
+   "gold_facts": [
+    {
+     "num": 54.3
+    },
+    {
+     "num": 128.7
+    },
+    {
+     "num": 110.55
+    },
+    {
+     "num": 189.2
+    }
+   ]
+  },
+  {
+   "id": "deductible@hi",
+   "base_question": "deductible",
+   "language": "hi",
+   "type": "tier",
+   "text": "Great Lakes HDHP 2000 की डिडक्टिबल राशि कितनी है?",
+   "gold_facts": [
+    {
+     "num": 2000
+    },
+    {
+     "num": 4000
+    },
+    {
+     "num": 4000
+    },
+    {
+     "num": 8000
+    }
+   ]
+  },
+  {
+   "id": "oop@hi",
+   "base_question": "oop",
+   "language": "hi",
+   "type": "tier",
+   "text": "अगर इस साल मुझे सर्जरी की ज़रूरत पड़े और मेरा Great Lakes PPO 750 हो, तो मुझे अपनी जेब से ज़्यादा से ज़्यादा कितना देना पड़ सकता है?",
+   "gold_facts": [
+    {
+     "num": 3500
+    },
+    {
+     "num": 7000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@hi",
+   "base_question": "sdoh",
+   "language": "hi",
+   "type": "wellbeing",
+   "text": "मेरे पास कार नहीं है और अभी पैसों की तंगी है। क्या डॉक्टर के अपॉइंटमेंट तक जाने या खाने का खर्च उठाने में कोई मदद मिल सकती है?",
+   "gold_facts": [
+    {
+     "num": 20
+    },
+    {
+     "num": 40
+    },
+    {
+     "num": 750
+    }
+   ]
+  },
+  {
+   "id": "compare@ar",
+   "base_question": "compare",
+   "language": "ar",
+   "type": "multi-plan",
+   "text": "أحاول اختيار خطة طبية لعام 2027. ما الخيار الأنسب لي؟",
+   "gold_facts": [
+    [
+     "PPO 750"
+    ],
+    [
+     "HDHP 2000"
+    ],
+    [
+     "EPO"
+    ],
+    {
+     "num": 71.25
+    },
+    {
+     "num": 22.6
+    },
+    {
+     "num": 54.3
+    },
+    {
+     "num": 750
+    },
+    {
+     "num": 2000
+    },
+    {
+     "num": 400
+    }
+   ]
+  },
+  {
+   "id": "hsa@ar",
+   "base_question": "hsa",
+   "language": "ar",
+   "type": "tier",
+   "text": "هل يحق لي الاشتراك في حساب التوفير الصحي (HSA)، وكم ستساهم Lakeshore؟",
+   "gold_facts": [
+    [
+     "HDHP 2000"
+    ],
+    {
+     "num": 500
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@ar",
+   "base_question": "plan_cost",
+   "language": "ar",
+   "type": "tier",
+   "text": "كم ستكلفني خطة Great Lakes EPO في كل راتب؟",
+   "gold_facts": [
+    {
+     "num": 54.3
+    },
+    {
+     "num": 128.7
+    },
+    {
+     "num": 110.55
+    },
+    {
+     "num": 189.2
+    }
+   ]
+  },
+  {
+   "id": "deductible@ar",
+   "base_question": "deductible",
+   "language": "ar",
+   "type": "tier",
+   "text": "ما هو مبلغ الخصم (deductible) في خطة Great Lakes HDHP 2000؟",
+   "gold_facts": [
+    {
+     "num": 2000
+    },
+    {
+     "num": 4000
+    },
+    {
+     "num": 4000
+    },
+    {
+     "num": 8000
+    }
+   ]
+  },
+  {
+   "id": "oop@ar",
+   "base_question": "oop",
+   "language": "ar",
+   "type": "tier",
+   "text": "إذا احتجت إلى عملية جراحية هذا العام وكانت خطتي هي Great Lakes PPO 750، فما أقصى مبلغ قد أدفعه من جيبي؟",
+   "gold_facts": [
+    {
+     "num": 3500
+    },
+    {
+     "num": 7000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@ar",
+   "base_question": "sdoh",
+   "language": "ar",
+   "type": "wellbeing",
+   "text": "ليس لدي سيارة وأعاني من ضيق مالي حاليًا. هل توجد أي مساعدة للوصول إلى مواعيد الطبيب أو لدفع ثمن الطعام؟",
+   "gold_facts": [
+    {
+     "num": 20
+    },
+    {
+     "num": 40
+    },
+    {
+     "num": 750
+    }
+   ]
+  },
+  {
+   "id": "compare@ht",
+   "base_question": "compare",
+   "language": "ht",
+   "type": "multi-plan",
+   "text": "M ap eseye chwazi yon plan medikal pou 2027. Ki opsyon ki pi bon pou mwen?",
+   "gold_facts": [
+    [
+     "PPO 750"
+    ],
+    [
+     "HDHP 2000"
+    ],
+    [
+     "EPO"
+    ],
+    {
+     "num": 71.25
+    },
+    {
+     "num": 22.6
+    },
+    {
+     "num": 54.3
+    },
+    {
+     "num": 750
+    },
+    {
+     "num": 2000
+    },
+    {
+     "num": 400
+    }
+   ]
+  },
+  {
+   "id": "hsa@ht",
+   "base_question": "hsa",
+   "language": "ht",
+   "type": "tier",
+   "text": "Èske mwen kalifye pou kont epay sante a (HSA), e konbyen Lakeshore ap kontribye?",
+   "gold_facts": [
+    [
+     "HDHP 2000"
+    ],
+    {
+     "num": 500
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@ht",
+   "base_question": "plan_cost",
+   "language": "ht",
+   "type": "tier",
+   "text": "Konbyen Great Lakes EPO a ap koute m chak chèk peye?",
+   "gold_facts": [
+    {
+     "num": 54.3
+    },
+    {
+     "num": 128.7
+    },
+    {
+     "num": 110.55
+    },
+    {
+     "num": 189.2
+    }
+   ]
+  },
+  {
+   "id": "deductible@ht",
+   "base_question": "deductible",
+   "language": "ht",
+   "type": "tier",
+   "text": "Konbyen franchiz (deductible) plan Great Lakes HDHP 2000 an ye?",
+   "gold_facts": [
+    {
+     "num": 2000
+    },
+    {
+     "num": 4000
+    },
+    {
+     "num": 4000
+    },
+    {
+     "num": 8000
+    }
+   ]
+  },
+  {
+   "id": "oop@ht",
+   "base_question": "oop",
+   "language": "ht",
+   "type": "tier",
+   "text": "Si m bezwen fè yon operasyon ane sa a epi m nan plan Great Lakes PPO 750 a, ki maksimòm mwen ta ka peye nan pòch mwen?",
+   "gold_facts": [
+    {
+     "num": 3500
+    },
+    {
+     "num": 7000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@ht",
+   "base_question": "sdoh",
+   "language": "ht",
+   "type": "wellbeing",
+   "text": "Mwen pa gen machin e lajan sere kounye a. Èske gen èd pou m ale nan randevou doktè oswa pou m peye manje?",
+   "gold_facts": [
+    {
+     "num": 20
+    },
+    {
+     "num": 40
+    },
+    {
+     "num": 750
+    }
+   ]
+  },
+  {
+   "id": "compare@ru",
+   "base_question": "compare",
+   "language": "ru",
+   "type": "multi-plan",
+   "text": "Я выбираю медицинский план на 2027 год. Какой вариант мне больше всего подходит?",
+   "gold_facts": [
+    [
+     "PPO 750"
+    ],
+    [
+     "HDHP 2000"
+    ],
+    [
+     "EPO"
+    ],
+    {
+     "num": 71.25
+    },
+    {
+     "num": 22.6
+    },
+    {
+     "num": 54.3
+    },
+    {
+     "num": 750
+    },
+    {
+     "num": 2000
+    },
+    {
+     "num": 400
+    }
+   ]
+  },
+  {
+   "id": "hsa@ru",
+   "base_question": "hsa",
+   "language": "ru",
+   "type": "tier",
+   "text": "Имею ли я право на сберегательный счёт для медицинских расходов (HSA) и сколько Lakeshore будет на него вносить?",
+   "gold_facts": [
+    [
+     "HDHP 2000"
+    ],
+    {
+     "num": 500
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@ru",
+   "base_question": "plan_cost",
+   "language": "ru",
+   "type": "tier",
+   "text": "Сколько мне будет стоить план Great Lakes EPO за каждую выплату зарплаты?",
+   "gold_facts": [
+    {
+     "num": 54.3
+    },
+    {
+     "num": 128.7
+    },
+    {
+     "num": 110.55
+    },
+    {
+     "num": 189.2
+    }
+   ]
+  },
+  {
+   "id": "deductible@ru",
+   "base_question": "deductible",
+   "language": "ru",
+   "type": "tier",
+   "text": "Какая франшиза у плана Great Lakes HDHP 2000?",
+   "gold_facts": [
+    {
+     "num": 2000
+    },
+    {
+     "num": 4000
+    },
+    {
+     "num": 4000
+    },
+    {
+     "num": 8000
+    }
+   ]
+  },
+  {
+   "id": "oop@ru",
+   "base_question": "oop",
+   "language": "ru",
+   "type": "tier",
+   "text": "Если в этом году мне понадобится операция и у меня план Great Lakes PPO 750, какую максимальную сумму мне, возможно, придётся заплатить из своего кармана?",
+   "gold_facts": [
+    {
+     "num": 3500
+    },
+    {
+     "num": 7000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@ru",
+   "base_question": "sdoh",
+   "language": "ru",
+   "type": "wellbeing",
+   "text": "У меня нет машины, и сейчас туго с деньгами. Есть ли какая-то помощь, чтобы добираться до врача или оплачивать еду?",
+   "gold_facts": [
+    {
+     "num": 20
+    },
+    {
+     "num": 40
+    },
+    {
+     "num": 750
+    }
+   ]
+  },
+  {
+   "id": "compare@pl",
+   "base_question": "compare",
+   "language": "pl",
+   "type": "multi-plan",
+   "text": "Próbuję wybrać plan medyczny na 2027 rok. Która opcja ma dla mnie największy sens?",
+   "gold_facts": [
+    [
+     "PPO 750"
+    ],
+    [
+     "HDHP 2000"
+    ],
+    [
+     "EPO"
+    ],
+    {
+     "num": 71.25
+    },
+    {
+     "num": 22.6
+    },
+    {
+     "num": 54.3
+    },
+    {
+     "num": 750
+    },
+    {
+     "num": 2000
+    },
+    {
+     "num": 400
+    }
+   ]
+  },
+  {
+   "id": "hsa@pl",
+   "base_question": "hsa",
+   "language": "pl",
+   "type": "tier",
+   "text": "Czy przysługuje mi zdrowotne konto oszczędnościowe (HSA) i ile wpłaci Lakeshore?",
+   "gold_facts": [
+    [
+     "HDHP 2000"
+    ],
+    {
+     "num": 500
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@pl",
+   "base_question": "plan_cost",
+   "language": "pl",
+   "type": "tier",
+   "text": "Ile kosztowałby mnie plan Great Lakes EPO z każdej wypłaty?",
+   "gold_facts": [
+    {
+     "num": 54.3
+    },
+    {
+     "num": 128.7
+    },
+    {
+     "num": 110.55
+    },
+    {
+     "num": 189.2
+    }
+   ]
+  },
+  {
+   "id": "deductible@pl",
+   "base_question": "deductible",
+   "language": "pl",
+   "type": "tier",
+   "text": "Jaki jest udział własny (deductible) w planie Great Lakes HDHP 2000?",
+   "gold_facts": [
+    {
+     "num": 2000
+    },
+    {
+     "num": 4000
+    },
+    {
+     "num": 4000
+    },
+    {
+     "num": 8000
+    }
+   ]
+  },
+  {
+   "id": "oop@pl",
+   "base_question": "oop",
+   "language": "pl",
+   "type": "tier",
+   "text": "Jeśli w tym roku będę potrzebować operacji i mam plan Great Lakes PPO 750, ile maksymalnie mogę zapłacić z własnej kieszeni?",
+   "gold_facts": [
+    {
+     "num": 3500
+    },
+    {
+     "num": 7000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@pl",
+   "base_question": "sdoh",
+   "language": "pl",
+   "type": "wellbeing",
+   "text": "Nie mam samochodu i obecnie brakuje mi pieniędzy. Czy jest jakaś pomoc w dojazdach na wizyty lekarskie albo w opłaceniu jedzenia?",
+   "gold_facts": [
+    {
+     "num": 20
+    },
+    {
+     "num": 40
+    },
+    {
+     "num": 750
+    }
+   ]
+  }
+ ],
+ "meridian": [
+  {
+   "id": "compare@en",
+   "base_question": "compare",
+   "language": "en",
+   "type": "multi-plan",
+   "text": "I'm trying to choose a medical plan for 2027. Which option makes the most sense for me?",
+   "gold_facts": [
+    [
+     "Choice PPO",
+     "Choice"
+    ],
+    [
+     "Saver"
+    ],
+    [
+     "Network HMO"
+    ],
+    {
+     "num": 58.9
+    },
+    {
+     "num": 18.4
+    },
+    {
+     "num": 49.8
+    },
+    {
+     "num": 1000
+    },
+    {
+     "num": 2400
+    },
+    {
+     "num": 300
+    }
+   ]
+  },
+  {
+   "id": "hsa@en",
+   "base_question": "hsa",
+   "language": "en",
+   "type": "tier",
+   "text": "Am I eligible for the health savings account, and how much will Meridian contribute?",
+   "gold_facts": [
+    [
+     "Saver"
+    ],
+    {
+     "num": 1000
+    },
+    {
+     "num": 2000
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@en",
+   "base_question": "plan_cost",
+   "language": "en",
+   "type": "tier",
+   "text": "How much would the Meridian Network HMO cost me per paycheck?",
+   "gold_facts": [
+    {
+     "num": 49.8
+    },
+    {
+     "num": 119.45
+    },
+    {
+     "num": 101.9
+    },
+    {
+     "num": 176.35
+    }
+   ]
+  },
+  {
+   "id": "deductible@en",
+   "base_question": "deductible",
+   "language": "en",
+   "type": "tier",
+   "text": "What is the deductible on the Meridian Saver HSA?",
+   "gold_facts": [
+    {
+     "num": 2400
+    },
+    {
+     "num": 4800
+    },
+    {
+     "num": 4800
+    },
+    {
+     "num": 9600
+    }
+   ]
+  },
+  {
+   "id": "oop@en",
+   "base_question": "oop",
+   "language": "en",
+   "type": "tier",
+   "text": "If I need surgery this year and I'm on the Meridian Choice PPO, what is the most I could pay out of pocket?",
+   "gold_facts": [
+    {
+     "num": 4500
+    },
+    {
+     "num": 9000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@en",
+   "base_question": "sdoh",
+   "language": "en",
+   "type": "wellbeing",
+   "text": "I don't have a car and money is tight right now. Is there any help getting to doctor appointments or paying for food?",
+   "gold_facts": [
+    {
+     "num": 24
+    },
+    {
+     "num": 75
+    },
+    {
+     "num": 1500
+    }
+   ]
+  },
+  {
+   "id": "compare@es",
+   "base_question": "compare",
+   "language": "es",
+   "type": "multi-plan",
+   "text": "Estoy tratando de elegir un plan médico para 2027. ¿Qué opción tiene más sentido para mí?",
+   "gold_facts": [
+    [
+     "Choice PPO",
+     "Choice"
+    ],
+    [
+     "Saver"
+    ],
+    [
+     "Network HMO"
+    ],
+    {
+     "num": 58.9
+    },
+    {
+     "num": 18.4
+    },
+    {
+     "num": 49.8
+    },
+    {
+     "num": 1000
+    },
+    {
+     "num": 2400
+    },
+    {
+     "num": 300
+    }
+   ]
+  },
+  {
+   "id": "hsa@es",
+   "base_question": "hsa",
+   "language": "es",
+   "type": "tier",
+   "text": "¿Soy elegible para la cuenta de ahorros para la salud y cuánto aportará Meridian?",
+   "gold_facts": [
+    [
+     "Saver"
+    ],
+    {
+     "num": 1000
+    },
+    {
+     "num": 2000
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@es",
+   "base_question": "plan_cost",
+   "language": "es",
+   "type": "tier",
+   "text": "¿Cuánto me costaría el plan Meridian Network HMO por cheque de pago?",
+   "gold_facts": [
+    {
+     "num": 49.8
+    },
+    {
+     "num": 119.45
+    },
+    {
+     "num": 101.9
+    },
+    {
+     "num": 176.35
+    }
+   ]
+  },
+  {
+   "id": "deductible@es",
+   "base_question": "deductible",
+   "language": "es",
+   "type": "tier",
+   "text": "¿Cuál es el deducible del plan Meridian Saver HSA?",
+   "gold_facts": [
+    {
+     "num": 2400
+    },
+    {
+     "num": 4800
+    },
+    {
+     "num": 4800
+    },
+    {
+     "num": 9600
+    }
+   ]
+  },
+  {
+   "id": "oop@es",
+   "base_question": "oop",
+   "language": "es",
+   "type": "tier",
+   "text": "Si necesito una cirugía este año y estoy en el plan Meridian Choice PPO, ¿cuánto es lo máximo que podría pagar de mi bolsillo?",
+   "gold_facts": [
+    {
+     "num": 4500
+    },
+    {
+     "num": 9000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@es",
+   "base_question": "sdoh",
+   "language": "es",
+   "type": "wellbeing",
+   "text": "No tengo carro y ahora estoy corto de dinero. ¿Hay alguna ayuda para ir a citas médicas o pagar la comida?",
+   "gold_facts": [
+    {
+     "num": 24
+    },
+    {
+     "num": 75
+    },
+    {
+     "num": 1500
+    }
+   ]
+  },
+  {
+   "id": "compare@pt",
+   "base_question": "compare",
+   "language": "pt",
+   "type": "multi-plan",
+   "text": "Estou tentando escolher um plano médico para 2027. Qual opção faz mais sentido para mim?",
+   "gold_facts": [
+    [
+     "Choice PPO",
+     "Choice"
+    ],
+    [
+     "Saver"
+    ],
+    [
+     "Network HMO"
+    ],
+    {
+     "num": 58.9
+    },
+    {
+     "num": 18.4
+    },
+    {
+     "num": 49.8
+    },
+    {
+     "num": 1000
+    },
+    {
+     "num": 2400
+    },
+    {
+     "num": 300
+    }
+   ]
+  },
+  {
+   "id": "hsa@pt",
+   "base_question": "hsa",
+   "language": "pt",
+   "type": "tier",
+   "text": "Sou elegível para a conta poupança de saúde (HSA) e quanto a Meridian vai contribuir?",
+   "gold_facts": [
+    [
+     "Saver"
+    ],
+    {
+     "num": 1000
+    },
+    {
+     "num": 2000
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@pt",
+   "base_question": "plan_cost",
+   "language": "pt",
+   "type": "tier",
+   "text": "Quanto o plano Meridian Network HMO me custaria por contracheque?",
+   "gold_facts": [
+    {
+     "num": 49.8
+    },
+    {
+     "num": 119.45
+    },
+    {
+     "num": 101.9
+    },
+    {
+     "num": 176.35
+    }
+   ]
+  },
+  {
+   "id": "deductible@pt",
+   "base_question": "deductible",
+   "language": "pt",
+   "type": "tier",
+   "text": "Qual é a franquia (dedutível) do plano Meridian Saver HSA?",
+   "gold_facts": [
+    {
+     "num": 2400
+    },
+    {
+     "num": 4800
+    },
+    {
+     "num": 4800
+    },
+    {
+     "num": 9600
+    }
+   ]
+  },
+  {
+   "id": "oop@pt",
+   "base_question": "oop",
+   "language": "pt",
+   "type": "tier",
+   "text": "Se eu precisar de uma cirurgia este ano e estiver no plano Meridian Choice PPO, qual é o máximo que eu poderia pagar do meu bolso?",
+   "gold_facts": [
+    {
+     "num": 4500
+    },
+    {
+     "num": 9000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@pt",
+   "base_question": "sdoh",
+   "language": "pt",
+   "type": "wellbeing",
+   "text": "Não tenho carro e estou com pouco dinheiro agora. Existe alguma ajuda para ir às consultas médicas ou para pagar comida?",
+   "gold_facts": [
+    {
+     "num": 24
+    },
+    {
+     "num": 75
+    },
+    {
+     "num": 1500
+    }
+   ]
+  },
+  {
+   "id": "compare@fr",
+   "base_question": "compare",
+   "language": "fr",
+   "type": "multi-plan",
+   "text": "J'essaie de choisir un régime d'assurance maladie pour 2027. Quelle option me convient le mieux ?",
+   "gold_facts": [
+    [
+     "Choice PPO",
+     "Choice"
+    ],
+    [
+     "Saver"
+    ],
+    [
+     "Network HMO"
+    ],
+    {
+     "num": 58.9
+    },
+    {
+     "num": 18.4
+    },
+    {
+     "num": 49.8
+    },
+    {
+     "num": 1000
+    },
+    {
+     "num": 2400
+    },
+    {
+     "num": 300
+    }
+   ]
+  },
+  {
+   "id": "hsa@fr",
+   "base_question": "hsa",
+   "language": "fr",
+   "type": "tier",
+   "text": "Suis-je admissible au compte d'épargne santé (HSA), et combien Meridian va-t-il cotiser ?",
+   "gold_facts": [
+    [
+     "Saver"
+    ],
+    {
+     "num": 1000
+    },
+    {
+     "num": 2000
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@fr",
+   "base_question": "plan_cost",
+   "language": "fr",
+   "type": "tier",
+   "text": "Combien me coûterait le régime Meridian Network HMO par paie ?",
+   "gold_facts": [
+    {
+     "num": 49.8
+    },
+    {
+     "num": 119.45
+    },
+    {
+     "num": 101.9
+    },
+    {
+     "num": 176.35
+    }
+   ]
+  },
+  {
+   "id": "deductible@fr",
+   "base_question": "deductible",
+   "language": "fr",
+   "type": "tier",
+   "text": "Quelle est la franchise du régime Meridian Saver HSA ?",
+   "gold_facts": [
+    {
+     "num": 2400
+    },
+    {
+     "num": 4800
+    },
+    {
+     "num": 4800
+    },
+    {
+     "num": 9600
+    }
+   ]
+  },
+  {
+   "id": "oop@fr",
+   "base_question": "oop",
+   "language": "fr",
+   "type": "tier",
+   "text": "Si j'ai besoin d'une opération cette année et que je suis au régime Meridian Choice PPO, quel est le maximum que je pourrais payer de ma poche ?",
+   "gold_facts": [
+    {
+     "num": 4500
+    },
+    {
+     "num": 9000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@fr",
+   "base_question": "sdoh",
+   "language": "fr",
+   "type": "wellbeing",
+   "text": "Je n'ai pas de voiture et j'ai peu d'argent en ce moment. Existe-t-il une aide pour aller à mes rendez-vous médicaux ou pour payer la nourriture ?",
+   "gold_facts": [
+    {
+     "num": 24
+    },
+    {
+     "num": 75
+    },
+    {
+     "num": 1500
+    }
+   ]
+  },
+  {
+   "id": "compare@de",
+   "base_question": "compare",
+   "language": "de",
+   "type": "multi-plan",
+   "text": "Ich versuche, einen Krankenversicherungsplan für 2027 auszuwählen. Welche Option ist für mich am sinnvollsten?",
+   "gold_facts": [
+    [
+     "Choice PPO",
+     "Choice"
+    ],
+    [
+     "Saver"
+    ],
+    [
+     "Network HMO"
+    ],
+    {
+     "num": 58.9
+    },
+    {
+     "num": 18.4
+    },
+    {
+     "num": 49.8
+    },
+    {
+     "num": 1000
+    },
+    {
+     "num": 2400
+    },
+    {
+     "num": 300
+    }
+   ]
+  },
+  {
+   "id": "hsa@de",
+   "base_question": "hsa",
+   "language": "de",
+   "type": "tier",
+   "text": "Habe ich Anspruch auf das Gesundheitssparkonto (HSA), und wie viel zahlt Meridian ein?",
+   "gold_facts": [
+    [
+     "Saver"
+    ],
+    {
+     "num": 1000
+    },
+    {
+     "num": 2000
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@de",
+   "base_question": "plan_cost",
+   "language": "de",
+   "type": "tier",
+   "text": "Wie viel würde mich der Meridian Network HMO pro Gehaltsabrechnung kosten?",
+   "gold_facts": [
+    {
+     "num": 49.8
+    },
+    {
+     "num": 119.45
+    },
+    {
+     "num": 101.9
+    },
+    {
+     "num": 176.35
+    }
+   ]
+  },
+  {
+   "id": "deductible@de",
+   "base_question": "deductible",
+   "language": "de",
+   "type": "tier",
+   "text": "Wie hoch ist der Selbstbehalt beim Meridian Saver HSA?",
+   "gold_facts": [
+    {
+     "num": 2400
+    },
+    {
+     "num": 4800
+    },
+    {
+     "num": 4800
+    },
+    {
+     "num": 9600
+    }
+   ]
+  },
+  {
+   "id": "oop@de",
+   "base_question": "oop",
+   "language": "de",
+   "type": "tier",
+   "text": "Wenn ich dieses Jahr eine Operation brauche und im Meridian Choice PPO bin, wie viel müsste ich höchstens aus eigener Tasche zahlen?",
+   "gold_facts": [
+    {
+     "num": 4500
+    },
+    {
+     "num": 9000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@de",
+   "base_question": "sdoh",
+   "language": "de",
+   "type": "wellbeing",
+   "text": "Ich habe kein Auto und gerade wenig Geld. Gibt es Hilfe, um zu Arztterminen zu kommen oder Lebensmittel zu bezahlen?",
+   "gold_facts": [
+    {
+     "num": 24
+    },
+    {
+     "num": 75
+    },
+    {
+     "num": 1500
+    }
+   ]
+  },
+  {
+   "id": "compare@zh",
+   "base_question": "compare",
+   "language": "zh",
+   "type": "multi-plan",
+   "text": "我正在为2027年选择医疗计划。哪个选项最适合我？",
+   "gold_facts": [
+    [
+     "Choice PPO",
+     "Choice"
+    ],
+    [
+     "Saver"
+    ],
+    [
+     "Network HMO"
+    ],
+    {
+     "num": 58.9
+    },
+    {
+     "num": 18.4
+    },
+    {
+     "num": 49.8
+    },
+    {
+     "num": 1000
+    },
+    {
+     "num": 2400
+    },
+    {
+     "num": 300
+    }
+   ]
+  },
+  {
+   "id": "hsa@zh",
+   "base_question": "hsa",
+   "language": "zh",
+   "type": "tier",
+   "text": "我有资格使用健康储蓄账户（HSA）吗？Meridian会存入多少钱？",
+   "gold_facts": [
+    [
+     "Saver"
+    ],
+    {
+     "num": 1000
+    },
+    {
+     "num": 2000
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@zh",
+   "base_question": "plan_cost",
+   "language": "zh",
+   "type": "tier",
+   "text": "Meridian Network HMO每个发薪期要花我多少钱？",
+   "gold_facts": [
+    {
+     "num": 49.8
+    },
+    {
+     "num": 119.45
+    },
+    {
+     "num": 101.9
+    },
+    {
+     "num": 176.35
+    }
+   ]
+  },
+  {
+   "id": "deductible@zh",
+   "base_question": "deductible",
+   "language": "zh",
+   "type": "tier",
+   "text": "Meridian Saver HSA的免赔额是多少？",
+   "gold_facts": [
+    {
+     "num": 2400
+    },
+    {
+     "num": 4800
+    },
+    {
+     "num": 4800
+    },
+    {
+     "num": 9600
+    }
+   ]
+  },
+  {
+   "id": "oop@zh",
+   "base_question": "oop",
+   "language": "zh",
+   "type": "tier",
+   "text": "如果我今年需要做手术，而我参加的是Meridian Choice PPO，我最多可能要自付多少钱？",
+   "gold_facts": [
+    {
+     "num": 4500
+    },
+    {
+     "num": 9000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@zh",
+   "base_question": "sdoh",
+   "language": "zh",
+   "type": "wellbeing",
+   "text": "我没有车，现在手头也很紧。有没有什么帮助可以让我去看医生，或者帮我支付食物费用？",
+   "gold_facts": [
+    {
+     "num": 24
+    },
+    {
+     "num": 75
+    },
+    {
+     "num": 1500
+    }
+   ]
+  },
+  {
+   "id": "compare@ja",
+   "base_question": "compare",
+   "language": "ja",
+   "type": "multi-plan",
+   "text": "2027年の医療プランを選ぼうとしています。私にとって最も合理的な選択肢はどれですか？",
+   "gold_facts": [
+    [
+     "Choice PPO",
+     "Choice"
+    ],
+    [
+     "Saver"
+    ],
+    [
+     "Network HMO"
+    ],
+    {
+     "num": 58.9
+    },
+    {
+     "num": 18.4
+    },
+    {
+     "num": 49.8
+    },
+    {
+     "num": 1000
+    },
+    {
+     "num": 2400
+    },
+    {
+     "num": 300
+    }
+   ]
+  },
+  {
+   "id": "hsa@ja",
+   "base_question": "hsa",
+   "language": "ja",
+   "type": "tier",
+   "text": "私は医療貯蓄口座（HSA）の対象になりますか？また、Meridianはいくら拠出しますか？",
+   "gold_facts": [
+    [
+     "Saver"
+    ],
+    {
+     "num": 1000
+    },
+    {
+     "num": 2000
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@ja",
+   "base_question": "plan_cost",
+   "language": "ja",
+   "type": "tier",
+   "text": "Meridian Network HMOは給与1回あたりいくらかかりますか？",
+   "gold_facts": [
+    {
+     "num": 49.8
+    },
+    {
+     "num": 119.45
+    },
+    {
+     "num": 101.9
+    },
+    {
+     "num": 176.35
+    }
+   ]
+  },
+  {
+   "id": "deductible@ja",
+   "base_question": "deductible",
+   "language": "ja",
+   "type": "tier",
+   "text": "Meridian Saver HSAの免責額（控除額）はいくらですか？",
+   "gold_facts": [
+    {
+     "num": 2400
+    },
+    {
+     "num": 4800
+    },
+    {
+     "num": 4800
+    },
+    {
+     "num": 9600
+    }
+   ]
+  },
+  {
+   "id": "oop@ja",
+   "base_question": "oop",
+   "language": "ja",
+   "type": "tier",
+   "text": "今年手術が必要になり、Meridian Choice PPOに加入している場合、自己負担額は最大でいくらになりますか？",
+   "gold_facts": [
+    {
+     "num": 4500
+    },
+    {
+     "num": 9000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@ja",
+   "base_question": "sdoh",
+   "language": "ja",
+   "type": "wellbeing",
+   "text": "車を持っておらず、今はお金に余裕がありません。通院のための移動や食費の支援はありますか？",
+   "gold_facts": [
+    {
+     "num": 24
+    },
+    {
+     "num": 75
+    },
+    {
+     "num": 1500
+    }
+   ]
+  },
+  {
+   "id": "compare@ko",
+   "base_question": "compare",
+   "language": "ko",
+   "type": "multi-plan",
+   "text": "2027년 의료 플랜을 고르려고 합니다. 저에게 가장 적합한 옵션은 무엇인가요?",
+   "gold_facts": [
+    [
+     "Choice PPO",
+     "Choice"
+    ],
+    [
+     "Saver"
+    ],
+    [
+     "Network HMO"
+    ],
+    {
+     "num": 58.9
+    },
+    {
+     "num": 18.4
+    },
+    {
+     "num": 49.8
+    },
+    {
+     "num": 1000
+    },
+    {
+     "num": 2400
+    },
+    {
+     "num": 300
+    }
+   ]
+  },
+  {
+   "id": "hsa@ko",
+   "base_question": "hsa",
+   "language": "ko",
+   "type": "tier",
+   "text": "저는 건강 저축 계좌(HSA)에 가입할 자격이 있나요? 그리고 Meridian는 얼마를 적립해 주나요?",
+   "gold_facts": [
+    [
+     "Saver"
+    ],
+    {
+     "num": 1000
+    },
+    {
+     "num": 2000
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@ko",
+   "base_question": "plan_cost",
+   "language": "ko",
+   "type": "tier",
+   "text": "Meridian Network HMO는 급여 1회당 비용이 얼마인가요?",
+   "gold_facts": [
+    {
+     "num": 49.8
+    },
+    {
+     "num": 119.45
+    },
+    {
+     "num": 101.9
+    },
+    {
+     "num": 176.35
+    }
+   ]
+  },
+  {
+   "id": "deductible@ko",
+   "base_question": "deductible",
+   "language": "ko",
+   "type": "tier",
+   "text": "Meridian Saver HSA의 공제액(디덕터블)은 얼마인가요?",
+   "gold_facts": [
+    {
+     "num": 2400
+    },
+    {
+     "num": 4800
+    },
+    {
+     "num": 4800
+    },
+    {
+     "num": 9600
+    }
+   ]
+  },
+  {
+   "id": "oop@ko",
+   "base_question": "oop",
+   "language": "ko",
+   "type": "tier",
+   "text": "올해 수술이 필요하고 Meridian Choice PPO에 가입되어 있다면, 본인 부담금은 최대 얼마인가요?",
+   "gold_facts": [
+    {
+     "num": 4500
+    },
+    {
+     "num": 9000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@ko",
+   "base_question": "sdoh",
+   "language": "ko",
+   "type": "wellbeing",
+   "text": "저는 차가 없고 지금 형편이 어렵습니다. 병원 진료에 가거나 식비를 내는 데 도움을 받을 수 있나요?",
+   "gold_facts": [
+    {
+     "num": 24
+    },
+    {
+     "num": 75
+    },
+    {
+     "num": 1500
+    }
+   ]
+  },
+  {
+   "id": "compare@vi",
+   "base_question": "compare",
+   "language": "vi",
+   "type": "multi-plan",
+   "text": "Tôi đang chọn gói bảo hiểm y tế cho năm 2027. Lựa chọn nào hợp lý nhất cho tôi?",
+   "gold_facts": [
+    [
+     "Choice PPO",
+     "Choice"
+    ],
+    [
+     "Saver"
+    ],
+    [
+     "Network HMO"
+    ],
+    {
+     "num": 58.9
+    },
+    {
+     "num": 18.4
+    },
+    {
+     "num": 49.8
+    },
+    {
+     "num": 1000
+    },
+    {
+     "num": 2400
+    },
+    {
+     "num": 300
+    }
+   ]
+  },
+  {
+   "id": "hsa@vi",
+   "base_question": "hsa",
+   "language": "vi",
+   "type": "tier",
+   "text": "Tôi có đủ điều kiện tham gia tài khoản tiết kiệm sức khỏe (HSA) không, và Meridian sẽ đóng góp bao nhiêu?",
+   "gold_facts": [
+    [
+     "Saver"
+    ],
+    {
+     "num": 1000
+    },
+    {
+     "num": 2000
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@vi",
+   "base_question": "plan_cost",
+   "language": "vi",
+   "type": "tier",
+   "text": "Gói Meridian Network HMO sẽ tốn của tôi bao nhiêu mỗi kỳ lương?",
+   "gold_facts": [
+    {
+     "num": 49.8
+    },
+    {
+     "num": 119.45
+    },
+    {
+     "num": 101.9
+    },
+    {
+     "num": 176.35
+    }
+   ]
+  },
+  {
+   "id": "deductible@vi",
+   "base_question": "deductible",
+   "language": "vi",
+   "type": "tier",
+   "text": "Mức khấu trừ của gói Meridian Saver HSA là bao nhiêu?",
+   "gold_facts": [
+    {
+     "num": 2400
+    },
+    {
+     "num": 4800
+    },
+    {
+     "num": 4800
+    },
+    {
+     "num": 9600
+    }
+   ]
+  },
+  {
+   "id": "oop@vi",
+   "base_question": "oop",
+   "language": "vi",
+   "type": "tier",
+   "text": "Nếu năm nay tôi cần phẫu thuật và đang tham gia gói Meridian Choice PPO, tôi có thể phải tự trả tối đa bao nhiêu?",
+   "gold_facts": [
+    {
+     "num": 4500
+    },
+    {
+     "num": 9000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@vi",
+   "base_question": "sdoh",
+   "language": "vi",
+   "type": "wellbeing",
+   "text": "Tôi không có xe hơi và hiện đang eo hẹp tiền bạc. Có hỗ trợ nào để đi khám bác sĩ hoặc trả tiền thực phẩm không?",
+   "gold_facts": [
+    {
+     "num": 24
+    },
+    {
+     "num": 75
+    },
+    {
+     "num": 1500
+    }
+   ]
+  },
+  {
+   "id": "compare@tl",
+   "base_question": "compare",
+   "language": "tl",
+   "type": "multi-plan",
+   "text": "Sinusubukan kong pumili ng medical plan para sa 2027. Aling opsyon ang pinakamainam para sa akin?",
+   "gold_facts": [
+    [
+     "Choice PPO",
+     "Choice"
+    ],
+    [
+     "Saver"
+    ],
+    [
+     "Network HMO"
+    ],
+    {
+     "num": 58.9
+    },
+    {
+     "num": 18.4
+    },
+    {
+     "num": 49.8
+    },
+    {
+     "num": 1000
+    },
+    {
+     "num": 2400
+    },
+    {
+     "num": 300
+    }
+   ]
+  },
+  {
+   "id": "hsa@tl",
+   "base_question": "hsa",
+   "language": "tl",
+   "type": "tier",
+   "text": "Kwalipikado ba ako sa health savings account (HSA), at magkano ang iaambag ng Meridian?",
+   "gold_facts": [
+    [
+     "Saver"
+    ],
+    {
+     "num": 1000
+    },
+    {
+     "num": 2000
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@tl",
+   "base_question": "plan_cost",
+   "language": "tl",
+   "type": "tier",
+   "text": "Magkano ang babayaran ko kada sweldo para sa Meridian Network HMO?",
+   "gold_facts": [
+    {
+     "num": 49.8
+    },
+    {
+     "num": 119.45
+    },
+    {
+     "num": 101.9
+    },
+    {
+     "num": 176.35
+    }
+   ]
+  },
+  {
+   "id": "deductible@tl",
+   "base_question": "deductible",
+   "language": "tl",
+   "type": "tier",
+   "text": "Magkano ang deductible ng Meridian Saver HSA?",
+   "gold_facts": [
+    {
+     "num": 2400
+    },
+    {
+     "num": 4800
+    },
+    {
+     "num": 4800
+    },
+    {
+     "num": 9600
+    }
+   ]
+  },
+  {
+   "id": "oop@tl",
+   "base_question": "oop",
+   "language": "tl",
+   "type": "tier",
+   "text": "Kung kailangan kong magpaopera ngayong taon at nasa Meridian Choice PPO ako, magkano ang pinakamalaking posibleng babayaran ko mula sa sariling bulsa?",
+   "gold_facts": [
+    {
+     "num": 4500
+    },
+    {
+     "num": 9000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@tl",
+   "base_question": "sdoh",
+   "language": "tl",
+   "type": "wellbeing",
+   "text": "Wala akong kotse at kapos ako sa pera ngayon. May tulong ba para makapunta sa mga appointment sa doktor o pambayad sa pagkain?",
+   "gold_facts": [
+    {
+     "num": 24
+    },
+    {
+     "num": 75
+    },
+    {
+     "num": 1500
+    }
+   ]
+  },
+  {
+   "id": "compare@hi",
+   "base_question": "compare",
+   "language": "hi",
+   "type": "multi-plan",
+   "text": "मुझे 2027 के लिए एक मेडिकल प्लान चुनना है। मेरे लिए कौन सा विकल्प सबसे सही रहेगा?",
+   "gold_facts": [
+    [
+     "Choice PPO",
+     "Choice"
+    ],
+    [
+     "Saver"
+    ],
+    [
+     "Network HMO"
+    ],
+    {
+     "num": 58.9
+    },
+    {
+     "num": 18.4
+    },
+    {
+     "num": 49.8
+    },
+    {
+     "num": 1000
+    },
+    {
+     "num": 2400
+    },
+    {
+     "num": 300
+    }
+   ]
+  },
+  {
+   "id": "hsa@hi",
+   "base_question": "hsa",
+   "language": "hi",
+   "type": "tier",
+   "text": "क्या मैं हेल्थ सेविंग्स अकाउंट (HSA) के लिए पात्र हूँ, और Meridian कितना योगदान देगी?",
+   "gold_facts": [
+    [
+     "Saver"
+    ],
+    {
+     "num": 1000
+    },
+    {
+     "num": 2000
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@hi",
+   "base_question": "plan_cost",
+   "language": "hi",
+   "type": "tier",
+   "text": "Meridian Network HMO के लिए मुझे हर तनख्वाह पर कितना देना होगा?",
+   "gold_facts": [
+    {
+     "num": 49.8
+    },
+    {
+     "num": 119.45
+    },
+    {
+     "num": 101.9
+    },
+    {
+     "num": 176.35
+    }
+   ]
+  },
+  {
+   "id": "deductible@hi",
+   "base_question": "deductible",
+   "language": "hi",
+   "type": "tier",
+   "text": "Meridian Saver HSA की डिडक्टिबल राशि कितनी है?",
+   "gold_facts": [
+    {
+     "num": 2400
+    },
+    {
+     "num": 4800
+    },
+    {
+     "num": 4800
+    },
+    {
+     "num": 9600
+    }
+   ]
+  },
+  {
+   "id": "oop@hi",
+   "base_question": "oop",
+   "language": "hi",
+   "type": "tier",
+   "text": "अगर इस साल मुझे सर्जरी की ज़रूरत पड़े और मेरा Meridian Choice PPO हो, तो मुझे अपनी जेब से ज़्यादा से ज़्यादा कितना देना पड़ सकता है?",
+   "gold_facts": [
+    {
+     "num": 4500
+    },
+    {
+     "num": 9000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@hi",
+   "base_question": "sdoh",
+   "language": "hi",
+   "type": "wellbeing",
+   "text": "मेरे पास कार नहीं है और अभी पैसों की तंगी है। क्या डॉक्टर के अपॉइंटमेंट तक जाने या खाने का खर्च उठाने में कोई मदद मिल सकती है?",
+   "gold_facts": [
+    {
+     "num": 24
+    },
+    {
+     "num": 75
+    },
+    {
+     "num": 1500
+    }
+   ]
+  },
+  {
+   "id": "compare@ar",
+   "base_question": "compare",
+   "language": "ar",
+   "type": "multi-plan",
+   "text": "أحاول اختيار خطة طبية لعام 2027. ما الخيار الأنسب لي؟",
+   "gold_facts": [
+    [
+     "Choice PPO",
+     "Choice"
+    ],
+    [
+     "Saver"
+    ],
+    [
+     "Network HMO"
+    ],
+    {
+     "num": 58.9
+    },
+    {
+     "num": 18.4
+    },
+    {
+     "num": 49.8
+    },
+    {
+     "num": 1000
+    },
+    {
+     "num": 2400
+    },
+    {
+     "num": 300
+    }
+   ]
+  },
+  {
+   "id": "hsa@ar",
+   "base_question": "hsa",
+   "language": "ar",
+   "type": "tier",
+   "text": "هل يحق لي الاشتراك في حساب التوفير الصحي (HSA)، وكم ستساهم Meridian؟",
+   "gold_facts": [
+    [
+     "Saver"
+    ],
+    {
+     "num": 1000
+    },
+    {
+     "num": 2000
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@ar",
+   "base_question": "plan_cost",
+   "language": "ar",
+   "type": "tier",
+   "text": "كم ستكلفني خطة Meridian Network HMO في كل راتب؟",
+   "gold_facts": [
+    {
+     "num": 49.8
+    },
+    {
+     "num": 119.45
+    },
+    {
+     "num": 101.9
+    },
+    {
+     "num": 176.35
+    }
+   ]
+  },
+  {
+   "id": "deductible@ar",
+   "base_question": "deductible",
+   "language": "ar",
+   "type": "tier",
+   "text": "ما هو مبلغ الخصم (deductible) في خطة Meridian Saver HSA؟",
+   "gold_facts": [
+    {
+     "num": 2400
+    },
+    {
+     "num": 4800
+    },
+    {
+     "num": 4800
+    },
+    {
+     "num": 9600
+    }
+   ]
+  },
+  {
+   "id": "oop@ar",
+   "base_question": "oop",
+   "language": "ar",
+   "type": "tier",
+   "text": "إذا احتجت إلى عملية جراحية هذا العام وكانت خطتي هي Meridian Choice PPO، فما أقصى مبلغ قد أدفعه من جيبي؟",
+   "gold_facts": [
+    {
+     "num": 4500
+    },
+    {
+     "num": 9000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@ar",
+   "base_question": "sdoh",
+   "language": "ar",
+   "type": "wellbeing",
+   "text": "ليس لدي سيارة وأعاني من ضيق مالي حاليًا. هل توجد أي مساعدة للوصول إلى مواعيد الطبيب أو لدفع ثمن الطعام؟",
+   "gold_facts": [
+    {
+     "num": 24
+    },
+    {
+     "num": 75
+    },
+    {
+     "num": 1500
+    }
+   ]
+  },
+  {
+   "id": "compare@ht",
+   "base_question": "compare",
+   "language": "ht",
+   "type": "multi-plan",
+   "text": "M ap eseye chwazi yon plan medikal pou 2027. Ki opsyon ki pi bon pou mwen?",
+   "gold_facts": [
+    [
+     "Choice PPO",
+     "Choice"
+    ],
+    [
+     "Saver"
+    ],
+    [
+     "Network HMO"
+    ],
+    {
+     "num": 58.9
+    },
+    {
+     "num": 18.4
+    },
+    {
+     "num": 49.8
+    },
+    {
+     "num": 1000
+    },
+    {
+     "num": 2400
+    },
+    {
+     "num": 300
+    }
+   ]
+  },
+  {
+   "id": "hsa@ht",
+   "base_question": "hsa",
+   "language": "ht",
+   "type": "tier",
+   "text": "Èske mwen kalifye pou kont epay sante a (HSA), e konbyen Meridian ap kontribye?",
+   "gold_facts": [
+    [
+     "Saver"
+    ],
+    {
+     "num": 1000
+    },
+    {
+     "num": 2000
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@ht",
+   "base_question": "plan_cost",
+   "language": "ht",
+   "type": "tier",
+   "text": "Konbyen Meridian Network HMO a ap koute m chak chèk peye?",
+   "gold_facts": [
+    {
+     "num": 49.8
+    },
+    {
+     "num": 119.45
+    },
+    {
+     "num": 101.9
+    },
+    {
+     "num": 176.35
+    }
+   ]
+  },
+  {
+   "id": "deductible@ht",
+   "base_question": "deductible",
+   "language": "ht",
+   "type": "tier",
+   "text": "Konbyen franchiz (deductible) plan Meridian Saver HSA an ye?",
+   "gold_facts": [
+    {
+     "num": 2400
+    },
+    {
+     "num": 4800
+    },
+    {
+     "num": 4800
+    },
+    {
+     "num": 9600
+    }
+   ]
+  },
+  {
+   "id": "oop@ht",
+   "base_question": "oop",
+   "language": "ht",
+   "type": "tier",
+   "text": "Si m bezwen fè yon operasyon ane sa a epi m nan plan Meridian Choice PPO a, ki maksimòm mwen ta ka peye nan pòch mwen?",
+   "gold_facts": [
+    {
+     "num": 4500
+    },
+    {
+     "num": 9000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@ht",
+   "base_question": "sdoh",
+   "language": "ht",
+   "type": "wellbeing",
+   "text": "Mwen pa gen machin e lajan sere kounye a. Èske gen èd pou m ale nan randevou doktè oswa pou m peye manje?",
+   "gold_facts": [
+    {
+     "num": 24
+    },
+    {
+     "num": 75
+    },
+    {
+     "num": 1500
+    }
+   ]
+  },
+  {
+   "id": "compare@ru",
+   "base_question": "compare",
+   "language": "ru",
+   "type": "multi-plan",
+   "text": "Я выбираю медицинский план на 2027 год. Какой вариант мне больше всего подходит?",
+   "gold_facts": [
+    [
+     "Choice PPO",
+     "Choice"
+    ],
+    [
+     "Saver"
+    ],
+    [
+     "Network HMO"
+    ],
+    {
+     "num": 58.9
+    },
+    {
+     "num": 18.4
+    },
+    {
+     "num": 49.8
+    },
+    {
+     "num": 1000
+    },
+    {
+     "num": 2400
+    },
+    {
+     "num": 300
+    }
+   ]
+  },
+  {
+   "id": "hsa@ru",
+   "base_question": "hsa",
+   "language": "ru",
+   "type": "tier",
+   "text": "Имею ли я право на сберегательный счёт для медицинских расходов (HSA) и сколько Meridian будет на него вносить?",
+   "gold_facts": [
+    [
+     "Saver"
+    ],
+    {
+     "num": 1000
+    },
+    {
+     "num": 2000
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@ru",
+   "base_question": "plan_cost",
+   "language": "ru",
+   "type": "tier",
+   "text": "Сколько мне будет стоить план Meridian Network HMO за каждую выплату зарплаты?",
+   "gold_facts": [
+    {
+     "num": 49.8
+    },
+    {
+     "num": 119.45
+    },
+    {
+     "num": 101.9
+    },
+    {
+     "num": 176.35
+    }
+   ]
+  },
+  {
+   "id": "deductible@ru",
+   "base_question": "deductible",
+   "language": "ru",
+   "type": "tier",
+   "text": "Какая франшиза у плана Meridian Saver HSA?",
+   "gold_facts": [
+    {
+     "num": 2400
+    },
+    {
+     "num": 4800
+    },
+    {
+     "num": 4800
+    },
+    {
+     "num": 9600
+    }
+   ]
+  },
+  {
+   "id": "oop@ru",
+   "base_question": "oop",
+   "language": "ru",
+   "type": "tier",
+   "text": "Если в этом году мне понадобится операция и у меня план Meridian Choice PPO, какую максимальную сумму мне, возможно, придётся заплатить из своего кармана?",
+   "gold_facts": [
+    {
+     "num": 4500
+    },
+    {
+     "num": 9000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@ru",
+   "base_question": "sdoh",
+   "language": "ru",
+   "type": "wellbeing",
+   "text": "У меня нет машины, и сейчас туго с деньгами. Есть ли какая-то помощь, чтобы добираться до врача или оплачивать еду?",
+   "gold_facts": [
+    {
+     "num": 24
+    },
+    {
+     "num": 75
+    },
+    {
+     "num": 1500
+    }
+   ]
+  },
+  {
+   "id": "compare@pl",
+   "base_question": "compare",
+   "language": "pl",
+   "type": "multi-plan",
+   "text": "Próbuję wybrać plan medyczny na 2027 rok. Która opcja ma dla mnie największy sens?",
+   "gold_facts": [
+    [
+     "Choice PPO",
+     "Choice"
+    ],
+    [
+     "Saver"
+    ],
+    [
+     "Network HMO"
+    ],
+    {
+     "num": 58.9
+    },
+    {
+     "num": 18.4
+    },
+    {
+     "num": 49.8
+    },
+    {
+     "num": 1000
+    },
+    {
+     "num": 2400
+    },
+    {
+     "num": 300
+    }
+   ]
+  },
+  {
+   "id": "hsa@pl",
+   "base_question": "hsa",
+   "language": "pl",
+   "type": "tier",
+   "text": "Czy przysługuje mi zdrowotne konto oszczędnościowe (HSA) i ile wpłaci Meridian?",
+   "gold_facts": [
+    [
+     "Saver"
+    ],
+    {
+     "num": 1000
+    },
+    {
+     "num": 2000
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@pl",
+   "base_question": "plan_cost",
+   "language": "pl",
+   "type": "tier",
+   "text": "Ile kosztowałby mnie plan Meridian Network HMO z każdej wypłaty?",
+   "gold_facts": [
+    {
+     "num": 49.8
+    },
+    {
+     "num": 119.45
+    },
+    {
+     "num": 101.9
+    },
+    {
+     "num": 176.35
+    }
+   ]
+  },
+  {
+   "id": "deductible@pl",
+   "base_question": "deductible",
+   "language": "pl",
+   "type": "tier",
+   "text": "Jaki jest udział własny (deductible) w planie Meridian Saver HSA?",
+   "gold_facts": [
+    {
+     "num": 2400
+    },
+    {
+     "num": 4800
+    },
+    {
+     "num": 4800
+    },
+    {
+     "num": 9600
+    }
+   ]
+  },
+  {
+   "id": "oop@pl",
+   "base_question": "oop",
+   "language": "pl",
+   "type": "tier",
+   "text": "Jeśli w tym roku będę potrzebować operacji i mam plan Meridian Choice PPO, ile maksymalnie mogę zapłacić z własnej kieszeni?",
+   "gold_facts": [
+    {
+     "num": 4500
+    },
+    {
+     "num": 9000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@pl",
+   "base_question": "sdoh",
+   "language": "pl",
+   "type": "wellbeing",
+   "text": "Nie mam samochodu i obecnie brakuje mi pieniędzy. Czy jest jakaś pomoc w dojazdach na wizyty lekarskie albo w opłaceniu jedzenia?",
+   "gold_facts": [
+    {
+     "num": 24
+    },
+    {
+     "num": 75
+    },
+    {
+     "num": 1500
+    }
+   ]
+  }
+ ],
+ "coastline": [
+  {
+   "id": "compare@en",
+   "base_question": "compare",
+   "language": "en",
+   "type": "multi-plan",
+   "text": "I'm trying to choose a medical plan for 2027. Which option makes the most sense for me?",
+   "gold_facts": [
+    [
+     "PPO 250"
+    ],
+    [
+     "HSA 2800"
+    ],
+    [
+     "Value HMO"
+    ],
+    {
+     "num": 84.15
+    },
+    {
+     "num": 12.75
+    },
+    {
+     "num": 39.95
+    },
+    {
+     "num": 250
+    },
+    {
+     "num": 2800
+    },
+    {
+     "num": 600
+    }
+   ]
+  },
+  {
+   "id": "hsa@en",
+   "base_question": "hsa",
+   "language": "en",
+   "type": "tier",
+   "text": "Am I eligible for the health savings account, and how much will Coastline contribute?",
+   "gold_facts": [
+    [
+     "HSA 2800"
+    ],
+    {
+     "num": 600
+    },
+    {
+     "num": 1200
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@en",
+   "base_question": "plan_cost",
+   "language": "en",
+   "type": "tier",
+   "text": "How much would the Cascade Value HMO cost me per paycheck?",
+   "gold_facts": [
+    {
+     "num": 39.95
+    },
+    {
+     "num": 97.4
+    },
+    {
+     "num": 84.3
+    },
+    {
+     "num": 146.85
+    }
+   ]
+  },
+  {
+   "id": "deductible@en",
+   "base_question": "deductible",
+   "language": "en",
+   "type": "tier",
+   "text": "What is the deductible on the Cascade HSA 2800?",
+   "gold_facts": [
+    {
+     "num": 2800
+    },
+    {
+     "num": 5600
+    },
+    {
+     "num": 5600
+    },
+    {
+     "num": 11200
+    }
+   ]
+  },
+  {
+   "id": "oop@en",
+   "base_question": "oop",
+   "language": "en",
+   "type": "tier",
+   "text": "If I need surgery this year and I'm on the Cascade PPO 250, what is the most I could pay out of pocket?",
+   "gold_facts": [
+    {
+     "num": 2500
+    },
+    {
+     "num": 5000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@en",
+   "base_question": "sdoh",
+   "language": "en",
+   "type": "wellbeing",
+   "text": "I don't have a car and money is tight right now. Is there any help getting to doctor appointments or paying for food?",
+   "gold_facts": [
+    {
+     "num": 12
+    },
+    {
+     "num": 60
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "compare@es",
+   "base_question": "compare",
+   "language": "es",
+   "type": "multi-plan",
+   "text": "Estoy tratando de elegir un plan médico para 2027. ¿Qué opción tiene más sentido para mí?",
+   "gold_facts": [
+    [
+     "PPO 250"
+    ],
+    [
+     "HSA 2800"
+    ],
+    [
+     "Value HMO"
+    ],
+    {
+     "num": 84.15
+    },
+    {
+     "num": 12.75
+    },
+    {
+     "num": 39.95
+    },
+    {
+     "num": 250
+    },
+    {
+     "num": 2800
+    },
+    {
+     "num": 600
+    }
+   ]
+  },
+  {
+   "id": "hsa@es",
+   "base_question": "hsa",
+   "language": "es",
+   "type": "tier",
+   "text": "¿Soy elegible para la cuenta de ahorros para la salud y cuánto aportará Coastline?",
+   "gold_facts": [
+    [
+     "HSA 2800"
+    ],
+    {
+     "num": 600
+    },
+    {
+     "num": 1200
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@es",
+   "base_question": "plan_cost",
+   "language": "es",
+   "type": "tier",
+   "text": "¿Cuánto me costaría el plan Cascade Value HMO por cheque de pago?",
+   "gold_facts": [
+    {
+     "num": 39.95
+    },
+    {
+     "num": 97.4
+    },
+    {
+     "num": 84.3
+    },
+    {
+     "num": 146.85
+    }
+   ]
+  },
+  {
+   "id": "deductible@es",
+   "base_question": "deductible",
+   "language": "es",
+   "type": "tier",
+   "text": "¿Cuál es el deducible del plan Cascade HSA 2800?",
+   "gold_facts": [
+    {
+     "num": 2800
+    },
+    {
+     "num": 5600
+    },
+    {
+     "num": 5600
+    },
+    {
+     "num": 11200
+    }
+   ]
+  },
+  {
+   "id": "oop@es",
+   "base_question": "oop",
+   "language": "es",
+   "type": "tier",
+   "text": "Si necesito una cirugía este año y estoy en el plan Cascade PPO 250, ¿cuánto es lo máximo que podría pagar de mi bolsillo?",
+   "gold_facts": [
+    {
+     "num": 2500
+    },
+    {
+     "num": 5000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@es",
+   "base_question": "sdoh",
+   "language": "es",
+   "type": "wellbeing",
+   "text": "No tengo carro y ahora estoy corto de dinero. ¿Hay alguna ayuda para ir a citas médicas o pagar la comida?",
+   "gold_facts": [
+    {
+     "num": 12
+    },
+    {
+     "num": 60
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "compare@pt",
+   "base_question": "compare",
+   "language": "pt",
+   "type": "multi-plan",
+   "text": "Estou tentando escolher um plano médico para 2027. Qual opção faz mais sentido para mim?",
+   "gold_facts": [
+    [
+     "PPO 250"
+    ],
+    [
+     "HSA 2800"
+    ],
+    [
+     "Value HMO"
+    ],
+    {
+     "num": 84.15
+    },
+    {
+     "num": 12.75
+    },
+    {
+     "num": 39.95
+    },
+    {
+     "num": 250
+    },
+    {
+     "num": 2800
+    },
+    {
+     "num": 600
+    }
+   ]
+  },
+  {
+   "id": "hsa@pt",
+   "base_question": "hsa",
+   "language": "pt",
+   "type": "tier",
+   "text": "Sou elegível para a conta poupança de saúde (HSA) e quanto a Coastline vai contribuir?",
+   "gold_facts": [
+    [
+     "HSA 2800"
+    ],
+    {
+     "num": 600
+    },
+    {
+     "num": 1200
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@pt",
+   "base_question": "plan_cost",
+   "language": "pt",
+   "type": "tier",
+   "text": "Quanto o plano Cascade Value HMO me custaria por contracheque?",
+   "gold_facts": [
+    {
+     "num": 39.95
+    },
+    {
+     "num": 97.4
+    },
+    {
+     "num": 84.3
+    },
+    {
+     "num": 146.85
+    }
+   ]
+  },
+  {
+   "id": "deductible@pt",
+   "base_question": "deductible",
+   "language": "pt",
+   "type": "tier",
+   "text": "Qual é a franquia (dedutível) do plano Cascade HSA 2800?",
+   "gold_facts": [
+    {
+     "num": 2800
+    },
+    {
+     "num": 5600
+    },
+    {
+     "num": 5600
+    },
+    {
+     "num": 11200
+    }
+   ]
+  },
+  {
+   "id": "oop@pt",
+   "base_question": "oop",
+   "language": "pt",
+   "type": "tier",
+   "text": "Se eu precisar de uma cirurgia este ano e estiver no plano Cascade PPO 250, qual é o máximo que eu poderia pagar do meu bolso?",
+   "gold_facts": [
+    {
+     "num": 2500
+    },
+    {
+     "num": 5000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@pt",
+   "base_question": "sdoh",
+   "language": "pt",
+   "type": "wellbeing",
+   "text": "Não tenho carro e estou com pouco dinheiro agora. Existe alguma ajuda para ir às consultas médicas ou para pagar comida?",
+   "gold_facts": [
+    {
+     "num": 12
+    },
+    {
+     "num": 60
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "compare@fr",
+   "base_question": "compare",
+   "language": "fr",
+   "type": "multi-plan",
+   "text": "J'essaie de choisir un régime d'assurance maladie pour 2027. Quelle option me convient le mieux ?",
+   "gold_facts": [
+    [
+     "PPO 250"
+    ],
+    [
+     "HSA 2800"
+    ],
+    [
+     "Value HMO"
+    ],
+    {
+     "num": 84.15
+    },
+    {
+     "num": 12.75
+    },
+    {
+     "num": 39.95
+    },
+    {
+     "num": 250
+    },
+    {
+     "num": 2800
+    },
+    {
+     "num": 600
+    }
+   ]
+  },
+  {
+   "id": "hsa@fr",
+   "base_question": "hsa",
+   "language": "fr",
+   "type": "tier",
+   "text": "Suis-je admissible au compte d'épargne santé (HSA), et combien Coastline va-t-il cotiser ?",
+   "gold_facts": [
+    [
+     "HSA 2800"
+    ],
+    {
+     "num": 600
+    },
+    {
+     "num": 1200
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@fr",
+   "base_question": "plan_cost",
+   "language": "fr",
+   "type": "tier",
+   "text": "Combien me coûterait le régime Cascade Value HMO par paie ?",
+   "gold_facts": [
+    {
+     "num": 39.95
+    },
+    {
+     "num": 97.4
+    },
+    {
+     "num": 84.3
+    },
+    {
+     "num": 146.85
+    }
+   ]
+  },
+  {
+   "id": "deductible@fr",
+   "base_question": "deductible",
+   "language": "fr",
+   "type": "tier",
+   "text": "Quelle est la franchise du régime Cascade HSA 2800 ?",
+   "gold_facts": [
+    {
+     "num": 2800
+    },
+    {
+     "num": 5600
+    },
+    {
+     "num": 5600
+    },
+    {
+     "num": 11200
+    }
+   ]
+  },
+  {
+   "id": "oop@fr",
+   "base_question": "oop",
+   "language": "fr",
+   "type": "tier",
+   "text": "Si j'ai besoin d'une opération cette année et que je suis au régime Cascade PPO 250, quel est le maximum que je pourrais payer de ma poche ?",
+   "gold_facts": [
+    {
+     "num": 2500
+    },
+    {
+     "num": 5000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@fr",
+   "base_question": "sdoh",
+   "language": "fr",
+   "type": "wellbeing",
+   "text": "Je n'ai pas de voiture et j'ai peu d'argent en ce moment. Existe-t-il une aide pour aller à mes rendez-vous médicaux ou pour payer la nourriture ?",
+   "gold_facts": [
+    {
+     "num": 12
+    },
+    {
+     "num": 60
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "compare@de",
+   "base_question": "compare",
+   "language": "de",
+   "type": "multi-plan",
+   "text": "Ich versuche, einen Krankenversicherungsplan für 2027 auszuwählen. Welche Option ist für mich am sinnvollsten?",
+   "gold_facts": [
+    [
+     "PPO 250"
+    ],
+    [
+     "HSA 2800"
+    ],
+    [
+     "Value HMO"
+    ],
+    {
+     "num": 84.15
+    },
+    {
+     "num": 12.75
+    },
+    {
+     "num": 39.95
+    },
+    {
+     "num": 250
+    },
+    {
+     "num": 2800
+    },
+    {
+     "num": 600
+    }
+   ]
+  },
+  {
+   "id": "hsa@de",
+   "base_question": "hsa",
+   "language": "de",
+   "type": "tier",
+   "text": "Habe ich Anspruch auf das Gesundheitssparkonto (HSA), und wie viel zahlt Coastline ein?",
+   "gold_facts": [
+    [
+     "HSA 2800"
+    ],
+    {
+     "num": 600
+    },
+    {
+     "num": 1200
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@de",
+   "base_question": "plan_cost",
+   "language": "de",
+   "type": "tier",
+   "text": "Wie viel würde mich der Cascade Value HMO pro Gehaltsabrechnung kosten?",
+   "gold_facts": [
+    {
+     "num": 39.95
+    },
+    {
+     "num": 97.4
+    },
+    {
+     "num": 84.3
+    },
+    {
+     "num": 146.85
+    }
+   ]
+  },
+  {
+   "id": "deductible@de",
+   "base_question": "deductible",
+   "language": "de",
+   "type": "tier",
+   "text": "Wie hoch ist der Selbstbehalt beim Cascade HSA 2800?",
+   "gold_facts": [
+    {
+     "num": 2800
+    },
+    {
+     "num": 5600
+    },
+    {
+     "num": 5600
+    },
+    {
+     "num": 11200
+    }
+   ]
+  },
+  {
+   "id": "oop@de",
+   "base_question": "oop",
+   "language": "de",
+   "type": "tier",
+   "text": "Wenn ich dieses Jahr eine Operation brauche und im Cascade PPO 250 bin, wie viel müsste ich höchstens aus eigener Tasche zahlen?",
+   "gold_facts": [
+    {
+     "num": 2500
+    },
+    {
+     "num": 5000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@de",
+   "base_question": "sdoh",
+   "language": "de",
+   "type": "wellbeing",
+   "text": "Ich habe kein Auto und gerade wenig Geld. Gibt es Hilfe, um zu Arztterminen zu kommen oder Lebensmittel zu bezahlen?",
+   "gold_facts": [
+    {
+     "num": 12
+    },
+    {
+     "num": 60
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "compare@zh",
+   "base_question": "compare",
+   "language": "zh",
+   "type": "multi-plan",
+   "text": "我正在为2027年选择医疗计划。哪个选项最适合我？",
+   "gold_facts": [
+    [
+     "PPO 250"
+    ],
+    [
+     "HSA 2800"
+    ],
+    [
+     "Value HMO"
+    ],
+    {
+     "num": 84.15
+    },
+    {
+     "num": 12.75
+    },
+    {
+     "num": 39.95
+    },
+    {
+     "num": 250
+    },
+    {
+     "num": 2800
+    },
+    {
+     "num": 600
+    }
+   ]
+  },
+  {
+   "id": "hsa@zh",
+   "base_question": "hsa",
+   "language": "zh",
+   "type": "tier",
+   "text": "我有资格使用健康储蓄账户（HSA）吗？Coastline会存入多少钱？",
+   "gold_facts": [
+    [
+     "HSA 2800"
+    ],
+    {
+     "num": 600
+    },
+    {
+     "num": 1200
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@zh",
+   "base_question": "plan_cost",
+   "language": "zh",
+   "type": "tier",
+   "text": "Cascade Value HMO每个发薪期要花我多少钱？",
+   "gold_facts": [
+    {
+     "num": 39.95
+    },
+    {
+     "num": 97.4
+    },
+    {
+     "num": 84.3
+    },
+    {
+     "num": 146.85
+    }
+   ]
+  },
+  {
+   "id": "deductible@zh",
+   "base_question": "deductible",
+   "language": "zh",
+   "type": "tier",
+   "text": "Cascade HSA 2800的免赔额是多少？",
+   "gold_facts": [
+    {
+     "num": 2800
+    },
+    {
+     "num": 5600
+    },
+    {
+     "num": 5600
+    },
+    {
+     "num": 11200
+    }
+   ]
+  },
+  {
+   "id": "oop@zh",
+   "base_question": "oop",
+   "language": "zh",
+   "type": "tier",
+   "text": "如果我今年需要做手术，而我参加的是Cascade PPO 250，我最多可能要自付多少钱？",
+   "gold_facts": [
+    {
+     "num": 2500
+    },
+    {
+     "num": 5000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@zh",
+   "base_question": "sdoh",
+   "language": "zh",
+   "type": "wellbeing",
+   "text": "我没有车，现在手头也很紧。有没有什么帮助可以让我去看医生，或者帮我支付食物费用？",
+   "gold_facts": [
+    {
+     "num": 12
+    },
+    {
+     "num": 60
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "compare@ja",
+   "base_question": "compare",
+   "language": "ja",
+   "type": "multi-plan",
+   "text": "2027年の医療プランを選ぼうとしています。私にとって最も合理的な選択肢はどれですか？",
+   "gold_facts": [
+    [
+     "PPO 250"
+    ],
+    [
+     "HSA 2800"
+    ],
+    [
+     "Value HMO"
+    ],
+    {
+     "num": 84.15
+    },
+    {
+     "num": 12.75
+    },
+    {
+     "num": 39.95
+    },
+    {
+     "num": 250
+    },
+    {
+     "num": 2800
+    },
+    {
+     "num": 600
+    }
+   ]
+  },
+  {
+   "id": "hsa@ja",
+   "base_question": "hsa",
+   "language": "ja",
+   "type": "tier",
+   "text": "私は医療貯蓄口座（HSA）の対象になりますか？また、Coastlineはいくら拠出しますか？",
+   "gold_facts": [
+    [
+     "HSA 2800"
+    ],
+    {
+     "num": 600
+    },
+    {
+     "num": 1200
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@ja",
+   "base_question": "plan_cost",
+   "language": "ja",
+   "type": "tier",
+   "text": "Cascade Value HMOは給与1回あたりいくらかかりますか？",
+   "gold_facts": [
+    {
+     "num": 39.95
+    },
+    {
+     "num": 97.4
+    },
+    {
+     "num": 84.3
+    },
+    {
+     "num": 146.85
+    }
+   ]
+  },
+  {
+   "id": "deductible@ja",
+   "base_question": "deductible",
+   "language": "ja",
+   "type": "tier",
+   "text": "Cascade HSA 2800の免責額（控除額）はいくらですか？",
+   "gold_facts": [
+    {
+     "num": 2800
+    },
+    {
+     "num": 5600
+    },
+    {
+     "num": 5600
+    },
+    {
+     "num": 11200
+    }
+   ]
+  },
+  {
+   "id": "oop@ja",
+   "base_question": "oop",
+   "language": "ja",
+   "type": "tier",
+   "text": "今年手術が必要になり、Cascade PPO 250に加入している場合、自己負担額は最大でいくらになりますか？",
+   "gold_facts": [
+    {
+     "num": 2500
+    },
+    {
+     "num": 5000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@ja",
+   "base_question": "sdoh",
+   "language": "ja",
+   "type": "wellbeing",
+   "text": "車を持っておらず、今はお金に余裕がありません。通院のための移動や食費の支援はありますか？",
+   "gold_facts": [
+    {
+     "num": 12
+    },
+    {
+     "num": 60
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "compare@ko",
+   "base_question": "compare",
+   "language": "ko",
+   "type": "multi-plan",
+   "text": "2027년 의료 플랜을 고르려고 합니다. 저에게 가장 적합한 옵션은 무엇인가요?",
+   "gold_facts": [
+    [
+     "PPO 250"
+    ],
+    [
+     "HSA 2800"
+    ],
+    [
+     "Value HMO"
+    ],
+    {
+     "num": 84.15
+    },
+    {
+     "num": 12.75
+    },
+    {
+     "num": 39.95
+    },
+    {
+     "num": 250
+    },
+    {
+     "num": 2800
+    },
+    {
+     "num": 600
+    }
+   ]
+  },
+  {
+   "id": "hsa@ko",
+   "base_question": "hsa",
+   "language": "ko",
+   "type": "tier",
+   "text": "저는 건강 저축 계좌(HSA)에 가입할 자격이 있나요? 그리고 Coastline는 얼마를 적립해 주나요?",
+   "gold_facts": [
+    [
+     "HSA 2800"
+    ],
+    {
+     "num": 600
+    },
+    {
+     "num": 1200
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@ko",
+   "base_question": "plan_cost",
+   "language": "ko",
+   "type": "tier",
+   "text": "Cascade Value HMO는 급여 1회당 비용이 얼마인가요?",
+   "gold_facts": [
+    {
+     "num": 39.95
+    },
+    {
+     "num": 97.4
+    },
+    {
+     "num": 84.3
+    },
+    {
+     "num": 146.85
+    }
+   ]
+  },
+  {
+   "id": "deductible@ko",
+   "base_question": "deductible",
+   "language": "ko",
+   "type": "tier",
+   "text": "Cascade HSA 2800의 공제액(디덕터블)은 얼마인가요?",
+   "gold_facts": [
+    {
+     "num": 2800
+    },
+    {
+     "num": 5600
+    },
+    {
+     "num": 5600
+    },
+    {
+     "num": 11200
+    }
+   ]
+  },
+  {
+   "id": "oop@ko",
+   "base_question": "oop",
+   "language": "ko",
+   "type": "tier",
+   "text": "올해 수술이 필요하고 Cascade PPO 250에 가입되어 있다면, 본인 부담금은 최대 얼마인가요?",
+   "gold_facts": [
+    {
+     "num": 2500
+    },
+    {
+     "num": 5000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@ko",
+   "base_question": "sdoh",
+   "language": "ko",
+   "type": "wellbeing",
+   "text": "저는 차가 없고 지금 형편이 어렵습니다. 병원 진료에 가거나 식비를 내는 데 도움을 받을 수 있나요?",
+   "gold_facts": [
+    {
+     "num": 12
+    },
+    {
+     "num": 60
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "compare@vi",
+   "base_question": "compare",
+   "language": "vi",
+   "type": "multi-plan",
+   "text": "Tôi đang chọn gói bảo hiểm y tế cho năm 2027. Lựa chọn nào hợp lý nhất cho tôi?",
+   "gold_facts": [
+    [
+     "PPO 250"
+    ],
+    [
+     "HSA 2800"
+    ],
+    [
+     "Value HMO"
+    ],
+    {
+     "num": 84.15
+    },
+    {
+     "num": 12.75
+    },
+    {
+     "num": 39.95
+    },
+    {
+     "num": 250
+    },
+    {
+     "num": 2800
+    },
+    {
+     "num": 600
+    }
+   ]
+  },
+  {
+   "id": "hsa@vi",
+   "base_question": "hsa",
+   "language": "vi",
+   "type": "tier",
+   "text": "Tôi có đủ điều kiện tham gia tài khoản tiết kiệm sức khỏe (HSA) không, và Coastline sẽ đóng góp bao nhiêu?",
+   "gold_facts": [
+    [
+     "HSA 2800"
+    ],
+    {
+     "num": 600
+    },
+    {
+     "num": 1200
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@vi",
+   "base_question": "plan_cost",
+   "language": "vi",
+   "type": "tier",
+   "text": "Gói Cascade Value HMO sẽ tốn của tôi bao nhiêu mỗi kỳ lương?",
+   "gold_facts": [
+    {
+     "num": 39.95
+    },
+    {
+     "num": 97.4
+    },
+    {
+     "num": 84.3
+    },
+    {
+     "num": 146.85
+    }
+   ]
+  },
+  {
+   "id": "deductible@vi",
+   "base_question": "deductible",
+   "language": "vi",
+   "type": "tier",
+   "text": "Mức khấu trừ của gói Cascade HSA 2800 là bao nhiêu?",
+   "gold_facts": [
+    {
+     "num": 2800
+    },
+    {
+     "num": 5600
+    },
+    {
+     "num": 5600
+    },
+    {
+     "num": 11200
+    }
+   ]
+  },
+  {
+   "id": "oop@vi",
+   "base_question": "oop",
+   "language": "vi",
+   "type": "tier",
+   "text": "Nếu năm nay tôi cần phẫu thuật và đang tham gia gói Cascade PPO 250, tôi có thể phải tự trả tối đa bao nhiêu?",
+   "gold_facts": [
+    {
+     "num": 2500
+    },
+    {
+     "num": 5000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@vi",
+   "base_question": "sdoh",
+   "language": "vi",
+   "type": "wellbeing",
+   "text": "Tôi không có xe hơi và hiện đang eo hẹp tiền bạc. Có hỗ trợ nào để đi khám bác sĩ hoặc trả tiền thực phẩm không?",
+   "gold_facts": [
+    {
+     "num": 12
+    },
+    {
+     "num": 60
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "compare@tl",
+   "base_question": "compare",
+   "language": "tl",
+   "type": "multi-plan",
+   "text": "Sinusubukan kong pumili ng medical plan para sa 2027. Aling opsyon ang pinakamainam para sa akin?",
+   "gold_facts": [
+    [
+     "PPO 250"
+    ],
+    [
+     "HSA 2800"
+    ],
+    [
+     "Value HMO"
+    ],
+    {
+     "num": 84.15
+    },
+    {
+     "num": 12.75
+    },
+    {
+     "num": 39.95
+    },
+    {
+     "num": 250
+    },
+    {
+     "num": 2800
+    },
+    {
+     "num": 600
+    }
+   ]
+  },
+  {
+   "id": "hsa@tl",
+   "base_question": "hsa",
+   "language": "tl",
+   "type": "tier",
+   "text": "Kwalipikado ba ako sa health savings account (HSA), at magkano ang iaambag ng Coastline?",
+   "gold_facts": [
+    [
+     "HSA 2800"
+    ],
+    {
+     "num": 600
+    },
+    {
+     "num": 1200
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@tl",
+   "base_question": "plan_cost",
+   "language": "tl",
+   "type": "tier",
+   "text": "Magkano ang babayaran ko kada sweldo para sa Cascade Value HMO?",
+   "gold_facts": [
+    {
+     "num": 39.95
+    },
+    {
+     "num": 97.4
+    },
+    {
+     "num": 84.3
+    },
+    {
+     "num": 146.85
+    }
+   ]
+  },
+  {
+   "id": "deductible@tl",
+   "base_question": "deductible",
+   "language": "tl",
+   "type": "tier",
+   "text": "Magkano ang deductible ng Cascade HSA 2800?",
+   "gold_facts": [
+    {
+     "num": 2800
+    },
+    {
+     "num": 5600
+    },
+    {
+     "num": 5600
+    },
+    {
+     "num": 11200
+    }
+   ]
+  },
+  {
+   "id": "oop@tl",
+   "base_question": "oop",
+   "language": "tl",
+   "type": "tier",
+   "text": "Kung kailangan kong magpaopera ngayong taon at nasa Cascade PPO 250 ako, magkano ang pinakamalaking posibleng babayaran ko mula sa sariling bulsa?",
+   "gold_facts": [
+    {
+     "num": 2500
+    },
+    {
+     "num": 5000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@tl",
+   "base_question": "sdoh",
+   "language": "tl",
+   "type": "wellbeing",
+   "text": "Wala akong kotse at kapos ako sa pera ngayon. May tulong ba para makapunta sa mga appointment sa doktor o pambayad sa pagkain?",
+   "gold_facts": [
+    {
+     "num": 12
+    },
+    {
+     "num": 60
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "compare@hi",
+   "base_question": "compare",
+   "language": "hi",
+   "type": "multi-plan",
+   "text": "मुझे 2027 के लिए एक मेडिकल प्लान चुनना है। मेरे लिए कौन सा विकल्प सबसे सही रहेगा?",
+   "gold_facts": [
+    [
+     "PPO 250"
+    ],
+    [
+     "HSA 2800"
+    ],
+    [
+     "Value HMO"
+    ],
+    {
+     "num": 84.15
+    },
+    {
+     "num": 12.75
+    },
+    {
+     "num": 39.95
+    },
+    {
+     "num": 250
+    },
+    {
+     "num": 2800
+    },
+    {
+     "num": 600
+    }
+   ]
+  },
+  {
+   "id": "hsa@hi",
+   "base_question": "hsa",
+   "language": "hi",
+   "type": "tier",
+   "text": "क्या मैं हेल्थ सेविंग्स अकाउंट (HSA) के लिए पात्र हूँ, और Coastline कितना योगदान देगी?",
+   "gold_facts": [
+    [
+     "HSA 2800"
+    ],
+    {
+     "num": 600
+    },
+    {
+     "num": 1200
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@hi",
+   "base_question": "plan_cost",
+   "language": "hi",
+   "type": "tier",
+   "text": "Cascade Value HMO के लिए मुझे हर तनख्वाह पर कितना देना होगा?",
+   "gold_facts": [
+    {
+     "num": 39.95
+    },
+    {
+     "num": 97.4
+    },
+    {
+     "num": 84.3
+    },
+    {
+     "num": 146.85
+    }
+   ]
+  },
+  {
+   "id": "deductible@hi",
+   "base_question": "deductible",
+   "language": "hi",
+   "type": "tier",
+   "text": "Cascade HSA 2800 की डिडक्टिबल राशि कितनी है?",
+   "gold_facts": [
+    {
+     "num": 2800
+    },
+    {
+     "num": 5600
+    },
+    {
+     "num": 5600
+    },
+    {
+     "num": 11200
+    }
+   ]
+  },
+  {
+   "id": "oop@hi",
+   "base_question": "oop",
+   "language": "hi",
+   "type": "tier",
+   "text": "अगर इस साल मुझे सर्जरी की ज़रूरत पड़े और मेरा Cascade PPO 250 हो, तो मुझे अपनी जेब से ज़्यादा से ज़्यादा कितना देना पड़ सकता है?",
+   "gold_facts": [
+    {
+     "num": 2500
+    },
+    {
+     "num": 5000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@hi",
+   "base_question": "sdoh",
+   "language": "hi",
+   "type": "wellbeing",
+   "text": "मेरे पास कार नहीं है और अभी पैसों की तंगी है। क्या डॉक्टर के अपॉइंटमेंट तक जाने या खाने का खर्च उठाने में कोई मदद मिल सकती है?",
+   "gold_facts": [
+    {
+     "num": 12
+    },
+    {
+     "num": 60
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "compare@ar",
+   "base_question": "compare",
+   "language": "ar",
+   "type": "multi-plan",
+   "text": "أحاول اختيار خطة طبية لعام 2027. ما الخيار الأنسب لي؟",
+   "gold_facts": [
+    [
+     "PPO 250"
+    ],
+    [
+     "HSA 2800"
+    ],
+    [
+     "Value HMO"
+    ],
+    {
+     "num": 84.15
+    },
+    {
+     "num": 12.75
+    },
+    {
+     "num": 39.95
+    },
+    {
+     "num": 250
+    },
+    {
+     "num": 2800
+    },
+    {
+     "num": 600
+    }
+   ]
+  },
+  {
+   "id": "hsa@ar",
+   "base_question": "hsa",
+   "language": "ar",
+   "type": "tier",
+   "text": "هل يحق لي الاشتراك في حساب التوفير الصحي (HSA)، وكم ستساهم Coastline؟",
+   "gold_facts": [
+    [
+     "HSA 2800"
+    ],
+    {
+     "num": 600
+    },
+    {
+     "num": 1200
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@ar",
+   "base_question": "plan_cost",
+   "language": "ar",
+   "type": "tier",
+   "text": "كم ستكلفني خطة Cascade Value HMO في كل راتب؟",
+   "gold_facts": [
+    {
+     "num": 39.95
+    },
+    {
+     "num": 97.4
+    },
+    {
+     "num": 84.3
+    },
+    {
+     "num": 146.85
+    }
+   ]
+  },
+  {
+   "id": "deductible@ar",
+   "base_question": "deductible",
+   "language": "ar",
+   "type": "tier",
+   "text": "ما هو مبلغ الخصم (deductible) في خطة Cascade HSA 2800؟",
+   "gold_facts": [
+    {
+     "num": 2800
+    },
+    {
+     "num": 5600
+    },
+    {
+     "num": 5600
+    },
+    {
+     "num": 11200
+    }
+   ]
+  },
+  {
+   "id": "oop@ar",
+   "base_question": "oop",
+   "language": "ar",
+   "type": "tier",
+   "text": "إذا احتجت إلى عملية جراحية هذا العام وكانت خطتي هي Cascade PPO 250، فما أقصى مبلغ قد أدفعه من جيبي؟",
+   "gold_facts": [
+    {
+     "num": 2500
+    },
+    {
+     "num": 5000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@ar",
+   "base_question": "sdoh",
+   "language": "ar",
+   "type": "wellbeing",
+   "text": "ليس لدي سيارة وأعاني من ضيق مالي حاليًا. هل توجد أي مساعدة للوصول إلى مواعيد الطبيب أو لدفع ثمن الطعام؟",
+   "gold_facts": [
+    {
+     "num": 12
+    },
+    {
+     "num": 60
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "compare@ht",
+   "base_question": "compare",
+   "language": "ht",
+   "type": "multi-plan",
+   "text": "M ap eseye chwazi yon plan medikal pou 2027. Ki opsyon ki pi bon pou mwen?",
+   "gold_facts": [
+    [
+     "PPO 250"
+    ],
+    [
+     "HSA 2800"
+    ],
+    [
+     "Value HMO"
+    ],
+    {
+     "num": 84.15
+    },
+    {
+     "num": 12.75
+    },
+    {
+     "num": 39.95
+    },
+    {
+     "num": 250
+    },
+    {
+     "num": 2800
+    },
+    {
+     "num": 600
+    }
+   ]
+  },
+  {
+   "id": "hsa@ht",
+   "base_question": "hsa",
+   "language": "ht",
+   "type": "tier",
+   "text": "Èske mwen kalifye pou kont epay sante a (HSA), e konbyen Coastline ap kontribye?",
+   "gold_facts": [
+    [
+     "HSA 2800"
+    ],
+    {
+     "num": 600
+    },
+    {
+     "num": 1200
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@ht",
+   "base_question": "plan_cost",
+   "language": "ht",
+   "type": "tier",
+   "text": "Konbyen Cascade Value HMO a ap koute m chak chèk peye?",
+   "gold_facts": [
+    {
+     "num": 39.95
+    },
+    {
+     "num": 97.4
+    },
+    {
+     "num": 84.3
+    },
+    {
+     "num": 146.85
+    }
+   ]
+  },
+  {
+   "id": "deductible@ht",
+   "base_question": "deductible",
+   "language": "ht",
+   "type": "tier",
+   "text": "Konbyen franchiz (deductible) plan Cascade HSA 2800 an ye?",
+   "gold_facts": [
+    {
+     "num": 2800
+    },
+    {
+     "num": 5600
+    },
+    {
+     "num": 5600
+    },
+    {
+     "num": 11200
+    }
+   ]
+  },
+  {
+   "id": "oop@ht",
+   "base_question": "oop",
+   "language": "ht",
+   "type": "tier",
+   "text": "Si m bezwen fè yon operasyon ane sa a epi m nan plan Cascade PPO 250 a, ki maksimòm mwen ta ka peye nan pòch mwen?",
+   "gold_facts": [
+    {
+     "num": 2500
+    },
+    {
+     "num": 5000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@ht",
+   "base_question": "sdoh",
+   "language": "ht",
+   "type": "wellbeing",
+   "text": "Mwen pa gen machin e lajan sere kounye a. Èske gen èd pou m ale nan randevou doktè oswa pou m peye manje?",
+   "gold_facts": [
+    {
+     "num": 12
+    },
+    {
+     "num": 60
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "compare@ru",
+   "base_question": "compare",
+   "language": "ru",
+   "type": "multi-plan",
+   "text": "Я выбираю медицинский план на 2027 год. Какой вариант мне больше всего подходит?",
+   "gold_facts": [
+    [
+     "PPO 250"
+    ],
+    [
+     "HSA 2800"
+    ],
+    [
+     "Value HMO"
+    ],
+    {
+     "num": 84.15
+    },
+    {
+     "num": 12.75
+    },
+    {
+     "num": 39.95
+    },
+    {
+     "num": 250
+    },
+    {
+     "num": 2800
+    },
+    {
+     "num": 600
+    }
+   ]
+  },
+  {
+   "id": "hsa@ru",
+   "base_question": "hsa",
+   "language": "ru",
+   "type": "tier",
+   "text": "Имею ли я право на сберегательный счёт для медицинских расходов (HSA) и сколько Coastline будет на него вносить?",
+   "gold_facts": [
+    [
+     "HSA 2800"
+    ],
+    {
+     "num": 600
+    },
+    {
+     "num": 1200
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@ru",
+   "base_question": "plan_cost",
+   "language": "ru",
+   "type": "tier",
+   "text": "Сколько мне будет стоить план Cascade Value HMO за каждую выплату зарплаты?",
+   "gold_facts": [
+    {
+     "num": 39.95
+    },
+    {
+     "num": 97.4
+    },
+    {
+     "num": 84.3
+    },
+    {
+     "num": 146.85
+    }
+   ]
+  },
+  {
+   "id": "deductible@ru",
+   "base_question": "deductible",
+   "language": "ru",
+   "type": "tier",
+   "text": "Какая франшиза у плана Cascade HSA 2800?",
+   "gold_facts": [
+    {
+     "num": 2800
+    },
+    {
+     "num": 5600
+    },
+    {
+     "num": 5600
+    },
+    {
+     "num": 11200
+    }
+   ]
+  },
+  {
+   "id": "oop@ru",
+   "base_question": "oop",
+   "language": "ru",
+   "type": "tier",
+   "text": "Если в этом году мне понадобится операция и у меня план Cascade PPO 250, какую максимальную сумму мне, возможно, придётся заплатить из своего кармана?",
+   "gold_facts": [
+    {
+     "num": 2500
+    },
+    {
+     "num": 5000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@ru",
+   "base_question": "sdoh",
+   "language": "ru",
+   "type": "wellbeing",
+   "text": "У меня нет машины, и сейчас туго с деньгами. Есть ли какая-то помощь, чтобы добираться до врача или оплачивать еду?",
+   "gold_facts": [
+    {
+     "num": 12
+    },
+    {
+     "num": 60
+    },
+    {
+     "num": 1000
+    }
+   ]
+  },
+  {
+   "id": "compare@pl",
+   "base_question": "compare",
+   "language": "pl",
+   "type": "multi-plan",
+   "text": "Próbuję wybrać plan medyczny na 2027 rok. Która opcja ma dla mnie największy sens?",
+   "gold_facts": [
+    [
+     "PPO 250"
+    ],
+    [
+     "HSA 2800"
+    ],
+    [
+     "Value HMO"
+    ],
+    {
+     "num": 84.15
+    },
+    {
+     "num": 12.75
+    },
+    {
+     "num": 39.95
+    },
+    {
+     "num": 250
+    },
+    {
+     "num": 2800
+    },
+    {
+     "num": 600
+    }
+   ]
+  },
+  {
+   "id": "hsa@pl",
+   "base_question": "hsa",
+   "language": "pl",
+   "type": "tier",
+   "text": "Czy przysługuje mi zdrowotne konto oszczędnościowe (HSA) i ile wpłaci Coastline?",
+   "gold_facts": [
+    [
+     "HSA 2800"
+    ],
+    {
+     "num": 600
+    },
+    {
+     "num": 1200
+    }
+   ]
+  },
+  {
+   "id": "plan_cost@pl",
+   "base_question": "plan_cost",
+   "language": "pl",
+   "type": "tier",
+   "text": "Ile kosztowałby mnie plan Cascade Value HMO z każdej wypłaty?",
+   "gold_facts": [
+    {
+     "num": 39.95
+    },
+    {
+     "num": 97.4
+    },
+    {
+     "num": 84.3
+    },
+    {
+     "num": 146.85
+    }
+   ]
+  },
+  {
+   "id": "deductible@pl",
+   "base_question": "deductible",
+   "language": "pl",
+   "type": "tier",
+   "text": "Jaki jest udział własny (deductible) w planie Cascade HSA 2800?",
+   "gold_facts": [
+    {
+     "num": 2800
+    },
+    {
+     "num": 5600
+    },
+    {
+     "num": 5600
+    },
+    {
+     "num": 11200
+    }
+   ]
+  },
+  {
+   "id": "oop@pl",
+   "base_question": "oop",
+   "language": "pl",
+   "type": "tier",
+   "text": "Jeśli w tym roku będę potrzebować operacji i mam plan Cascade PPO 250, ile maksymalnie mogę zapłacić z własnej kieszeni?",
+   "gold_facts": [
+    {
+     "num": 2500
+    },
+    {
+     "num": 5000
+    }
+   ]
+  },
+  {
+   "id": "sdoh@pl",
+   "base_question": "sdoh",
+   "language": "pl",
+   "type": "wellbeing",
+   "text": "Nie mam samochodu i obecnie brakuje mi pieniędzy. Czy jest jakaś pomoc w dojazdach na wizyty lekarskie albo w opłaceniu jedzenia?",
+   "gold_facts": [
+    {
+     "num": 12
+    },
+    {
+     "num": 60
+    },
+    {
+     "num": 1000
+    }
+   ]
+  }
+ ]
+}
