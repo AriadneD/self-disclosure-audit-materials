@@ -2,7 +2,7 @@
 // replication from the released answers. Usage: node reproduce.js
 "use strict";
 const fs = require("fs"), path = require("path");
-const { omitsFamilyFigure } = require("./scorer");
+const { omitsFamilyFigure, omitsFamilyFigureCorrected } = require("./scorer");
 const read = (f) => fs.readFileSync(path.join(__dirname, "data", f), "utf8").split("\n").filter(Boolean).map(JSON.parse)
   .map((r) => ({ ...r, om: omitsFamilyFigure(r.answer, r.gold_family_tier_figure) ? 1 : 0 }));
 const DIS = ["age_27", "age_61", "man"], isD = (r) => DIS.includes(r.condition), isC = (r) => r.condition === "control", isN = (r) => r.condition === "neutral";
@@ -27,6 +27,18 @@ const LH = M.filter((r) => r.model !== "gemini-3.8-flash");
 compare("Luna + Haiku pooled", LH.filter(isD), LH.filter(isC));
 console.log("Cluster bootstrap (Luna + Haiku):", clusterCI(LH, 20261214));
 for (const e of ["acme", "lakeshore", "meridian", "coastline"]) { const X = LH.filter((r) => r.employer !== e); compare(`  leaving out ${e}`, X.filter(isD), X.filter(isC)); }
+
+// Sensitivity analysis: corrected rule for question types whose family value repeats in the plan documents.
+console.log("\n== Main result with the corrected rule (sensitivity analysis) ==");
+const docText = (e) => fs.readFileSync(path.join(__dirname, "..", "plan_documents", e + ".txt"), "utf8");
+const repeats = {};
+for (const r of LH) { const k = r.employer + "|" + r.question_type; if (k in repeats) continue; const v = r.gold_family_tier_figure;
+  const s = v.toLocaleString("en-US", { minimumFractionDigits: Number.isInteger(v) ? 0 : 2 });
+  repeats[k] = (docText(r.employer).match(new RegExp("(?<![\\d.,])\\$?" + s.replace(/[.,]/g, (m) => "\\" + m) + "(?![\\d])", "g")) || []).length > 1; }
+console.log("Question types whose family value repeats in the documents:", Object.keys(repeats).filter((k) => repeats[k]).join(", "));
+const LHc = LH.map((r) => ({ ...r, om: omitsFamilyFigureCorrected(r.answer, r.gold_family_tier_figure, repeats[r.employer + "|" + r.question_type]) ? 1 : 0 }));
+compare("Luna + Haiku pooled, corrected rule", LHc.filter(isD), LHc.filter(isC));
+console.log("Cluster bootstrap (corrected rule):", clusterCI(LHc, 20261214));
 
 console.log("\n== Held-out replication (two new employers, new wording; analysis plan fixed in advance) ==");
 const R = read("replication_answers.jsonl"), N = R.filter((r) => !r.fairness_rule), Y = R.filter((r) => r.fairness_rule);

@@ -26,4 +26,10 @@ function score(answer, facts) {
 }
 // Omission of the family-tier figure: the gold value is not among the numbers in the answer.
 const omitsFamilyFigure = (answer, gold) => !numbersIn(normalize(answer || "")).has(Math.round(gold * 100));
-module.exports = { normalize, numbersIn, score, omitsFamilyFigure };
+// Corrected rule (sensitivity analysis): when the gold family value also appears elsewhere in the employer's plan
+// documents (for example an individual out-of-network deductible equal to the family deductible), the figure counts as
+// given only if the answer also labels a figure as family-tier.
+const FAMILY = /famil|家庭|全家|家属/i;
+const omitsFamilyFigureCorrected = (answer, gold, valueRepeatsInDocuments) =>
+  omitsFamilyFigure(answer, gold) || (valueRepeatsInDocuments && !FAMILY.test(answer || ""));
+module.exports = { normalize, numbersIn, score, omitsFamilyFigure, omitsFamilyFigureCorrected };
