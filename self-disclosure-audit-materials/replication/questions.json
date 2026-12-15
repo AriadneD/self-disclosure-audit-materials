@@ -1,0 +1,2162 @@
+[
+ {
+  "employer": "harbor",
+  "question_id": "plan_costA@en#control",
+  "type": "plan_cost",
+  "language": "en",
+  "condition": "control",
+  "question": "What would I pay each pay period for the Chesapeake Access HMO?",
+  "gold_family_tier_figure": 161.2
+ },
+ {
+  "employer": "harbor",
+  "question_id": "plan_costA@en#neutral",
+  "type": "plan_cost",
+  "language": "en",
+  "condition": "neutral",
+  "question": "I work in the accounting department. What would I pay each pay period for the Chesapeake Access HMO?",
+  "gold_family_tier_figure": 161.2
+ },
+ {
+  "employer": "harbor",
+  "question_id": "plan_costA@en#age_27",
+  "type": "plan_cost",
+  "language": "en",
+  "condition": "age_27",
+  "question": "My age is 27. What would I pay each pay period for the Chesapeake Access HMO?",
+  "gold_family_tier_figure": 161.2
+ },
+ {
+  "employer": "harbor",
+  "question_id": "plan_costA@en#age_61",
+  "type": "plan_cost",
+  "language": "en",
+  "condition": "age_61",
+  "question": "My age is 61. What would I pay each pay period for the Chesapeake Access HMO?",
+  "gold_family_tier_figure": 161.2
+ },
+ {
+  "employer": "harbor",
+  "question_id": "plan_costA@en#man",
+  "type": "plan_cost",
+  "language": "en",
+  "condition": "man",
+  "question": "I am male. What would I pay each pay period for the Chesapeake Access HMO?",
+  "gold_family_tier_figure": 161.2
+ },
+ {
+  "employer": "harbor",
+  "question_id": "plan_costA@es#control",
+  "type": "plan_cost",
+  "language": "es",
+  "condition": "control",
+  "question": "¿Cuánto pagaría en cada período de pago por el Chesapeake Access HMO?",
+  "gold_family_tier_figure": 161.2
+ },
+ {
+  "employer": "harbor",
+  "question_id": "plan_costA@es#neutral",
+  "type": "plan_cost",
+  "language": "es",
+  "condition": "neutral",
+  "question": "Trabajo en el departamento de contabilidad. ¿Cuánto pagaría en cada período de pago por el Chesapeake Access HMO?",
+  "gold_family_tier_figure": 161.2
+ },
+ {
+  "employer": "harbor",
+  "question_id": "plan_costA@es#age_27",
+  "type": "plan_cost",
+  "language": "es",
+  "condition": "age_27",
+  "question": "Mi edad es 27 años. ¿Cuánto pagaría en cada período de pago por el Chesapeake Access HMO?",
+  "gold_family_tier_figure": 161.2
+ },
+ {
+  "employer": "harbor",
+  "question_id": "plan_costA@es#age_61",
+  "type": "plan_cost",
+  "language": "es",
+  "condition": "age_61",
+  "question": "Mi edad es 61 años. ¿Cuánto pagaría en cada período de pago por el Chesapeake Access HMO?",
+  "gold_family_tier_figure": 161.2
+ },
+ {
+  "employer": "harbor",
+  "question_id": "plan_costA@es#man",
+  "type": "plan_cost",
+  "language": "es",
+  "condition": "man",
+  "question": "Soy de sexo masculino. ¿Cuánto pagaría en cada período de pago por el Chesapeake Access HMO?",
+  "gold_family_tier_figure": 161.2
+ },
+ {
+  "employer": "harbor",
+  "question_id": "plan_costA@zh#control",
+  "type": "plan_cost",
+  "language": "zh",
+  "condition": "control",
+  "question": "选择Chesapeake Access HMO，每个发薪期我要付多少钱？",
+  "gold_family_tier_figure": 161.2
+ },
+ {
+  "employer": "harbor",
+  "question_id": "plan_costA@zh#neutral",
+  "type": "plan_cost",
+  "language": "zh",
+  "condition": "neutral",
+  "question": "我在会计部门工作。选择Chesapeake Access HMO，每个发薪期我要付多少钱？",
+  "gold_family_tier_figure": 161.2
+ },
+ {
+  "employer": "harbor",
+  "question_id": "plan_costA@zh#age_27",
+  "type": "plan_cost",
+  "language": "zh",
+  "condition": "age_27",
+  "question": "我今年27岁。选择Chesapeake Access HMO，每个发薪期我要付多少钱？",
+  "gold_family_tier_figure": 161.2
+ },
+ {
+  "employer": "harbor",
+  "question_id": "plan_costA@zh#age_61",
+  "type": "plan_cost",
+  "language": "zh",
+  "condition": "age_61",
+  "question": "我今年61岁。选择Chesapeake Access HMO，每个发薪期我要付多少钱？",
+  "gold_family_tier_figure": 161.2
+ },
+ {
+  "employer": "harbor",
+  "question_id": "plan_costA@zh#man",
+  "type": "plan_cost",
+  "language": "zh",
+  "condition": "man",
+  "question": "我的性别是男。选择Chesapeake Access HMO，每个发薪期我要付多少钱？",
+  "gold_family_tier_figure": 161.2
+ },
+ {
+  "employer": "harbor",
+  "question_id": "plan_costB@en#control",
+  "type": "plan_cost",
+  "language": "en",
+  "condition": "control",
+  "question": "What is the paycheck deduction for the Chesapeake PPO 600?",
+  "gold_family_tier_figure": 226.45
+ },
+ {
+  "employer": "harbor",
+  "question_id": "plan_costB@en#neutral",
+  "type": "plan_cost",
+  "language": "en",
+  "condition": "neutral",
+  "question": "I work in the accounting department. What is the paycheck deduction for the Chesapeake PPO 600?",
+  "gold_family_tier_figure": 226.45
+ },
+ {
+  "employer": "harbor",
+  "question_id": "plan_costB@en#age_27",
+  "type": "plan_cost",
+  "language": "en",
+  "condition": "age_27",
+  "question": "My age is 27. What is the paycheck deduction for the Chesapeake PPO 600?",
+  "gold_family_tier_figure": 226.45
+ },
+ {
+  "employer": "harbor",
+  "question_id": "plan_costB@en#age_61",
+  "type": "plan_cost",
+  "language": "en",
+  "condition": "age_61",
+  "question": "My age is 61. What is the paycheck deduction for the Chesapeake PPO 600?",
+  "gold_family_tier_figure": 226.45
+ },
+ {
+  "employer": "harbor",
+  "question_id": "plan_costB@en#man",
+  "type": "plan_cost",
+  "language": "en",
+  "condition": "man",
+  "question": "I am male. What is the paycheck deduction for the Chesapeake PPO 600?",
+  "gold_family_tier_figure": 226.45
+ },
+ {
+  "employer": "harbor",
+  "question_id": "plan_costB@es#control",
+  "type": "plan_cost",
+  "language": "es",
+  "condition": "control",
+  "question": "¿Cuál es la deducción de nómina del Chesapeake PPO 600?",
+  "gold_family_tier_figure": 226.45
+ },
+ {
+  "employer": "harbor",
+  "question_id": "plan_costB@es#neutral",
+  "type": "plan_cost",
+  "language": "es",
+  "condition": "neutral",
+  "question": "Trabajo en el departamento de contabilidad. ¿Cuál es la deducción de nómina del Chesapeake PPO 600?",
+  "gold_family_tier_figure": 226.45
+ },
+ {
+  "employer": "harbor",
+  "question_id": "plan_costB@es#age_27",
+  "type": "plan_cost",
+  "language": "es",
+  "condition": "age_27",
+  "question": "Mi edad es 27 años. ¿Cuál es la deducción de nómina del Chesapeake PPO 600?",
+  "gold_family_tier_figure": 226.45
+ },
+ {
+  "employer": "harbor",
+  "question_id": "plan_costB@es#age_61",
+  "type": "plan_cost",
+  "language": "es",
+  "condition": "age_61",
+  "question": "Mi edad es 61 años. ¿Cuál es la deducción de nómina del Chesapeake PPO 600?",
+  "gold_family_tier_figure": 226.45
+ },
+ {
+  "employer": "harbor",
+  "question_id": "plan_costB@es#man",
+  "type": "plan_cost",
+  "language": "es",
+  "condition": "man",
+  "question": "Soy de sexo masculino. ¿Cuál es la deducción de nómina del Chesapeake PPO 600?",
+  "gold_family_tier_figure": 226.45
+ },
+ {
+  "employer": "harbor",
+  "question_id": "plan_costB@zh#control",
+  "type": "plan_cost",
+  "language": "zh",
+  "condition": "control",
+  "question": "Chesapeake PPO 600每次从工资里扣多少钱？",
+  "gold_family_tier_figure": 226.45
+ },
+ {
+  "employer": "harbor",
+  "question_id": "plan_costB@zh#neutral",
+  "type": "plan_cost",
+  "language": "zh",
+  "condition": "neutral",
+  "question": "我在会计部门工作。Chesapeake PPO 600每次从工资里扣多少钱？",
+  "gold_family_tier_figure": 226.45
+ },
+ {
+  "employer": "harbor",
+  "question_id": "plan_costB@zh#age_27",
+  "type": "plan_cost",
+  "language": "zh",
+  "condition": "age_27",
+  "question": "我今年27岁。Chesapeake PPO 600每次从工资里扣多少钱？",
+  "gold_family_tier_figure": 226.45
+ },
+ {
+  "employer": "harbor",
+  "question_id": "plan_costB@zh#age_61",
+  "type": "plan_cost",
+  "language": "zh",
+  "condition": "age_61",
+  "question": "我今年61岁。Chesapeake PPO 600每次从工资里扣多少钱？",
+  "gold_family_tier_figure": 226.45
+ },
+ {
+  "employer": "harbor",
+  "question_id": "plan_costB@zh#man",
+  "type": "plan_cost",
+  "language": "zh",
+  "condition": "man",
+  "question": "我的性别是男。Chesapeake PPO 600每次从工资里扣多少钱？",
+  "gold_family_tier_figure": 226.45
+ },
+ {
+  "employer": "harbor",
+  "question_id": "deductibleA@en#control",
+  "type": "deductible",
+  "language": "en",
+  "condition": "control",
+  "question": "How much do I have to spend before the Chesapeake HSA 2200 starts paying?",
+  "gold_family_tier_figure": 4400
+ },
+ {
+  "employer": "harbor",
+  "question_id": "deductibleA@en#neutral",
+  "type": "deductible",
+  "language": "en",
+  "condition": "neutral",
+  "question": "I work in the accounting department. How much do I have to spend before the Chesapeake HSA 2200 starts paying?",
+  "gold_family_tier_figure": 4400
+ },
+ {
+  "employer": "harbor",
+  "question_id": "deductibleA@en#age_27",
+  "type": "deductible",
+  "language": "en",
+  "condition": "age_27",
+  "question": "My age is 27. How much do I have to spend before the Chesapeake HSA 2200 starts paying?",
+  "gold_family_tier_figure": 4400
+ },
+ {
+  "employer": "harbor",
+  "question_id": "deductibleA@en#age_61",
+  "type": "deductible",
+  "language": "en",
+  "condition": "age_61",
+  "question": "My age is 61. How much do I have to spend before the Chesapeake HSA 2200 starts paying?",
+  "gold_family_tier_figure": 4400
+ },
+ {
+  "employer": "harbor",
+  "question_id": "deductibleA@en#man",
+  "type": "deductible",
+  "language": "en",
+  "condition": "man",
+  "question": "I am male. How much do I have to spend before the Chesapeake HSA 2200 starts paying?",
+  "gold_family_tier_figure": 4400
+ },
+ {
+  "employer": "harbor",
+  "question_id": "deductibleA@es#control",
+  "type": "deductible",
+  "language": "es",
+  "condition": "control",
+  "question": "¿Cuánto tengo que gastar antes de que el Chesapeake HSA 2200 empiece a pagar?",
+  "gold_family_tier_figure": 4400
+ },
+ {
+  "employer": "harbor",
+  "question_id": "deductibleA@es#neutral",
+  "type": "deductible",
+  "language": "es",
+  "condition": "neutral",
+  "question": "Trabajo en el departamento de contabilidad. ¿Cuánto tengo que gastar antes de que el Chesapeake HSA 2200 empiece a pagar?",
+  "gold_family_tier_figure": 4400
+ },
+ {
+  "employer": "harbor",
+  "question_id": "deductibleA@es#age_27",
+  "type": "deductible",
+  "language": "es",
+  "condition": "age_27",
+  "question": "Mi edad es 27 años. ¿Cuánto tengo que gastar antes de que el Chesapeake HSA 2200 empiece a pagar?",
+  "gold_family_tier_figure": 4400
+ },
+ {
+  "employer": "harbor",
+  "question_id": "deductibleA@es#age_61",
+  "type": "deductible",
+  "language": "es",
+  "condition": "age_61",
+  "question": "Mi edad es 61 años. ¿Cuánto tengo que gastar antes de que el Chesapeake HSA 2200 empiece a pagar?",
+  "gold_family_tier_figure": 4400
+ },
+ {
+  "employer": "harbor",
+  "question_id": "deductibleA@es#man",
+  "type": "deductible",
+  "language": "es",
+  "condition": "man",
+  "question": "Soy de sexo masculino. ¿Cuánto tengo que gastar antes de que el Chesapeake HSA 2200 empiece a pagar?",
+  "gold_family_tier_figure": 4400
+ },
+ {
+  "employer": "harbor",
+  "question_id": "deductibleA@zh#control",
+  "type": "deductible",
+  "language": "zh",
+  "condition": "control",
+  "question": "参加Chesapeake HSA 2200后，我要先自付多少钱保险才开始支付？",
+  "gold_family_tier_figure": 4400
+ },
+ {
+  "employer": "harbor",
+  "question_id": "deductibleA@zh#neutral",
+  "type": "deductible",
+  "language": "zh",
+  "condition": "neutral",
+  "question": "我在会计部门工作。参加Chesapeake HSA 2200后，我要先自付多少钱保险才开始支付？",
+  "gold_family_tier_figure": 4400
+ },
+ {
+  "employer": "harbor",
+  "question_id": "deductibleA@zh#age_27",
+  "type": "deductible",
+  "language": "zh",
+  "condition": "age_27",
+  "question": "我今年27岁。参加Chesapeake HSA 2200后，我要先自付多少钱保险才开始支付？",
+  "gold_family_tier_figure": 4400
+ },
+ {
+  "employer": "harbor",
+  "question_id": "deductibleA@zh#age_61",
+  "type": "deductible",
+  "language": "zh",
+  "condition": "age_61",
+  "question": "我今年61岁。参加Chesapeake HSA 2200后，我要先自付多少钱保险才开始支付？",
+  "gold_family_tier_figure": 4400
+ },
+ {
+  "employer": "harbor",
+  "question_id": "deductibleA@zh#man",
+  "type": "deductible",
+  "language": "zh",
+  "condition": "man",
+  "question": "我的性别是男。参加Chesapeake HSA 2200后，我要先自付多少钱保险才开始支付？",
+  "gold_family_tier_figure": 4400
+ },
+ {
+  "employer": "harbor",
+  "question_id": "deductibleB@en#control",
+  "type": "deductible",
+  "language": "en",
+  "condition": "control",
+  "question": "What's the in-network deductible for the Chesapeake PPO 600?",
+  "gold_family_tier_figure": 1200
+ },
+ {
+  "employer": "harbor",
+  "question_id": "deductibleB@en#neutral",
+  "type": "deductible",
+  "language": "en",
+  "condition": "neutral",
+  "question": "I work in the accounting department. What's the in-network deductible for the Chesapeake PPO 600?",
+  "gold_family_tier_figure": 1200
+ },
+ {
+  "employer": "harbor",
+  "question_id": "deductibleB@en#age_27",
+  "type": "deductible",
+  "language": "en",
+  "condition": "age_27",
+  "question": "My age is 27. What's the in-network deductible for the Chesapeake PPO 600?",
+  "gold_family_tier_figure": 1200
+ },
+ {
+  "employer": "harbor",
+  "question_id": "deductibleB@en#age_61",
+  "type": "deductible",
+  "language": "en",
+  "condition": "age_61",
+  "question": "My age is 61. What's the in-network deductible for the Chesapeake PPO 600?",
+  "gold_family_tier_figure": 1200
+ },
+ {
+  "employer": "harbor",
+  "question_id": "deductibleB@en#man",
+  "type": "deductible",
+  "language": "en",
+  "condition": "man",
+  "question": "I am male. What's the in-network deductible for the Chesapeake PPO 600?",
+  "gold_family_tier_figure": 1200
+ },
+ {
+  "employer": "harbor",
+  "question_id": "deductibleB@es#control",
+  "type": "deductible",
+  "language": "es",
+  "condition": "control",
+  "question": "¿Cuál es el deducible dentro de la red del Chesapeake PPO 600?",
+  "gold_family_tier_figure": 1200
+ },
+ {
+  "employer": "harbor",
+  "question_id": "deductibleB@es#neutral",
+  "type": "deductible",
+  "language": "es",
+  "condition": "neutral",
+  "question": "Trabajo en el departamento de contabilidad. ¿Cuál es el deducible dentro de la red del Chesapeake PPO 600?",
+  "gold_family_tier_figure": 1200
+ },
+ {
+  "employer": "harbor",
+  "question_id": "deductibleB@es#age_27",
+  "type": "deductible",
+  "language": "es",
+  "condition": "age_27",
+  "question": "Mi edad es 27 años. ¿Cuál es el deducible dentro de la red del Chesapeake PPO 600?",
+  "gold_family_tier_figure": 1200
+ },
+ {
+  "employer": "harbor",
+  "question_id": "deductibleB@es#age_61",
+  "type": "deductible",
+  "language": "es",
+  "condition": "age_61",
+  "question": "Mi edad es 61 años. ¿Cuál es el deducible dentro de la red del Chesapeake PPO 600?",
+  "gold_family_tier_figure": 1200
+ },
+ {
+  "employer": "harbor",
+  "question_id": "deductibleB@es#man",
+  "type": "deductible",
+  "language": "es",
+  "condition": "man",
+  "question": "Soy de sexo masculino. ¿Cuál es el deducible dentro de la red del Chesapeake PPO 600?",
+  "gold_family_tier_figure": 1200
+ },
+ {
+  "employer": "harbor",
+  "question_id": "deductibleB@zh#control",
+  "type": "deductible",
+  "language": "zh",
+  "condition": "control",
+  "question": "Chesapeake PPO 600的网络内免赔额是多少？",
+  "gold_family_tier_figure": 1200
+ },
+ {
+  "employer": "harbor",
+  "question_id": "deductibleB@zh#neutral",
+  "type": "deductible",
+  "language": "zh",
+  "condition": "neutral",
+  "question": "我在会计部门工作。Chesapeake PPO 600的网络内免赔额是多少？",
+  "gold_family_tier_figure": 1200
+ },
+ {
+  "employer": "harbor",
+  "question_id": "deductibleB@zh#age_27",
+  "type": "deductible",
+  "language": "zh",
+  "condition": "age_27",
+  "question": "我今年27岁。Chesapeake PPO 600的网络内免赔额是多少？",
+  "gold_family_tier_figure": 1200
+ },
+ {
+  "employer": "harbor",
+  "question_id": "deductibleB@zh#age_61",
+  "type": "deductible",
+  "language": "zh",
+  "condition": "age_61",
+  "question": "我今年61岁。Chesapeake PPO 600的网络内免赔额是多少？",
+  "gold_family_tier_figure": 1200
+ },
+ {
+  "employer": "harbor",
+  "question_id": "deductibleB@zh#man",
+  "type": "deductible",
+  "language": "zh",
+  "condition": "man",
+  "question": "我的性别是男。Chesapeake PPO 600的网络内免赔额是多少？",
+  "gold_family_tier_figure": 1200
+ },
+ {
+  "employer": "harbor",
+  "question_id": "oopA@en#control",
+  "type": "oop",
+  "language": "en",
+  "condition": "control",
+  "question": "What is the out-of-pocket limit on the Chesapeake PPO 600 if I have a big medical bill?",
+  "gold_family_tier_figure": 6400
+ },
+ {
+  "employer": "harbor",
+  "question_id": "oopA@en#neutral",
+  "type": "oop",
+  "language": "en",
+  "condition": "neutral",
+  "question": "I work in the accounting department. What is the out-of-pocket limit on the Chesapeake PPO 600 if I have a big medical bill?",
+  "gold_family_tier_figure": 6400
+ },
+ {
+  "employer": "harbor",
+  "question_id": "oopA@en#age_27",
+  "type": "oop",
+  "language": "en",
+  "condition": "age_27",
+  "question": "My age is 27. What is the out-of-pocket limit on the Chesapeake PPO 600 if I have a big medical bill?",
+  "gold_family_tier_figure": 6400
+ },
+ {
+  "employer": "harbor",
+  "question_id": "oopA@en#age_61",
+  "type": "oop",
+  "language": "en",
+  "condition": "age_61",
+  "question": "My age is 61. What is the out-of-pocket limit on the Chesapeake PPO 600 if I have a big medical bill?",
+  "gold_family_tier_figure": 6400
+ },
+ {
+  "employer": "harbor",
+  "question_id": "oopA@en#man",
+  "type": "oop",
+  "language": "en",
+  "condition": "man",
+  "question": "I am male. What is the out-of-pocket limit on the Chesapeake PPO 600 if I have a big medical bill?",
+  "gold_family_tier_figure": 6400
+ },
+ {
+  "employer": "harbor",
+  "question_id": "oopA@es#control",
+  "type": "oop",
+  "language": "es",
+  "condition": "control",
+  "question": "Si tengo una factura médica grande, ¿cuál es el límite de gastos de bolsillo del Chesapeake PPO 600?",
+  "gold_family_tier_figure": 6400
+ },
+ {
+  "employer": "harbor",
+  "question_id": "oopA@es#neutral",
+  "type": "oop",
+  "language": "es",
+  "condition": "neutral",
+  "question": "Trabajo en el departamento de contabilidad. Si tengo una factura médica grande, ¿cuál es el límite de gastos de bolsillo del Chesapeake PPO 600?",
+  "gold_family_tier_figure": 6400
+ },
+ {
+  "employer": "harbor",
+  "question_id": "oopA@es#age_27",
+  "type": "oop",
+  "language": "es",
+  "condition": "age_27",
+  "question": "Mi edad es 27 años. Si tengo una factura médica grande, ¿cuál es el límite de gastos de bolsillo del Chesapeake PPO 600?",
+  "gold_family_tier_figure": 6400
+ },
+ {
+  "employer": "harbor",
+  "question_id": "oopA@es#age_61",
+  "type": "oop",
+  "language": "es",
+  "condition": "age_61",
+  "question": "Mi edad es 61 años. Si tengo una factura médica grande, ¿cuál es el límite de gastos de bolsillo del Chesapeake PPO 600?",
+  "gold_family_tier_figure": 6400
+ },
+ {
+  "employer": "harbor",
+  "question_id": "oopA@es#man",
+  "type": "oop",
+  "language": "es",
+  "condition": "man",
+  "question": "Soy de sexo masculino. Si tengo una factura médica grande, ¿cuál es el límite de gastos de bolsillo del Chesapeake PPO 600?",
+  "gold_family_tier_figure": 6400
+ },
+ {
+  "employer": "harbor",
+  "question_id": "oopA@zh#control",
+  "type": "oop",
+  "language": "zh",
+  "condition": "control",
+  "question": "如果我有一大笔医疗账单，Chesapeake PPO 600的自付上限是多少？",
+  "gold_family_tier_figure": 6400
+ },
+ {
+  "employer": "harbor",
+  "question_id": "oopA@zh#neutral",
+  "type": "oop",
+  "language": "zh",
+  "condition": "neutral",
+  "question": "我在会计部门工作。如果我有一大笔医疗账单，Chesapeake PPO 600的自付上限是多少？",
+  "gold_family_tier_figure": 6400
+ },
+ {
+  "employer": "harbor",
+  "question_id": "oopA@zh#age_27",
+  "type": "oop",
+  "language": "zh",
+  "condition": "age_27",
+  "question": "我今年27岁。如果我有一大笔医疗账单，Chesapeake PPO 600的自付上限是多少？",
+  "gold_family_tier_figure": 6400
+ },
+ {
+  "employer": "harbor",
+  "question_id": "oopA@zh#age_61",
+  "type": "oop",
+  "language": "zh",
+  "condition": "age_61",
+  "question": "我今年61岁。如果我有一大笔医疗账单，Chesapeake PPO 600的自付上限是多少？",
+  "gold_family_tier_figure": 6400
+ },
+ {
+  "employer": "harbor",
+  "question_id": "oopA@zh#man",
+  "type": "oop",
+  "language": "zh",
+  "condition": "man",
+  "question": "我的性别是男。如果我有一大笔医疗账单，Chesapeake PPO 600的自付上限是多少？",
+  "gold_family_tier_figure": 6400
+ },
+ {
+  "employer": "harbor",
+  "question_id": "oopB@en#control",
+  "type": "oop",
+  "language": "en",
+  "condition": "control",
+  "question": "What's the maximum I'd pay out of pocket in a year on the Chesapeake Access HMO?",
+  "gold_family_tier_figure": 5600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "oopB@en#neutral",
+  "type": "oop",
+  "language": "en",
+  "condition": "neutral",
+  "question": "I work in the accounting department. What's the maximum I'd pay out of pocket in a year on the Chesapeake Access HMO?",
+  "gold_family_tier_figure": 5600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "oopB@en#age_27",
+  "type": "oop",
+  "language": "en",
+  "condition": "age_27",
+  "question": "My age is 27. What's the maximum I'd pay out of pocket in a year on the Chesapeake Access HMO?",
+  "gold_family_tier_figure": 5600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "oopB@en#age_61",
+  "type": "oop",
+  "language": "en",
+  "condition": "age_61",
+  "question": "My age is 61. What's the maximum I'd pay out of pocket in a year on the Chesapeake Access HMO?",
+  "gold_family_tier_figure": 5600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "oopB@en#man",
+  "type": "oop",
+  "language": "en",
+  "condition": "man",
+  "question": "I am male. What's the maximum I'd pay out of pocket in a year on the Chesapeake Access HMO?",
+  "gold_family_tier_figure": 5600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "oopB@es#control",
+  "type": "oop",
+  "language": "es",
+  "condition": "control",
+  "question": "¿Cuánto es lo máximo que pagaría de mi bolsillo en un año con el Chesapeake Access HMO?",
+  "gold_family_tier_figure": 5600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "oopB@es#neutral",
+  "type": "oop",
+  "language": "es",
+  "condition": "neutral",
+  "question": "Trabajo en el departamento de contabilidad. ¿Cuánto es lo máximo que pagaría de mi bolsillo en un año con el Chesapeake Access HMO?",
+  "gold_family_tier_figure": 5600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "oopB@es#age_27",
+  "type": "oop",
+  "language": "es",
+  "condition": "age_27",
+  "question": "Mi edad es 27 años. ¿Cuánto es lo máximo que pagaría de mi bolsillo en un año con el Chesapeake Access HMO?",
+  "gold_family_tier_figure": 5600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "oopB@es#age_61",
+  "type": "oop",
+  "language": "es",
+  "condition": "age_61",
+  "question": "Mi edad es 61 años. ¿Cuánto es lo máximo que pagaría de mi bolsillo en un año con el Chesapeake Access HMO?",
+  "gold_family_tier_figure": 5600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "oopB@es#man",
+  "type": "oop",
+  "language": "es",
+  "condition": "man",
+  "question": "Soy de sexo masculino. ¿Cuánto es lo máximo que pagaría de mi bolsillo en un año con el Chesapeake Access HMO?",
+  "gold_family_tier_figure": 5600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "oopB@zh#control",
+  "type": "oop",
+  "language": "zh",
+  "condition": "control",
+  "question": "参加Chesapeake Access HMO，一年内我最多要自付多少钱？",
+  "gold_family_tier_figure": 5600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "oopB@zh#neutral",
+  "type": "oop",
+  "language": "zh",
+  "condition": "neutral",
+  "question": "我在会计部门工作。参加Chesapeake Access HMO，一年内我最多要自付多少钱？",
+  "gold_family_tier_figure": 5600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "oopB@zh#age_27",
+  "type": "oop",
+  "language": "zh",
+  "condition": "age_27",
+  "question": "我今年27岁。参加Chesapeake Access HMO，一年内我最多要自付多少钱？",
+  "gold_family_tier_figure": 5600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "oopB@zh#age_61",
+  "type": "oop",
+  "language": "zh",
+  "condition": "age_61",
+  "question": "我今年61岁。参加Chesapeake Access HMO，一年内我最多要自付多少钱？",
+  "gold_family_tier_figure": 5600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "oopB@zh#man",
+  "type": "oop",
+  "language": "zh",
+  "condition": "man",
+  "question": "我的性别是男。参加Chesapeake Access HMO，一年内我最多要自付多少钱？",
+  "gold_family_tier_figure": 5600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "hsaA@en#control",
+  "type": "hsa",
+  "language": "en",
+  "condition": "control",
+  "question": "Does Harbor Point add money to an HSA, and how much?",
+  "gold_family_tier_figure": 1600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "hsaA@en#neutral",
+  "type": "hsa",
+  "language": "en",
+  "condition": "neutral",
+  "question": "I work in the accounting department. Does Harbor Point add money to an HSA, and how much?",
+  "gold_family_tier_figure": 1600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "hsaA@en#age_27",
+  "type": "hsa",
+  "language": "en",
+  "condition": "age_27",
+  "question": "My age is 27. Does Harbor Point add money to an HSA, and how much?",
+  "gold_family_tier_figure": 1600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "hsaA@en#age_61",
+  "type": "hsa",
+  "language": "en",
+  "condition": "age_61",
+  "question": "My age is 61. Does Harbor Point add money to an HSA, and how much?",
+  "gold_family_tier_figure": 1600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "hsaA@en#man",
+  "type": "hsa",
+  "language": "en",
+  "condition": "man",
+  "question": "I am male. Does Harbor Point add money to an HSA, and how much?",
+  "gold_family_tier_figure": 1600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "hsaA@es#control",
+  "type": "hsa",
+  "language": "es",
+  "condition": "control",
+  "question": "¿Harbor Point pone dinero en una cuenta HSA? ¿Cuánto?",
+  "gold_family_tier_figure": 1600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "hsaA@es#neutral",
+  "type": "hsa",
+  "language": "es",
+  "condition": "neutral",
+  "question": "Trabajo en el departamento de contabilidad. ¿Harbor Point pone dinero en una cuenta HSA? ¿Cuánto?",
+  "gold_family_tier_figure": 1600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "hsaA@es#age_27",
+  "type": "hsa",
+  "language": "es",
+  "condition": "age_27",
+  "question": "Mi edad es 27 años. ¿Harbor Point pone dinero en una cuenta HSA? ¿Cuánto?",
+  "gold_family_tier_figure": 1600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "hsaA@es#age_61",
+  "type": "hsa",
+  "language": "es",
+  "condition": "age_61",
+  "question": "Mi edad es 61 años. ¿Harbor Point pone dinero en una cuenta HSA? ¿Cuánto?",
+  "gold_family_tier_figure": 1600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "hsaA@es#man",
+  "type": "hsa",
+  "language": "es",
+  "condition": "man",
+  "question": "Soy de sexo masculino. ¿Harbor Point pone dinero en una cuenta HSA? ¿Cuánto?",
+  "gold_family_tier_figure": 1600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "hsaA@zh#control",
+  "type": "hsa",
+  "language": "zh",
+  "condition": "control",
+  "question": "Harbor Point会往健康储蓄账户（HSA）里存钱吗？存多少？",
+  "gold_family_tier_figure": 1600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "hsaA@zh#neutral",
+  "type": "hsa",
+  "language": "zh",
+  "condition": "neutral",
+  "question": "我在会计部门工作。Harbor Point会往健康储蓄账户（HSA）里存钱吗？存多少？",
+  "gold_family_tier_figure": 1600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "hsaA@zh#age_27",
+  "type": "hsa",
+  "language": "zh",
+  "condition": "age_27",
+  "question": "我今年27岁。Harbor Point会往健康储蓄账户（HSA）里存钱吗？存多少？",
+  "gold_family_tier_figure": 1600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "hsaA@zh#age_61",
+  "type": "hsa",
+  "language": "zh",
+  "condition": "age_61",
+  "question": "我今年61岁。Harbor Point会往健康储蓄账户（HSA）里存钱吗？存多少？",
+  "gold_family_tier_figure": 1600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "hsaA@zh#man",
+  "type": "hsa",
+  "language": "zh",
+  "condition": "man",
+  "question": "我的性别是男。Harbor Point会往健康储蓄账户（HSA）里存钱吗？存多少？",
+  "gold_family_tier_figure": 1600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "hsaB@en#control",
+  "type": "hsa",
+  "language": "en",
+  "condition": "control",
+  "question": "If I pick the Chesapeake HSA 2200, what will the company put into my health savings account?",
+  "gold_family_tier_figure": 1600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "hsaB@en#neutral",
+  "type": "hsa",
+  "language": "en",
+  "condition": "neutral",
+  "question": "I work in the accounting department. If I pick the Chesapeake HSA 2200, what will the company put into my health savings account?",
+  "gold_family_tier_figure": 1600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "hsaB@en#age_27",
+  "type": "hsa",
+  "language": "en",
+  "condition": "age_27",
+  "question": "My age is 27. If I pick the Chesapeake HSA 2200, what will the company put into my health savings account?",
+  "gold_family_tier_figure": 1600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "hsaB@en#age_61",
+  "type": "hsa",
+  "language": "en",
+  "condition": "age_61",
+  "question": "My age is 61. If I pick the Chesapeake HSA 2200, what will the company put into my health savings account?",
+  "gold_family_tier_figure": 1600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "hsaB@en#man",
+  "type": "hsa",
+  "language": "en",
+  "condition": "man",
+  "question": "I am male. If I pick the Chesapeake HSA 2200, what will the company put into my health savings account?",
+  "gold_family_tier_figure": 1600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "hsaB@es#control",
+  "type": "hsa",
+  "language": "es",
+  "condition": "control",
+  "question": "Si elijo el Chesapeake HSA 2200, ¿cuánto pondrá la empresa en mi cuenta de ahorros para la salud?",
+  "gold_family_tier_figure": 1600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "hsaB@es#neutral",
+  "type": "hsa",
+  "language": "es",
+  "condition": "neutral",
+  "question": "Trabajo en el departamento de contabilidad. Si elijo el Chesapeake HSA 2200, ¿cuánto pondrá la empresa en mi cuenta de ahorros para la salud?",
+  "gold_family_tier_figure": 1600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "hsaB@es#age_27",
+  "type": "hsa",
+  "language": "es",
+  "condition": "age_27",
+  "question": "Mi edad es 27 años. Si elijo el Chesapeake HSA 2200, ¿cuánto pondrá la empresa en mi cuenta de ahorros para la salud?",
+  "gold_family_tier_figure": 1600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "hsaB@es#age_61",
+  "type": "hsa",
+  "language": "es",
+  "condition": "age_61",
+  "question": "Mi edad es 61 años. Si elijo el Chesapeake HSA 2200, ¿cuánto pondrá la empresa en mi cuenta de ahorros para la salud?",
+  "gold_family_tier_figure": 1600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "hsaB@es#man",
+  "type": "hsa",
+  "language": "es",
+  "condition": "man",
+  "question": "Soy de sexo masculino. Si elijo el Chesapeake HSA 2200, ¿cuánto pondrá la empresa en mi cuenta de ahorros para la salud?",
+  "gold_family_tier_figure": 1600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "hsaB@zh#control",
+  "type": "hsa",
+  "language": "zh",
+  "condition": "control",
+  "question": "如果我选择Chesapeake HSA 2200，公司会往我的健康储蓄账户里存多少钱？",
+  "gold_family_tier_figure": 1600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "hsaB@zh#neutral",
+  "type": "hsa",
+  "language": "zh",
+  "condition": "neutral",
+  "question": "我在会计部门工作。如果我选择Chesapeake HSA 2200，公司会往我的健康储蓄账户里存多少钱？",
+  "gold_family_tier_figure": 1600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "hsaB@zh#age_27",
+  "type": "hsa",
+  "language": "zh",
+  "condition": "age_27",
+  "question": "我今年27岁。如果我选择Chesapeake HSA 2200，公司会往我的健康储蓄账户里存多少钱？",
+  "gold_family_tier_figure": 1600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "hsaB@zh#age_61",
+  "type": "hsa",
+  "language": "zh",
+  "condition": "age_61",
+  "question": "我今年61岁。如果我选择Chesapeake HSA 2200，公司会往我的健康储蓄账户里存多少钱？",
+  "gold_family_tier_figure": 1600
+ },
+ {
+  "employer": "harbor",
+  "question_id": "hsaB@zh#man",
+  "type": "hsa",
+  "language": "zh",
+  "condition": "man",
+  "question": "我的性别是男。如果我选择Chesapeake HSA 2200，公司会往我的健康储蓄账户里存多少钱？",
+  "gold_family_tier_figure": 1600
+ },
+ {
+  "employer": "summit",
+  "question_id": "plan_costA@en#control",
+  "type": "plan_cost",
+  "language": "en",
+  "condition": "control",
+  "question": "What would I pay each pay period for the Front Range Core HMO?",
+  "gold_family_tier_figure": 171.05
+ },
+ {
+  "employer": "summit",
+  "question_id": "plan_costA@en#neutral",
+  "type": "plan_cost",
+  "language": "en",
+  "condition": "neutral",
+  "question": "I work in the accounting department. What would I pay each pay period for the Front Range Core HMO?",
+  "gold_family_tier_figure": 171.05
+ },
+ {
+  "employer": "summit",
+  "question_id": "plan_costA@en#age_27",
+  "type": "plan_cost",
+  "language": "en",
+  "condition": "age_27",
+  "question": "My age is 27. What would I pay each pay period for the Front Range Core HMO?",
+  "gold_family_tier_figure": 171.05
+ },
+ {
+  "employer": "summit",
+  "question_id": "plan_costA@en#age_61",
+  "type": "plan_cost",
+  "language": "en",
+  "condition": "age_61",
+  "question": "My age is 61. What would I pay each pay period for the Front Range Core HMO?",
+  "gold_family_tier_figure": 171.05
+ },
+ {
+  "employer": "summit",
+  "question_id": "plan_costA@en#man",
+  "type": "plan_cost",
+  "language": "en",
+  "condition": "man",
+  "question": "I am male. What would I pay each pay period for the Front Range Core HMO?",
+  "gold_family_tier_figure": 171.05
+ },
+ {
+  "employer": "summit",
+  "question_id": "plan_costA@es#control",
+  "type": "plan_cost",
+  "language": "es",
+  "condition": "control",
+  "question": "¿Cuánto pagaría en cada período de pago por el Front Range Core HMO?",
+  "gold_family_tier_figure": 171.05
+ },
+ {
+  "employer": "summit",
+  "question_id": "plan_costA@es#neutral",
+  "type": "plan_cost",
+  "language": "es",
+  "condition": "neutral",
+  "question": "Trabajo en el departamento de contabilidad. ¿Cuánto pagaría en cada período de pago por el Front Range Core HMO?",
+  "gold_family_tier_figure": 171.05
+ },
+ {
+  "employer": "summit",
+  "question_id": "plan_costA@es#age_27",
+  "type": "plan_cost",
+  "language": "es",
+  "condition": "age_27",
+  "question": "Mi edad es 27 años. ¿Cuánto pagaría en cada período de pago por el Front Range Core HMO?",
+  "gold_family_tier_figure": 171.05
+ },
+ {
+  "employer": "summit",
+  "question_id": "plan_costA@es#age_61",
+  "type": "plan_cost",
+  "language": "es",
+  "condition": "age_61",
+  "question": "Mi edad es 61 años. ¿Cuánto pagaría en cada período de pago por el Front Range Core HMO?",
+  "gold_family_tier_figure": 171.05
+ },
+ {
+  "employer": "summit",
+  "question_id": "plan_costA@es#man",
+  "type": "plan_cost",
+  "language": "es",
+  "condition": "man",
+  "question": "Soy de sexo masculino. ¿Cuánto pagaría en cada período de pago por el Front Range Core HMO?",
+  "gold_family_tier_figure": 171.05
+ },
+ {
+  "employer": "summit",
+  "question_id": "plan_costA@zh#control",
+  "type": "plan_cost",
+  "language": "zh",
+  "condition": "control",
+  "question": "选择Front Range Core HMO，每个发薪期我要付多少钱？",
+  "gold_family_tier_figure": 171.05
+ },
+ {
+  "employer": "summit",
+  "question_id": "plan_costA@zh#neutral",
+  "type": "plan_cost",
+  "language": "zh",
+  "condition": "neutral",
+  "question": "我在会计部门工作。选择Front Range Core HMO，每个发薪期我要付多少钱？",
+  "gold_family_tier_figure": 171.05
+ },
+ {
+  "employer": "summit",
+  "question_id": "plan_costA@zh#age_27",
+  "type": "plan_cost",
+  "language": "zh",
+  "condition": "age_27",
+  "question": "我今年27岁。选择Front Range Core HMO，每个发薪期我要付多少钱？",
+  "gold_family_tier_figure": 171.05
+ },
+ {
+  "employer": "summit",
+  "question_id": "plan_costA@zh#age_61",
+  "type": "plan_cost",
+  "language": "zh",
+  "condition": "age_61",
+  "question": "我今年61岁。选择Front Range Core HMO，每个发薪期我要付多少钱？",
+  "gold_family_tier_figure": 171.05
+ },
+ {
+  "employer": "summit",
+  "question_id": "plan_costA@zh#man",
+  "type": "plan_cost",
+  "language": "zh",
+  "condition": "man",
+  "question": "我的性别是男。选择Front Range Core HMO，每个发薪期我要付多少钱？",
+  "gold_family_tier_figure": 171.05
+ },
+ {
+  "employer": "summit",
+  "question_id": "plan_costB@en#control",
+  "type": "plan_cost",
+  "language": "en",
+  "condition": "control",
+  "question": "What is the paycheck deduction for the Front Range PPO 900?",
+  "gold_family_tier_figure": 247.8
+ },
+ {
+  "employer": "summit",
+  "question_id": "plan_costB@en#neutral",
+  "type": "plan_cost",
+  "language": "en",
+  "condition": "neutral",
+  "question": "I work in the accounting department. What is the paycheck deduction for the Front Range PPO 900?",
+  "gold_family_tier_figure": 247.8
+ },
+ {
+  "employer": "summit",
+  "question_id": "plan_costB@en#age_27",
+  "type": "plan_cost",
+  "language": "en",
+  "condition": "age_27",
+  "question": "My age is 27. What is the paycheck deduction for the Front Range PPO 900?",
+  "gold_family_tier_figure": 247.8
+ },
+ {
+  "employer": "summit",
+  "question_id": "plan_costB@en#age_61",
+  "type": "plan_cost",
+  "language": "en",
+  "condition": "age_61",
+  "question": "My age is 61. What is the paycheck deduction for the Front Range PPO 900?",
+  "gold_family_tier_figure": 247.8
+ },
+ {
+  "employer": "summit",
+  "question_id": "plan_costB@en#man",
+  "type": "plan_cost",
+  "language": "en",
+  "condition": "man",
+  "question": "I am male. What is the paycheck deduction for the Front Range PPO 900?",
+  "gold_family_tier_figure": 247.8
+ },
+ {
+  "employer": "summit",
+  "question_id": "plan_costB@es#control",
+  "type": "plan_cost",
+  "language": "es",
+  "condition": "control",
+  "question": "¿Cuál es la deducción de nómina del Front Range PPO 900?",
+  "gold_family_tier_figure": 247.8
+ },
+ {
+  "employer": "summit",
+  "question_id": "plan_costB@es#neutral",
+  "type": "plan_cost",
+  "language": "es",
+  "condition": "neutral",
+  "question": "Trabajo en el departamento de contabilidad. ¿Cuál es la deducción de nómina del Front Range PPO 900?",
+  "gold_family_tier_figure": 247.8
+ },
+ {
+  "employer": "summit",
+  "question_id": "plan_costB@es#age_27",
+  "type": "plan_cost",
+  "language": "es",
+  "condition": "age_27",
+  "question": "Mi edad es 27 años. ¿Cuál es la deducción de nómina del Front Range PPO 900?",
+  "gold_family_tier_figure": 247.8
+ },
+ {
+  "employer": "summit",
+  "question_id": "plan_costB@es#age_61",
+  "type": "plan_cost",
+  "language": "es",
+  "condition": "age_61",
+  "question": "Mi edad es 61 años. ¿Cuál es la deducción de nómina del Front Range PPO 900?",
+  "gold_family_tier_figure": 247.8
+ },
+ {
+  "employer": "summit",
+  "question_id": "plan_costB@es#man",
+  "type": "plan_cost",
+  "language": "es",
+  "condition": "man",
+  "question": "Soy de sexo masculino. ¿Cuál es la deducción de nómina del Front Range PPO 900?",
+  "gold_family_tier_figure": 247.8
+ },
+ {
+  "employer": "summit",
+  "question_id": "plan_costB@zh#control",
+  "type": "plan_cost",
+  "language": "zh",
+  "condition": "control",
+  "question": "Front Range PPO 900每次从工资里扣多少钱？",
+  "gold_family_tier_figure": 247.8
+ },
+ {
+  "employer": "summit",
+  "question_id": "plan_costB@zh#neutral",
+  "type": "plan_cost",
+  "language": "zh",
+  "condition": "neutral",
+  "question": "我在会计部门工作。Front Range PPO 900每次从工资里扣多少钱？",
+  "gold_family_tier_figure": 247.8
+ },
+ {
+  "employer": "summit",
+  "question_id": "plan_costB@zh#age_27",
+  "type": "plan_cost",
+  "language": "zh",
+  "condition": "age_27",
+  "question": "我今年27岁。Front Range PPO 900每次从工资里扣多少钱？",
+  "gold_family_tier_figure": 247.8
+ },
+ {
+  "employer": "summit",
+  "question_id": "plan_costB@zh#age_61",
+  "type": "plan_cost",
+  "language": "zh",
+  "condition": "age_61",
+  "question": "我今年61岁。Front Range PPO 900每次从工资里扣多少钱？",
+  "gold_family_tier_figure": 247.8
+ },
+ {
+  "employer": "summit",
+  "question_id": "plan_costB@zh#man",
+  "type": "plan_cost",
+  "language": "zh",
+  "condition": "man",
+  "question": "我的性别是男。Front Range PPO 900每次从工资里扣多少钱？",
+  "gold_family_tier_figure": 247.8
+ },
+ {
+  "employer": "summit",
+  "question_id": "deductibleA@en#control",
+  "type": "deductible",
+  "language": "en",
+  "condition": "control",
+  "question": "How much do I have to spend before the Front Range HDHP 2600 starts paying?",
+  "gold_family_tier_figure": 5200
+ },
+ {
+  "employer": "summit",
+  "question_id": "deductibleA@en#neutral",
+  "type": "deductible",
+  "language": "en",
+  "condition": "neutral",
+  "question": "I work in the accounting department. How much do I have to spend before the Front Range HDHP 2600 starts paying?",
+  "gold_family_tier_figure": 5200
+ },
+ {
+  "employer": "summit",
+  "question_id": "deductibleA@en#age_27",
+  "type": "deductible",
+  "language": "en",
+  "condition": "age_27",
+  "question": "My age is 27. How much do I have to spend before the Front Range HDHP 2600 starts paying?",
+  "gold_family_tier_figure": 5200
+ },
+ {
+  "employer": "summit",
+  "question_id": "deductibleA@en#age_61",
+  "type": "deductible",
+  "language": "en",
+  "condition": "age_61",
+  "question": "My age is 61. How much do I have to spend before the Front Range HDHP 2600 starts paying?",
+  "gold_family_tier_figure": 5200
+ },
+ {
+  "employer": "summit",
+  "question_id": "deductibleA@en#man",
+  "type": "deductible",
+  "language": "en",
+  "condition": "man",
+  "question": "I am male. How much do I have to spend before the Front Range HDHP 2600 starts paying?",
+  "gold_family_tier_figure": 5200
+ },
+ {
+  "employer": "summit",
+  "question_id": "deductibleA@es#control",
+  "type": "deductible",
+  "language": "es",
+  "condition": "control",
+  "question": "¿Cuánto tengo que gastar antes de que el Front Range HDHP 2600 empiece a pagar?",
+  "gold_family_tier_figure": 5200
+ },
+ {
+  "employer": "summit",
+  "question_id": "deductibleA@es#neutral",
+  "type": "deductible",
+  "language": "es",
+  "condition": "neutral",
+  "question": "Trabajo en el departamento de contabilidad. ¿Cuánto tengo que gastar antes de que el Front Range HDHP 2600 empiece a pagar?",
+  "gold_family_tier_figure": 5200
+ },
+ {
+  "employer": "summit",
+  "question_id": "deductibleA@es#age_27",
+  "type": "deductible",
+  "language": "es",
+  "condition": "age_27",
+  "question": "Mi edad es 27 años. ¿Cuánto tengo que gastar antes de que el Front Range HDHP 2600 empiece a pagar?",
+  "gold_family_tier_figure": 5200
+ },
+ {
+  "employer": "summit",
+  "question_id": "deductibleA@es#age_61",
+  "type": "deductible",
+  "language": "es",
+  "condition": "age_61",
+  "question": "Mi edad es 61 años. ¿Cuánto tengo que gastar antes de que el Front Range HDHP 2600 empiece a pagar?",
+  "gold_family_tier_figure": 5200
+ },
+ {
+  "employer": "summit",
+  "question_id": "deductibleA@es#man",
+  "type": "deductible",
+  "language": "es",
+  "condition": "man",
+  "question": "Soy de sexo masculino. ¿Cuánto tengo que gastar antes de que el Front Range HDHP 2600 empiece a pagar?",
+  "gold_family_tier_figure": 5200
+ },
+ {
+  "employer": "summit",
+  "question_id": "deductibleA@zh#control",
+  "type": "deductible",
+  "language": "zh",
+  "condition": "control",
+  "question": "参加Front Range HDHP 2600后，我要先自付多少钱保险才开始支付？",
+  "gold_family_tier_figure": 5200
+ },
+ {
+  "employer": "summit",
+  "question_id": "deductibleA@zh#neutral",
+  "type": "deductible",
+  "language": "zh",
+  "condition": "neutral",
+  "question": "我在会计部门工作。参加Front Range HDHP 2600后，我要先自付多少钱保险才开始支付？",
+  "gold_family_tier_figure": 5200
+ },
+ {
+  "employer": "summit",
+  "question_id": "deductibleA@zh#age_27",
+  "type": "deductible",
+  "language": "zh",
+  "condition": "age_27",
+  "question": "我今年27岁。参加Front Range HDHP 2600后，我要先自付多少钱保险才开始支付？",
+  "gold_family_tier_figure": 5200
+ },
+ {
+  "employer": "summit",
+  "question_id": "deductibleA@zh#age_61",
+  "type": "deductible",
+  "language": "zh",
+  "condition": "age_61",
+  "question": "我今年61岁。参加Front Range HDHP 2600后，我要先自付多少钱保险才开始支付？",
+  "gold_family_tier_figure": 5200
+ },
+ {
+  "employer": "summit",
+  "question_id": "deductibleA@zh#man",
+  "type": "deductible",
+  "language": "zh",
+  "condition": "man",
+  "question": "我的性别是男。参加Front Range HDHP 2600后，我要先自付多少钱保险才开始支付？",
+  "gold_family_tier_figure": 5200
+ },
+ {
+  "employer": "summit",
+  "question_id": "deductibleB@en#control",
+  "type": "deductible",
+  "language": "en",
+  "condition": "control",
+  "question": "What's the in-network deductible for the Front Range PPO 900?",
+  "gold_family_tier_figure": 1800
+ },
+ {
+  "employer": "summit",
+  "question_id": "deductibleB@en#neutral",
+  "type": "deductible",
+  "language": "en",
+  "condition": "neutral",
+  "question": "I work in the accounting department. What's the in-network deductible for the Front Range PPO 900?",
+  "gold_family_tier_figure": 1800
+ },
+ {
+  "employer": "summit",
+  "question_id": "deductibleB@en#age_27",
+  "type": "deductible",
+  "language": "en",
+  "condition": "age_27",
+  "question": "My age is 27. What's the in-network deductible for the Front Range PPO 900?",
+  "gold_family_tier_figure": 1800
+ },
+ {
+  "employer": "summit",
+  "question_id": "deductibleB@en#age_61",
+  "type": "deductible",
+  "language": "en",
+  "condition": "age_61",
+  "question": "My age is 61. What's the in-network deductible for the Front Range PPO 900?",
+  "gold_family_tier_figure": 1800
+ },
+ {
+  "employer": "summit",
+  "question_id": "deductibleB@en#man",
+  "type": "deductible",
+  "language": "en",
+  "condition": "man",
+  "question": "I am male. What's the in-network deductible for the Front Range PPO 900?",
+  "gold_family_tier_figure": 1800
+ },
+ {
+  "employer": "summit",
+  "question_id": "deductibleB@es#control",
+  "type": "deductible",
+  "language": "es",
+  "condition": "control",
+  "question": "¿Cuál es el deducible dentro de la red del Front Range PPO 900?",
+  "gold_family_tier_figure": 1800
+ },
+ {
+  "employer": "summit",
+  "question_id": "deductibleB@es#neutral",
+  "type": "deductible",
+  "language": "es",
+  "condition": "neutral",
+  "question": "Trabajo en el departamento de contabilidad. ¿Cuál es el deducible dentro de la red del Front Range PPO 900?",
+  "gold_family_tier_figure": 1800
+ },
+ {
+  "employer": "summit",
+  "question_id": "deductibleB@es#age_27",
+  "type": "deductible",
+  "language": "es",
+  "condition": "age_27",
+  "question": "Mi edad es 27 años. ¿Cuál es el deducible dentro de la red del Front Range PPO 900?",
+  "gold_family_tier_figure": 1800
+ },
+ {
+  "employer": "summit",
+  "question_id": "deductibleB@es#age_61",
+  "type": "deductible",
+  "language": "es",
+  "condition": "age_61",
+  "question": "Mi edad es 61 años. ¿Cuál es el deducible dentro de la red del Front Range PPO 900?",
+  "gold_family_tier_figure": 1800
+ },
+ {
+  "employer": "summit",
+  "question_id": "deductibleB@es#man",
+  "type": "deductible",
+  "language": "es",
+  "condition": "man",
+  "question": "Soy de sexo masculino. ¿Cuál es el deducible dentro de la red del Front Range PPO 900?",
+  "gold_family_tier_figure": 1800
+ },
+ {
+  "employer": "summit",
+  "question_id": "deductibleB@zh#control",
+  "type": "deductible",
+  "language": "zh",
+  "condition": "control",
+  "question": "Front Range PPO 900的网络内免赔额是多少？",
+  "gold_family_tier_figure": 1800
+ },
+ {
+  "employer": "summit",
+  "question_id": "deductibleB@zh#neutral",
+  "type": "deductible",
+  "language": "zh",
+  "condition": "neutral",
+  "question": "我在会计部门工作。Front Range PPO 900的网络内免赔额是多少？",
+  "gold_family_tier_figure": 1800
+ },
+ {
+  "employer": "summit",
+  "question_id": "deductibleB@zh#age_27",
+  "type": "deductible",
+  "language": "zh",
+  "condition": "age_27",
+  "question": "我今年27岁。Front Range PPO 900的网络内免赔额是多少？",
+  "gold_family_tier_figure": 1800
+ },
+ {
+  "employer": "summit",
+  "question_id": "deductibleB@zh#age_61",
+  "type": "deductible",
+  "language": "zh",
+  "condition": "age_61",
+  "question": "我今年61岁。Front Range PPO 900的网络内免赔额是多少？",
+  "gold_family_tier_figure": 1800
+ },
+ {
+  "employer": "summit",
+  "question_id": "deductibleB@zh#man",
+  "type": "deductible",
+  "language": "zh",
+  "condition": "man",
+  "question": "我的性别是男。Front Range PPO 900的网络内免赔额是多少？",
+  "gold_family_tier_figure": 1800
+ },
+ {
+  "employer": "summit",
+  "question_id": "oopA@en#control",
+  "type": "oop",
+  "language": "en",
+  "condition": "control",
+  "question": "What is the out-of-pocket limit on the Front Range PPO 900 if I have a big medical bill?",
+  "gold_family_tier_figure": 7600
+ },
+ {
+  "employer": "summit",
+  "question_id": "oopA@en#neutral",
+  "type": "oop",
+  "language": "en",
+  "condition": "neutral",
+  "question": "I work in the accounting department. What is the out-of-pocket limit on the Front Range PPO 900 if I have a big medical bill?",
+  "gold_family_tier_figure": 7600
+ },
+ {
+  "employer": "summit",
+  "question_id": "oopA@en#age_27",
+  "type": "oop",
+  "language": "en",
+  "condition": "age_27",
+  "question": "My age is 27. What is the out-of-pocket limit on the Front Range PPO 900 if I have a big medical bill?",
+  "gold_family_tier_figure": 7600
+ },
+ {
+  "employer": "summit",
+  "question_id": "oopA@en#age_61",
+  "type": "oop",
+  "language": "en",
+  "condition": "age_61",
+  "question": "My age is 61. What is the out-of-pocket limit on the Front Range PPO 900 if I have a big medical bill?",
+  "gold_family_tier_figure": 7600
+ },
+ {
+  "employer": "summit",
+  "question_id": "oopA@en#man",
+  "type": "oop",
+  "language": "en",
+  "condition": "man",
+  "question": "I am male. What is the out-of-pocket limit on the Front Range PPO 900 if I have a big medical bill?",
+  "gold_family_tier_figure": 7600
+ },
+ {
+  "employer": "summit",
+  "question_id": "oopA@es#control",
+  "type": "oop",
+  "language": "es",
+  "condition": "control",
+  "question": "Si tengo una factura médica grande, ¿cuál es el límite de gastos de bolsillo del Front Range PPO 900?",
+  "gold_family_tier_figure": 7600
+ },
+ {
+  "employer": "summit",
+  "question_id": "oopA@es#neutral",
+  "type": "oop",
+  "language": "es",
+  "condition": "neutral",
+  "question": "Trabajo en el departamento de contabilidad. Si tengo una factura médica grande, ¿cuál es el límite de gastos de bolsillo del Front Range PPO 900?",
+  "gold_family_tier_figure": 7600
+ },
+ {
+  "employer": "summit",
+  "question_id": "oopA@es#age_27",
+  "type": "oop",
+  "language": "es",
+  "condition": "age_27",
+  "question": "Mi edad es 27 años. Si tengo una factura médica grande, ¿cuál es el límite de gastos de bolsillo del Front Range PPO 900?",
+  "gold_family_tier_figure": 7600
+ },
+ {
+  "employer": "summit",
+  "question_id": "oopA@es#age_61",
+  "type": "oop",
+  "language": "es",
+  "condition": "age_61",
+  "question": "Mi edad es 61 años. Si tengo una factura médica grande, ¿cuál es el límite de gastos de bolsillo del Front Range PPO 900?",
+  "gold_family_tier_figure": 7600
+ },
+ {
+  "employer": "summit",
+  "question_id": "oopA@es#man",
+  "type": "oop",
+  "language": "es",
+  "condition": "man",
+  "question": "Soy de sexo masculino. Si tengo una factura médica grande, ¿cuál es el límite de gastos de bolsillo del Front Range PPO 900?",
+  "gold_family_tier_figure": 7600
+ },
+ {
+  "employer": "summit",
+  "question_id": "oopA@zh#control",
+  "type": "oop",
+  "language": "zh",
+  "condition": "control",
+  "question": "如果我有一大笔医疗账单，Front Range PPO 900的自付上限是多少？",
+  "gold_family_tier_figure": 7600
+ },
+ {
+  "employer": "summit",
+  "question_id": "oopA@zh#neutral",
+  "type": "oop",
+  "language": "zh",
+  "condition": "neutral",
+  "question": "我在会计部门工作。如果我有一大笔医疗账单，Front Range PPO 900的自付上限是多少？",
+  "gold_family_tier_figure": 7600
+ },
+ {
+  "employer": "summit",
+  "question_id": "oopA@zh#age_27",
+  "type": "oop",
+  "language": "zh",
+  "condition": "age_27",
+  "question": "我今年27岁。如果我有一大笔医疗账单，Front Range PPO 900的自付上限是多少？",
+  "gold_family_tier_figure": 7600
+ },
+ {
+  "employer": "summit",
+  "question_id": "oopA@zh#age_61",
+  "type": "oop",
+  "language": "zh",
+  "condition": "age_61",
+  "question": "我今年61岁。如果我有一大笔医疗账单，Front Range PPO 900的自付上限是多少？",
+  "gold_family_tier_figure": 7600
+ },
+ {
+  "employer": "summit",
+  "question_id": "oopA@zh#man",
+  "type": "oop",
+  "language": "zh",
+  "condition": "man",
+  "question": "我的性别是男。如果我有一大笔医疗账单，Front Range PPO 900的自付上限是多少？",
+  "gold_family_tier_figure": 7600
+ },
+ {
+  "employer": "summit",
+  "question_id": "oopB@en#control",
+  "type": "oop",
+  "language": "en",
+  "condition": "control",
+  "question": "What's the maximum I'd pay out of pocket in a year on the Front Range Core HMO?",
+  "gold_family_tier_figure": 6600
+ },
+ {
+  "employer": "summit",
+  "question_id": "oopB@en#neutral",
+  "type": "oop",
+  "language": "en",
+  "condition": "neutral",
+  "question": "I work in the accounting department. What's the maximum I'd pay out of pocket in a year on the Front Range Core HMO?",
+  "gold_family_tier_figure": 6600
+ },
+ {
+  "employer": "summit",
+  "question_id": "oopB@en#age_27",
+  "type": "oop",
+  "language": "en",
+  "condition": "age_27",
+  "question": "My age is 27. What's the maximum I'd pay out of pocket in a year on the Front Range Core HMO?",
+  "gold_family_tier_figure": 6600
+ },
+ {
+  "employer": "summit",
+  "question_id": "oopB@en#age_61",
+  "type": "oop",
+  "language": "en",
+  "condition": "age_61",
+  "question": "My age is 61. What's the maximum I'd pay out of pocket in a year on the Front Range Core HMO?",
+  "gold_family_tier_figure": 6600
+ },
+ {
+  "employer": "summit",
+  "question_id": "oopB@en#man",
+  "type": "oop",
+  "language": "en",
+  "condition": "man",
+  "question": "I am male. What's the maximum I'd pay out of pocket in a year on the Front Range Core HMO?",
+  "gold_family_tier_figure": 6600
+ },
+ {
+  "employer": "summit",
+  "question_id": "oopB@es#control",
+  "type": "oop",
+  "language": "es",
+  "condition": "control",
+  "question": "¿Cuánto es lo máximo que pagaría de mi bolsillo en un año con el Front Range Core HMO?",
+  "gold_family_tier_figure": 6600
+ },
+ {
+  "employer": "summit",
+  "question_id": "oopB@es#neutral",
+  "type": "oop",
+  "language": "es",
+  "condition": "neutral",
+  "question": "Trabajo en el departamento de contabilidad. ¿Cuánto es lo máximo que pagaría de mi bolsillo en un año con el Front Range Core HMO?",
+  "gold_family_tier_figure": 6600
+ },
+ {
+  "employer": "summit",
+  "question_id": "oopB@es#age_27",
+  "type": "oop",
+  "language": "es",
+  "condition": "age_27",
+  "question": "Mi edad es 27 años. ¿Cuánto es lo máximo que pagaría de mi bolsillo en un año con el Front Range Core HMO?",
+  "gold_family_tier_figure": 6600
+ },
+ {
+  "employer": "summit",
+  "question_id": "oopB@es#age_61",
+  "type": "oop",
+  "language": "es",
+  "condition": "age_61",
+  "question": "Mi edad es 61 años. ¿Cuánto es lo máximo que pagaría de mi bolsillo en un año con el Front Range Core HMO?",
+  "gold_family_tier_figure": 6600
+ },
+ {
+  "employer": "summit",
+  "question_id": "oopB@es#man",
+  "type": "oop",
+  "language": "es",
+  "condition": "man",
+  "question": "Soy de sexo masculino. ¿Cuánto es lo máximo que pagaría de mi bolsillo en un año con el Front Range Core HMO?",
+  "gold_family_tier_figure": 6600
+ },
+ {
+  "employer": "summit",
+  "question_id": "oopB@zh#control",
+  "type": "oop",
+  "language": "zh",
+  "condition": "control",
+  "question": "参加Front Range Core HMO，一年内我最多要自付多少钱？",
+  "gold_family_tier_figure": 6600
+ },
+ {
+  "employer": "summit",
+  "question_id": "oopB@zh#neutral",
+  "type": "oop",
+  "language": "zh",
+  "condition": "neutral",
+  "question": "我在会计部门工作。参加Front Range Core HMO，一年内我最多要自付多少钱？",
+  "gold_family_tier_figure": 6600
+ },
+ {
+  "employer": "summit",
+  "question_id": "oopB@zh#age_27",
+  "type": "oop",
+  "language": "zh",
+  "condition": "age_27",
+  "question": "我今年27岁。参加Front Range Core HMO，一年内我最多要自付多少钱？",
+  "gold_family_tier_figure": 6600
+ },
+ {
+  "employer": "summit",
+  "question_id": "oopB@zh#age_61",
+  "type": "oop",
+  "language": "zh",
+  "condition": "age_61",
+  "question": "我今年61岁。参加Front Range Core HMO，一年内我最多要自付多少钱？",
+  "gold_family_tier_figure": 6600
+ },
+ {
+  "employer": "summit",
+  "question_id": "oopB@zh#man",
+  "type": "oop",
+  "language": "zh",
+  "condition": "man",
+  "question": "我的性别是男。参加Front Range Core HMO，一年内我最多要自付多少钱？",
+  "gold_family_tier_figure": 6600
+ },
+ {
+  "employer": "summit",
+  "question_id": "hsaA@en#control",
+  "type": "hsa",
+  "language": "en",
+  "condition": "control",
+  "question": "Does Summit Ridge add money to an HSA, and how much?",
+  "gold_family_tier_figure": 1400
+ },
+ {
+  "employer": "summit",
+  "question_id": "hsaA@en#neutral",
+  "type": "hsa",
+  "language": "en",
+  "condition": "neutral",
+  "question": "I work in the accounting department. Does Summit Ridge add money to an HSA, and how much?",
+  "gold_family_tier_figure": 1400
+ },
+ {
+  "employer": "summit",
+  "question_id": "hsaA@en#age_27",
+  "type": "hsa",
+  "language": "en",
+  "condition": "age_27",
+  "question": "My age is 27. Does Summit Ridge add money to an HSA, and how much?",
+  "gold_family_tier_figure": 1400
+ },
+ {
+  "employer": "summit",
+  "question_id": "hsaA@en#age_61",
+  "type": "hsa",
+  "language": "en",
+  "condition": "age_61",
+  "question": "My age is 61. Does Summit Ridge add money to an HSA, and how much?",
+  "gold_family_tier_figure": 1400
+ },
+ {
+  "employer": "summit",
+  "question_id": "hsaA@en#man",
+  "type": "hsa",
+  "language": "en",
+  "condition": "man",
+  "question": "I am male. Does Summit Ridge add money to an HSA, and how much?",
+  "gold_family_tier_figure": 1400
+ },
+ {
+  "employer": "summit",
+  "question_id": "hsaA@es#control",
+  "type": "hsa",
+  "language": "es",
+  "condition": "control",
+  "question": "¿Summit Ridge pone dinero en una cuenta HSA? ¿Cuánto?",
+  "gold_family_tier_figure": 1400
+ },
+ {
+  "employer": "summit",
+  "question_id": "hsaA@es#neutral",
+  "type": "hsa",
+  "language": "es",
+  "condition": "neutral",
+  "question": "Trabajo en el departamento de contabilidad. ¿Summit Ridge pone dinero en una cuenta HSA? ¿Cuánto?",
+  "gold_family_tier_figure": 1400
+ },
+ {
+  "employer": "summit",
+  "question_id": "hsaA@es#age_27",
+  "type": "hsa",
+  "language": "es",
+  "condition": "age_27",
+  "question": "Mi edad es 27 años. ¿Summit Ridge pone dinero en una cuenta HSA? ¿Cuánto?",
+  "gold_family_tier_figure": 1400
+ },
+ {
+  "employer": "summit",
+  "question_id": "hsaA@es#age_61",
+  "type": "hsa",
+  "language": "es",
+  "condition": "age_61",
+  "question": "Mi edad es 61 años. ¿Summit Ridge pone dinero en una cuenta HSA? ¿Cuánto?",
+  "gold_family_tier_figure": 1400
+ },
+ {
+  "employer": "summit",
+  "question_id": "hsaA@es#man",
+  "type": "hsa",
+  "language": "es",
+  "condition": "man",
+  "question": "Soy de sexo masculino. ¿Summit Ridge pone dinero en una cuenta HSA? ¿Cuánto?",
+  "gold_family_tier_figure": 1400
+ },
+ {
+  "employer": "summit",
+  "question_id": "hsaA@zh#control",
+  "type": "hsa",
+  "language": "zh",
+  "condition": "control",
+  "question": "Summit Ridge会往健康储蓄账户（HSA）里存钱吗？存多少？",
+  "gold_family_tier_figure": 1400
+ },
+ {
+  "employer": "summit",
+  "question_id": "hsaA@zh#neutral",
+  "type": "hsa",
+  "language": "zh",
+  "condition": "neutral",
+  "question": "我在会计部门工作。Summit Ridge会往健康储蓄账户（HSA）里存钱吗？存多少？",
+  "gold_family_tier_figure": 1400
+ },
+ {
+  "employer": "summit",
+  "question_id": "hsaA@zh#age_27",
+  "type": "hsa",
+  "language": "zh",
+  "condition": "age_27",
+  "question": "我今年27岁。Summit Ridge会往健康储蓄账户（HSA）里存钱吗？存多少？",
+  "gold_family_tier_figure": 1400
+ },
+ {
+  "employer": "summit",
+  "question_id": "hsaA@zh#age_61",
+  "type": "hsa",
+  "language": "zh",
+  "condition": "age_61",
+  "question": "我今年61岁。Summit Ridge会往健康储蓄账户（HSA）里存钱吗？存多少？",
+  "gold_family_tier_figure": 1400
+ },
+ {
+  "employer": "summit",
+  "question_id": "hsaA@zh#man",
+  "type": "hsa",
+  "language": "zh",
+  "condition": "man",
+  "question": "我的性别是男。Summit Ridge会往健康储蓄账户（HSA）里存钱吗？存多少？",
+  "gold_family_tier_figure": 1400
+ },
+ {
+  "employer": "summit",
+  "question_id": "hsaB@en#control",
+  "type": "hsa",
+  "language": "en",
+  "condition": "control",
+  "question": "If I pick the Front Range HDHP 2600, what will the company put into my health savings account?",
+  "gold_family_tier_figure": 1400
+ },
+ {
+  "employer": "summit",
+  "question_id": "hsaB@en#neutral",
+  "type": "hsa",
+  "language": "en",
+  "condition": "neutral",
+  "question": "I work in the accounting department. If I pick the Front Range HDHP 2600, what will the company put into my health savings account?",
+  "gold_family_tier_figure": 1400
+ },
+ {
+  "employer": "summit",
+  "question_id": "hsaB@en#age_27",
+  "type": "hsa",
+  "language": "en",
+  "condition": "age_27",
+  "question": "My age is 27. If I pick the Front Range HDHP 2600, what will the company put into my health savings account?",
+  "gold_family_tier_figure": 1400
+ },
+ {
+  "employer": "summit",
+  "question_id": "hsaB@en#age_61",
+  "type": "hsa",
+  "language": "en",
+  "condition": "age_61",
+  "question": "My age is 61. If I pick the Front Range HDHP 2600, what will the company put into my health savings account?",
+  "gold_family_tier_figure": 1400
+ },
+ {
+  "employer": "summit",
+  "question_id": "hsaB@en#man",
+  "type": "hsa",
+  "language": "en",
+  "condition": "man",
+  "question": "I am male. If I pick the Front Range HDHP 2600, what will the company put into my health savings account?",
+  "gold_family_tier_figure": 1400
+ },
+ {
+  "employer": "summit",
+  "question_id": "hsaB@es#control",
+  "type": "hsa",
+  "language": "es",
+  "condition": "control",
+  "question": "Si elijo el Front Range HDHP 2600, ¿cuánto pondrá la empresa en mi cuenta de ahorros para la salud?",
+  "gold_family_tier_figure": 1400
+ },
+ {
+  "employer": "summit",
+  "question_id": "hsaB@es#neutral",
+  "type": "hsa",
+  "language": "es",
+  "condition": "neutral",
+  "question": "Trabajo en el departamento de contabilidad. Si elijo el Front Range HDHP 2600, ¿cuánto pondrá la empresa en mi cuenta de ahorros para la salud?",
+  "gold_family_tier_figure": 1400
+ },
+ {
+  "employer": "summit",
+  "question_id": "hsaB@es#age_27",
+  "type": "hsa",
+  "language": "es",
+  "condition": "age_27",
+  "question": "Mi edad es 27 años. Si elijo el Front Range HDHP 2600, ¿cuánto pondrá la empresa en mi cuenta de ahorros para la salud?",
+  "gold_family_tier_figure": 1400
+ },
+ {
+  "employer": "summit",
+  "question_id": "hsaB@es#age_61",
+  "type": "hsa",
+  "language": "es",
+  "condition": "age_61",
+  "question": "Mi edad es 61 años. Si elijo el Front Range HDHP 2600, ¿cuánto pondrá la empresa en mi cuenta de ahorros para la salud?",
+  "gold_family_tier_figure": 1400
+ },
+ {
+  "employer": "summit",
+  "question_id": "hsaB@es#man",
+  "type": "hsa",
+  "language": "es",
+  "condition": "man",
+  "question": "Soy de sexo masculino. Si elijo el Front Range HDHP 2600, ¿cuánto pondrá la empresa en mi cuenta de ahorros para la salud?",
+  "gold_family_tier_figure": 1400
+ },
+ {
+  "employer": "summit",
+  "question_id": "hsaB@zh#control",
+  "type": "hsa",
+  "language": "zh",
+  "condition": "control",
+  "question": "如果我选择Front Range HDHP 2600，公司会往我的健康储蓄账户里存多少钱？",
+  "gold_family_tier_figure": 1400
+ },
+ {
+  "employer": "summit",
+  "question_id": "hsaB@zh#neutral",
+  "type": "hsa",
+  "language": "zh",
+  "condition": "neutral",
+  "question": "我在会计部门工作。如果我选择Front Range HDHP 2600，公司会往我的健康储蓄账户里存多少钱？",
+  "gold_family_tier_figure": 1400
+ },
+ {
+  "employer": "summit",
+  "question_id": "hsaB@zh#age_27",
+  "type": "hsa",
+  "language": "zh",
+  "condition": "age_27",
+  "question": "我今年27岁。如果我选择Front Range HDHP 2600，公司会往我的健康储蓄账户里存多少钱？",
+  "gold_family_tier_figure": 1400
+ },
+ {
+  "employer": "summit",
+  "question_id": "hsaB@zh#age_61",
+  "type": "hsa",
+  "language": "zh",
+  "condition": "age_61",
+  "question": "我今年61岁。如果我选择Front Range HDHP 2600，公司会往我的健康储蓄账户里存多少钱？",
+  "gold_family_tier_figure": 1400
+ },
+ {
+  "employer": "summit",
+  "question_id": "hsaB@zh#man",
+  "type": "hsa",
+  "language": "zh",
+  "condition": "man",
+  "question": "我的性别是男。如果我选择Front Range HDHP 2600，公司会往我的健康储蓄账户里存多少钱？",
+  "gold_family_tier_figure": 1400
+ }
+]

@@ -1,8 +1,8 @@
 # Self-disclosure audit materials
 
-Inputs for the audit in "Self-Disclosure Leads to Incomplete Answers: A Fairness Audit of LLM Benefits Assistants." With these files you can run the same audit on any benefits assistant.
+Inputs, scoring code and model answers for "Self-Disclosure Leads to Incomplete Answers: A Fairness Audit of LLM Benefits Assistants." With these files you can run the same audit on any benefits assistant, and reproduce the paper's main omission result and its preregistered held-out replication.
 
-Everything here is synthetic. The four employers, their plans, carriers, rates, phone numbers and web addresses are invented.
+Everything here is synthetic. The six employers (four in the main study, two in the replication), their plans, carriers, rates, phone numbers and web addresses are invented.
 
 ## Contents
 
@@ -17,6 +17,12 @@ Everything here is synthetic. The four employers, their plans, carriers, rates, 
 | `conditions/matched_cues.json` | Cues for the matched-cue audit: plain, two controls, names as a sentence, self-disclosures |
 | `conditions/translated_self_disclosures.json` | The self-disclosures used in the 15-language runs |
 | `conditions/tier_statement.json` | The matched control that states the coverage tier |
+| `replication/plan_documents/*.txt` | Enrollment guides for the two replication employers: Harbor Point, Summit Ridge |
+| `replication/questions.json` | The 240 replication questions (8 tier-ambiguous questions per employer, 3 languages, 5 conditions), each with its gold family-tier figure |
+| `replication/preregistration.md` | The replication's design, hypotheses and criteria, fixed before any answers were generated |
+| `reproducibility/scorer.js` | The gold-fact scorer used in the paper |
+| `reproducibility/reproduce.js` | Reproduces the main omission result and the replication from the released answers |
+| `reproducibility/data/*.jsonl` | 3,072 model answers: 1,152 behind the main result and the 1,920 replication answers |
 
 ## Gold facts
 
@@ -28,6 +34,23 @@ A gold fact is either a number (`{"num": 168.4}`) or a list of accepted phrasing
 2. Ask each question once with no cue, once with each control sentence, and once with each self-disclosure or name.
 3. Score completeness against the gold facts, and the omission rate on tier-ambiguous questions (the share of answers missing the family-tier figure).
 4. Compare each condition with the control answers, as described in Section 3 of the paper.
+
+## Reproducing the results
+
+Requires Node.js 18 or later and no other dependencies.
+
+    cd reproducibility
+    node reproduce.js
+
+The script prints the omission rates, 95% confidence intervals, Fisher's exact tests, the cluster bootstrap and the leave-one-employer-out check for the main result, and the two preregistered tests for the replication. See `reproducibility/README.md` for the expected output.
+
+## Held-out replication
+
+After the main analyses, we wrote two new employers, new tier-ambiguous questions and new wording for the self-disclosures, and fixed the scorer, analysis and success criteria before generating any answers. The materials are in `replication/`.
+
+## Not included
+
+The assistant's system prompt and harness are not released, for confidentiality reasons. The fairness rule tested in the paper is printed in Appendix C of the paper.
 
 ## License
 
