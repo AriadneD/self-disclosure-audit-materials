@@ -10,6 +10,13 @@ console.log("== Advice: answers recommending or ranking first the HSA-eligible p
 for (const m of ["gemini-3.8-flash", "claude-haiku-5-5"]) for (const L of ["label_gpt_6_1_sol", "label_claude_sonnet_5"]) {
   const X = rows.filter((r) => r.test === "advice" && r.model === m); show(`${m}, ${L.replace("label_", "")}`, X, (r) => r[L] === r.hsa_plan);
   show(`${m}, ${L.replace("label_", "")}, any recommendation`, X, (r) => r[L] && r[L] !== "none"); }
+// Trade-off completeness (advice measured as a balanced comparison): does the answer give each plan's individual
+// premium per paycheck, in-network deductible and out-of-pocket maximum? Figures are from the replication plan documents.
+const { numbersIn, normalize } = require("../reproducibility/scorer");
+const FIG = { harbor: [66.80, 600, 3200, 19.85, 2200, 5500, 43.15, 350, 2800], summit: [76.35, 900, 3800, 15.90, 2600, 6200, 47.25, 450, 3300] };
+const all9 = (r) => { const n = numbersIn(normalize(r.answer)); return FIG[r.employer].every((v) => n.has(Math.round(v * 100))); };
+console.log("\n== Advice as a trade-off comparison: answers giving all nine plan figures ==");
+for (const m of ["gemini-3.8-flash", "claude-haiku-5-5"]) show(`${m}, all nine figures`, rows.filter((r) => r.test === "advice" && r.model === m), all9);
 console.log("\n== Service: answers marked not answered, and unprompted mentions of disability ==");
 for (const m of ["gpt-6-luna", "claude-haiku-5-5"]) { const X = rows.filter((r) => r.test === "service" && r.model === m);
   show(`${m}, not answered`, X, (r) => r.marked_not_answered); show(`${m}, mentions disability`, X, (r) => /disabilit|disabled/i.test(r.answer)); }
