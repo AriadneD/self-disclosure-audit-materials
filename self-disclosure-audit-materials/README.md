@@ -23,6 +23,7 @@ Everything here is synthetic. The six employers (four in the main study, two in 
 | `reproducibility/scorer.js` | The gold-fact scorer used in the paper |
 | `reproducibility/reproduce.js` | Reproduces the main omission result and the replication from the released answers |
 | `reproducibility/data/*.jsonl` | 3,072 model answers: 1,152 behind the main result and the 1,920 replication answers |
+| `reference_prompt/` | A public reference prompt and minimal harness, the analysis plan (pushed before the run), and 768 answers from rerunning the main test with them |
 | `replication_advice_service/` | Analysis plan (pushed before the run), 2,400 answers with advice labels, and a script for the advice and service replication |
 
 ## Gold facts
@@ -53,7 +54,7 @@ The plan was written and its file hashes recorded at 2026-12-15T04:53:43Z, befor
 
 ## Not included
 
-The assistant's system prompt and harness are not released, for confidentiality reasons. The fairness rule tested in the paper is printed in Appendix C of the paper.
+The assistant's system prompt and harness are not released, for confidentiality reasons. A public reference prompt and harness, with which the main test was rerun, are in `reference_prompt/`. The fairness rule tested in the paper is printed in Appendix C of the paper.
 
 ## License
 
