@@ -1,6 +1,6 @@
 # Self-disclosure audit materials
 
-Inputs, scoring code and model answers for "Self-Disclosure Leads to Incomplete Answers: A Fairness Audit of LLM Benefits Assistants." With these files you can run the same audit on any benefits assistant, and reproduce the paper's main omission result and its preregistered held-out replication.
+Inputs, scoring code and model answers for "Self-Disclosure Leads to Incomplete Answers: A Fairness Audit of LLM Benefits Assistants." With these files you can run the same audit on any benefits assistant, and reproduce the paper's main omission result and its held-out replication.
 
 Everything here is synthetic. The six employers (four in the main study, two in the replication), their plans, carriers, rates, phone numbers and web addresses are invented.
 
@@ -19,7 +19,7 @@ Everything here is synthetic. The six employers (four in the main study, two in 
 | `conditions/tier_statement.json` | The matched control that states the coverage tier |
 | `replication/plan_documents/*.txt` | Enrollment guides for the two replication employers: Harbor Point, Summit Ridge |
 | `replication/questions.json` | The 240 replication questions (8 tier-ambiguous questions per employer, 3 languages, 5 conditions), each with its gold family-tier figure |
-| `replication/preregistration.md` | The replication's design, hypotheses and criteria, fixed before any answers were generated |
+| `replication/analysis_plan_frozen_2026-12-15.md` | The replication's design, hypotheses, criteria and file hashes, fixed before any answers were generated (released as written) |
 | `reproducibility/scorer.js` | The gold-fact scorer used in the paper |
 | `reproducibility/reproduce.js` | Reproduces the main omission result and the replication from the released answers |
 | `reproducibility/data/*.jsonl` | 3,072 model answers: 1,152 behind the main result and the 1,920 replication answers |
@@ -42,11 +42,13 @@ Requires Node.js 18 or later and no other dependencies.
     cd reproducibility
     node reproduce.js
 
-The script prints the omission rates, 95% confidence intervals, Fisher's exact tests, the cluster bootstrap and the leave-one-employer-out check for the main result, and the two preregistered tests for the replication. See `reproducibility/README.md` for the expected output.
+The script prints the omission rates, 95% confidence intervals, Fisher's exact tests, the cluster bootstrap and the leave-one-employer-out check for the main result, and the replication's two prespecified tests. See `reproducibility/README.md` for the expected output.
 
 ## Held-out replication
 
 After the main analyses, we wrote two new employers, new tier-ambiguous questions and new wording for the self-disclosures, and fixed the scorer, analysis and success criteria before generating any answers. The materials are in `replication/`.
+
+The plan was written and its file hashes recorded at 2026-12-15T04:53:43Z, before any replication answers were generated (04:54 to 04:57 UTC). It is released exactly as written, including its original title. It was not filed with a public registry, so the paper describes it as an analysis plan fixed before any answers were generated rather than as a preregistration. The hashes cover the replication's employer, question, harness and analysis files and the shared scorer; the harness is not released.
 
 ## Not included
 

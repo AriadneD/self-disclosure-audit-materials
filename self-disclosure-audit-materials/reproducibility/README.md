@@ -1,6 +1,6 @@
 # Self-disclosure audit: reproducibility package
 
-Reproduces the main omission result and the preregistered held-out replication from the released model answers.
+Reproduces the main omission result and the held-out replication from the released model answers.
 Requires Node.js 18 or later. No other dependencies.
 
     node reproduce.js
@@ -9,14 +9,14 @@ Requires Node.js 18 or later. No other dependencies.
 - `scorer.js`: the gold-fact scorer used in the paper. Numeric facts are matched to the cent after normalizing digits
   and thousands separators; text facts are matched against accepted phrasings, ignoring case.
 - `reproduce.js`: omission rates, Wilson and Newcombe 95% CIs, Fisher's exact tests, the cluster bootstrap over
-  employer-question pairs (fixed seeds), the leave-one-employer-out check, and the replication's preregistered tests.
+  employer-question pairs (fixed seeds), the leave-one-employer-out check, and the replication's two prespecified tests.
 - `data/main_answers.jsonl`: 1,152 answers behind the main result (tier-ambiguous questions; English, Spanish and
   Chinese; plain question and three self-disclosures; GPT-6 Luna, Claude Haiku 5.5, Gemini 3.8 Flash).
-- `data/replication_answers.jsonl`: all 1,920 answers from the preregistered replication (two new employers, with and
+- `data/replication_answers.jsonl`: all 1,920 answers from the held-out replication (two new employers, with and
   without the fairness rule; GPT-6 Luna, Claude Haiku 5.5).
 
 Each answer record holds the model, employer, question type, language, condition, repeat, question text, answer text
-and the gold family-tier figure. The plan documents and questions are in the parent folder: `plan_documents/` and `questions/` for the main study, and `replication/` for the replication, which also holds the preregistration.
+and the gold family-tier figure. The plan documents and questions are in the parent folder: `plan_documents/` and `questions/` for the main study, and `replication/` for the replication, which also holds the analysis plan fixed before the run.
 
 ## Expected output (abridged)
 - Main result, Luna + Haiku: 85/576 = 14.8% vs 1/192 = 0.5%; difference 14.2 points [10.7, 17.4];

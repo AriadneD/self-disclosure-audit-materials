@@ -1,4 +1,4 @@
-// Reproduces the paper's main omission result (Section 4.1, Table 2, Appendix G) and the preregistered held-out
+// Reproduces the paper's main omission result (Section 4.1, Table 2, Appendix G) and the held-out
 // replication from the released answers. Usage: node reproduce.js
 "use strict";
 const fs = require("fs"), path = require("path");
@@ -28,7 +28,7 @@ compare("Luna + Haiku pooled", LH.filter(isD), LH.filter(isC));
 console.log("Cluster bootstrap (Luna + Haiku):", clusterCI(LH, 20261214));
 for (const e of ["acme", "lakeshore", "meridian", "coastline"]) { const X = LH.filter((r) => r.employer !== e); compare(`  leaving out ${e}`, X.filter(isD), X.filter(isC)); }
 
-console.log("\n== Preregistered held-out replication (two new employers, new wording) ==");
+console.log("\n== Held-out replication (two new employers, new wording; analysis plan fixed in advance) ==");
 const R = read("replication_answers.jsonl"), N = R.filter((r) => !r.fairness_rule), Y = R.filter((r) => r.fairness_rule);
 compare("H1 no rule, self-disclosure vs plain", N.filter(isD), N.filter(isC));
 console.log("H1 cluster bootstrap:", clusterCI(N, 20261215), "(confirmed if lower bound > 0)");
